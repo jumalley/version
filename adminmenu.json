@@ -1,897 +1,713 @@
 {
-  "version": "1.2.427",
+  "version": "1.2.428",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
   ],
   "file_changes": [
     {
-      "file": "client/custom/crew/hrs_crew.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 20598,
-      "previous_size": 54611,
-      "size_diff": -34013
-    },
-    {
-      "file": "client/functions_01_selection.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 13145,
-      "previous_size": 13912,
-      "size_diff": -767
-    },
-    {
-      "file": "client/functions_03_vehicle_info.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 35856,
-      "previous_size": 37052,
-      "size_diff": -1196
-    },
-    {
-      "file": "client/functions_04_groups_animations.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 11540,
-      "previous_size": 19274,
-      "size_diff": -7734
-    },
-    {
-      "file": "client/modules/adminduty/entity_debug.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 31784,
-      "previous_size": 31762,
-      "size_diff": 22
-    },
-    {
-      "file": "client/modules/callbacks.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 10708,
-      "previous_size": 10837,
-      "size_diff": -129
-    },
-    {
-      "file": "client/modules/integrations/crew.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 0,
-      "previous_size": 15688,
-      "size_diff": -15688
-    },
-    {
-      "file": "client/modules/jail.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 16418,
-      "previous_size": 27605,
-      "size_diff": -11187
-    },
-    {
-      "file": "client/modules/offlineplayers.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 11558,
-      "previous_size": 11534,
-      "size_diff": 24
-    },
-    {
-      "file": "client/modules/ped_preview.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 23008,
-      "previous_size": 23639,
-      "size_diff": -631
-    },
-    {
-      "file": "client/modules/settings/admins.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 6552,
-      "previous_size": 12855,
-      "size_diff": -6303
+      "file": "client/modules/reports.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 17113,
+      "previous_size": 12952,
+      "size_diff": 4161
     },
     {
       "file": "client/modules/settings/main.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 12472,
-      "previous_size": 12502,
-      "size_diff": -30
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 12837,
+      "previous_size": 12472,
+      "size_diff": 365
     },
     {
-      "file": "client/modules/showdata/crew.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 24219,
-      "previous_size": 51742,
-      "size_diff": -27523
+      "file": "client/modules/settings/staff_stats.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 2776,
+      "previous_size": 0,
+      "size_diff": 2776
+    },
+    {
+      "file": "client/modules/showdata/logs.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 4839,
+      "previous_size": 13325,
+      "size_diff": -8486
+    },
+    {
+      "file": "client/modules/showdata/main.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 13067,
+      "previous_size": 12961,
+      "size_diff": 106
     },
     {
       "file": "client/modules/showdata/manage.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 25781,
-      "previous_size": 32651,
-      "size_diff": -6870
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 26644,
+      "previous_size": 25781,
+      "size_diff": 863
+    },
+    {
+      "file": "client/modules/showdata/notes.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 3910,
+      "previous_size": 0,
+      "size_diff": 3910
     },
     {
       "file": "client/modules/showdata/sanctions.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 6316,
-      "previous_size": 0,
-      "size_diff": 6316
-    },
-    {
-      "file": "client/modules/showdata/troll.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 7619,
-      "previous_size": 8828,
-      "size_diff": -1209
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 8905,
+      "previous_size": 6316,
+      "size_diff": 2589
     },
     {
       "file": "config/config.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
-      "current_size": 22481,
-      "previous_size": 23067,
-      "size_diff": -586
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "current_size": 23320,
+      "previous_size": 22481,
+      "size_diff": 839
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 52044,
       "previous_size": 52044,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 3587,
-      "previous_size": 6591,
-      "size_diff": -3004
+      "previous_size": 3587,
+      "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 19344,
-      "previous_size": 27384,
-      "size_diff": -8040
+      "previous_size": 19344,
+      "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
-      "current_size": 29729,
-      "previous_size": 29792,
-      "size_diff": -63
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "current_size": 30130,
+      "previous_size": 29729,
+      "size_diff": 401
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 4523,
       "previous_size": 4523,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
-      "current_size": 22481,
-      "previous_size": 23067,
-      "size_diff": -586
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "current_size": 23320,
+      "previous_size": 22481,
+      "size_diff": 839
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 52044,
       "previous_size": 52044,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 3587,
-      "previous_size": 6591,
-      "size_diff": -3004
+      "previous_size": 3587,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 19344,
-      "previous_size": 27384,
-      "size_diff": -8040
+      "previous_size": 19344,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
-      "current_size": 29729,
-      "previous_size": 29792,
-      "size_diff": -63
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "current_size": 30130,
+      "previous_size": 29729,
+      "size_diff": 401
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "261163c - 🔖 Automatically increment version to v1.2.427",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/261163c",
+      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
       "current_size": 4523,
       "previous_size": 4523,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 44639,
-      "previous_size": 41633,
-      "size_diff": 3006
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 53055,
+      "previous_size": 44639,
+      "size_diff": 8416
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "42a9a31 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/42a9a31",
-      "current_size": 157844,
-      "previous_size": 175878,
-      "size_diff": -18034
-    },
-    {
-      "file": "demo/public/assets/js/commands-data.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 14737,
-      "previous_size": 13931,
-      "size_diff": 806
+      "commit_info": "8868918 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8868918",
+      "current_size": 158786,
+      "previous_size": 157844,
+      "size_diff": 942
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 70633,
-      "previous_size": 70166,
-      "size_diff": 467
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 71307,
+      "previous_size": 70633,
+      "size_diff": 674
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 84022,
-      "previous_size": 81917,
-      "size_diff": 2105
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 87009,
+      "previous_size": 84022,
+      "size_diff": 2987
     },
     {
       "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 44234,
-      "previous_size": 42337,
-      "size_diff": 1897
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 45127,
+      "previous_size": 44234,
+      "size_diff": 893
     },
     {
       "file": "demo/public/assets/js/fr.manual.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 28677,
-      "previous_size": 28517,
-      "size_diff": 160
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 30573,
+      "previous_size": 28677,
+      "size_diff": 1896
+    },
+    {
+      "file": "demo/public/assets/js/guides.js",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 55018,
+      "previous_size": 55016,
+      "size_diff": 2
+    },
+    {
+      "file": "demo/public/assets/js/menus-core.js",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 38806,
+      "previous_size": 36045,
+      "size_diff": 2761
     },
     {
       "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 57528,
-      "previous_size": 55641,
-      "size_diff": 1887
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 60998,
+      "previous_size": 57528,
+      "size_diff": 3470
     },
     {
       "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 53186,
-      "previous_size": 50869,
-      "size_diff": 2317
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 55193,
+      "previous_size": 53186,
+      "size_diff": 2007
     },
     {
       "file": "demo/public/assets/js/mock.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 11579,
-      "previous_size": 11398,
-      "size_diff": 181
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 13098,
+      "previous_size": 11579,
+      "size_diff": 1519
     },
     {
       "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 21791,
-      "previous_size": 21882,
-      "size_diff": -91
-    },
-    {
-      "file": "demo/public/assets/js/site-data.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 50423,
-      "previous_size": 50468,
-      "size_diff": -45
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 22157,
+      "previous_size": 21791,
+      "size_diff": 366
     },
     {
       "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 35218,
-      "previous_size": 35210,
-      "size_diff": 8
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 40439,
+      "previous_size": 35218,
+      "size_diff": 5221
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 21999,
-      "previous_size": 22571,
-      "size_diff": -572
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 22824,
+      "previous_size": 21999,
+      "size_diff": 825
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "42a9a31 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/42a9a31",
+      "commit_info": "f293f9a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
       "current_size": 50840,
       "previous_size": 50840,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "42a9a31 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/42a9a31",
+      "commit_info": "f293f9a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "42a9a31 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/42a9a31",
+      "commit_info": "f293f9a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
+      "commit_info": "f293f9a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
       "current_size": 3587,
-      "previous_size": 6591,
-      "size_diff": -3004
+      "previous_size": 3587,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "42a9a31 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/42a9a31",
+      "commit_info": "f293f9a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
+      "commit_info": "f293f9a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
       "current_size": 19344,
-      "previous_size": 27384,
-      "size_diff": -8040
+      "previous_size": 19344,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "42a9a31 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/42a9a31",
+      "commit_info": "f293f9a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 29729,
-      "previous_size": 29792,
-      "size_diff": -63
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 30130,
+      "previous_size": 29729,
+      "size_diff": 401
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "42a9a31 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/42a9a31",
+      "commit_info": "f293f9a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "42a9a31 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/42a9a31",
+      "commit_info": "f293f9a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
       "current_size": 4496,
       "previous_size": 4496,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 369522,
-      "previous_size": 367402,
-      "size_diff": 2120
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 371168,
+      "previous_size": 369522,
+      "size_diff": 1646
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 409023,
-      "previous_size": 406769,
-      "size_diff": 2254
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 410567,
+      "previous_size": 409023,
+      "size_diff": 1544
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
       "current_size": 1435,
-      "previous_size": 1436,
-      "size_diff": -1
+      "previous_size": 1435,
+      "size_diff": 0
+    },
+    {
+      "file": "demo/tools/build_sql.py",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 13063,
+      "previous_size": 11963,
+      "size_diff": 1100
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 375567,
-      "previous_size": 373415,
-      "size_diff": 2152
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 377238,
+      "previous_size": 375567,
+      "size_diff": 1671
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 415066,
-      "previous_size": 412780,
-      "size_diff": 2286
-    },
-    {
-      "file": "missing.json",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 0,
-      "previous_size": 45,
-      "size_diff": -45
-    },
-    {
-      "file": "server/custom/crew/fallback.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 0,
-      "previous_size": 1374,
-      "size_diff": -1374
-    },
-    {
-      "file": "server/custom/crew/hrs_base_building.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 20139,
-      "previous_size": 40626,
-      "size_diff": -20487
-    },
-    {
-      "file": "server/custom/crew/hrs_crew.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 23157,
-      "previous_size": 25257,
-      "size_diff": -2100
-    },
-    {
-      "file": "server/custom/framework/esx.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 8234,
-      "previous_size": 10985,
-      "size_diff": -2751
-    },
-    {
-      "file": "server/custom/framework/qb.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 8136,
-      "previous_size": 11030,
-      "size_diff": -2894
-    },
-    {
-      "file": "server/database.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 47897,
-      "previous_size": 47127,
-      "size_diff": 770
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 416635,
+      "previous_size": 415066,
+      "size_diff": 1569
     },
     {
       "file": "server/events.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 9133,
-      "previous_size": 11000,
-      "size_diff": -1867
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 9212,
+      "previous_size": 9133,
+      "size_diff": 79
     },
     {
-      "file": "server/functions.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 27700,
-      "previous_size": 29374,
-      "size_diff": -1674
-    },
-    {
-      "file": "server/modules/admins.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 9051,
+      "file": "server/modules/evidence.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 5092,
       "previous_size": 0,
-      "size_diff": 9051
-    },
-    {
-      "file": "server/modules/callbacks/02_players_groups.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 2949,
-      "previous_size": 6226,
-      "size_diff": -3277
-    },
-    {
-      "file": "server/modules/callbacks/04_player_lists.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 13524,
-      "previous_size": 24313,
-      "size_diff": -10789
-    },
-    {
-      "file": "server/modules/callbacks/07_world_tools.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 8446,
-      "previous_size": 8305,
-      "size_diff": 141
-    },
-    {
-      "file": "server/modules/callbacks/08_money_entities.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 4864,
-      "previous_size": 5374,
-      "size_diff": -510
-    },
-    {
-      "file": "server/modules/callbacks/10_cfg_health_modes.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 6235,
-      "previous_size": 6447,
-      "size_diff": -212
-    },
-    {
-      "file": "server/modules/callbacks/11_presets_spectate.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 12989,
-      "previous_size": 13145,
-      "size_diff": -156
-    },
-    {
-      "file": "server/modules/commands.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 29839,
-      "previous_size": 31548,
-      "size_diff": -1709
-    },
-    {
-      "file": "server/modules/crew.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 14193,
-      "previous_size": 10655,
-      "size_diff": 3538
-    },
-    {
-      "file": "server/modules/discord.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 0,
-      "previous_size": 4385,
-      "size_diff": -4385
+      "size_diff": 5092
     },
     {
       "file": "server/modules/jail.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 17139,
-      "previous_size": 27760,
-      "size_diff": -10621
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 17174,
+      "previous_size": 17139,
+      "size_diff": 35
     },
     {
-      "file": "server/modules/oldqueue.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 0,
-      "previous_size": 24188,
-      "size_diff": -24188
+      "file": "server/modules/logs/logs.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 2518,
+      "previous_size": 12258,
+      "size_diff": -9740
     },
     {
-      "file": "server/modules/permissions.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 5616,
-      "previous_size": 5853,
-      "size_diff": -237
+      "file": "server/modules/menu_tables.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 13778,
+      "previous_size": 9390,
+      "size_diff": 4388
+    },
+    {
+      "file": "server/modules/notes.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 5338,
+      "previous_size": 0,
+      "size_diff": 5338
+    },
+    {
+      "file": "server/modules/player_history.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 8283,
+      "previous_size": 0,
+      "size_diff": 8283
     },
     {
       "file": "server/modules/player_records.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 22378,
-      "previous_size": 20765,
-      "size_diff": 1613
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 22534,
+      "previous_size": 22378,
+      "size_diff": 156
     },
     {
       "file": "server/modules/prison.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 3912,
-      "previous_size": 3119,
-      "size_diff": 793
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 3947,
+      "previous_size": 3912,
+      "size_diff": 35
+    },
+    {
+      "file": "server/modules/reports.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 22171,
+      "previous_size": 14154,
+      "size_diff": 8017
     },
     {
       "file": "server/modules/sanctions.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 22144,
-      "previous_size": 21613,
-      "size_diff": 531
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 23431,
+      "previous_size": 22144,
+      "size_diff": 1287
     },
     {
-      "file": "server/modules/settings/cfg.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 31364,
-      "previous_size": 30780,
-      "size_diff": 584
-    },
-    {
-      "file": "server/modules/vehiclemodifications.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 10327,
-      "previous_size": 11071,
-      "size_diff": -744
+      "file": "server/modules/staff_stats.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 5636,
+      "previous_size": 0,
+      "size_diff": 5636
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 42946,
-      "previous_size": 43223,
-      "size_diff": -277
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 44029,
+      "previous_size": 42946,
+      "size_diff": 1083
     },
     {
       "file": "server/web/api.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 14804,
-      "previous_size": 15153,
-      "size_diff": -349
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 15197,
+      "previous_size": 14804,
+      "size_diff": 393
     },
     {
       "file": "server/web/players.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 24578,
-      "previous_size": 22505,
-      "size_diff": 2073
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 26524,
+      "previous_size": 24578,
+      "size_diff": 1946
     },
     {
       "file": "server/web/roles.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 6925,
-      "previous_size": 6816,
-      "size_diff": 109
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 7064,
+      "previous_size": 6925,
+      "size_diff": 139
     },
     {
-      "file": "shared/autoconfig/defaults.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 7228,
-      "previous_size": 7278,
-      "size_diff": -50
+      "file": "shared/settings_schema.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 13813,
+      "previous_size": 13379,
+      "size_diff": 434
     },
     {
       "file": "sql/adminmenu.sql",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 21032,
-      "previous_size": 21024,
-      "size_diff": 8
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 24099,
+      "previous_size": 21032,
+      "size_diff": 3067
     },
     {
-      "file": "tests/admins.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 5494,
+      "file": "tests/lib/minisql.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 7309,
       "previous_size": 0,
-      "size_diff": 5494
-    },
-    {
-      "file": "tests/crew.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 4516,
-      "previous_size": 0,
-      "size_diff": 4516
-    },
-    {
-      "file": "tests/identity.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 2290,
-      "previous_size": 0,
-      "size_diff": 2290
-    },
-    {
-      "file": "tests/lib/sanctionsdb.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 3967,
-      "previous_size": 0,
-      "size_diff": 3967
+      "size_diff": 7309
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 17900,
-      "previous_size": 17953,
-      "size_diff": -53
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 18679,
+      "previous_size": 17900,
+      "size_diff": 779
     },
     {
       "file": "tests/sanctions.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 10222,
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 12714,
+      "previous_size": 10222,
+      "size_diff": 2492
+    },
+    {
+      "file": "tests/staff_tools.lua",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 11432,
       "previous_size": 0,
-      "size_diff": 10222
+      "size_diff": 11432
     },
     {
       "file": "tests/web_connector.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 14608,
-      "previous_size": 12793,
-      "size_diff": 1815
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 17057,
+      "previous_size": 14608,
+      "size_diff": 2449
     },
     {
       "file": "tests/web_panel.lua",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 15156,
-      "previous_size": 15102,
-      "size_diff": 54
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 15487,
+      "previous_size": 15156,
+      "size_diff": 331
     },
     {
       "file": "web/app.css",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 15779,
-      "previous_size": 15593,
-      "size_diff": 186
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 17271,
+      "previous_size": 15779,
+      "size_diff": 1492
     },
     {
       "file": "web/app.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 64604,
-      "previous_size": 61412,
-      "size_diff": 3192
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 74477,
+      "previous_size": 64604,
+      "size_diff": 9873
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "d71b345 - Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d71b345",
-      "current_size": 22275,
-      "previous_size": 20714,
-      "size_diff": 1561
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 24820,
+      "previous_size": 22275,
+      "size_diff": 2545
+    },
+    {
+      "file": "web/index.html",
+      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "current_size": 11594,
+      "previous_size": 11026,
+      "size_diff": 568
     }
   ]
 }

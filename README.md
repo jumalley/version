@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.427-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.428-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -8795,6 +8795,155 @@ web/app.css: Unfinished features: crews, administrators, sanctions, jail, QBCore
 web/app.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
 
 web/i18n.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.428</strong> – 2026-12-24 23:35</summary>
+
+## Changelog for v1.2.428
+
+client/modules/reports.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+client/modules/settings/main.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+client/modules/settings/staff_stats.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+client/modules/showdata/logs.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+client/modules/showdata/main.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+client/modules/showdata/manage.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+client/modules/showdata/notes.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+client/modules/showdata/sanctions.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+config/config.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+config/perms.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+defaults/config/config.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+defaults/config/perms.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/assets/js/docs.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/assets/js/fr.generated.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/assets/js/fr.manual.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/assets/js/guides.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/assets/js/menus-core.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/assets/js/menus-player.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/assets/js/menus-settings.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/assets/js/mock.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/assets/js/perms-data.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/assets/js/sql-data.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/source/config/config.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/source/locales/fr.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/public/source/manifest.json: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+demo/tools/build_sql.py: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+locales/en.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+locales/fr.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/events.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/modules/evidence.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/modules/jail.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/modules/logs/logs.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/modules/menu_tables.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/modules/notes.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/modules/player_history.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/modules/player_records.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/modules/prison.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/modules/reports.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/modules/sanctions.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/modules/staff_stats.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/security/policy.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/web/api.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/web/players.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+server/web/roles.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+shared/settings_schema.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+sql/adminmenu.sql: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+tests/lib/minisql.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+tests/lib/webmock.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+tests/sanctions.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+tests/staff_tools.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+tests/web_connector.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+tests/web_panel.lua: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+web/app.css: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+web/app.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+web/i18n.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+web/index.html: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
 
 
 
