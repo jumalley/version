@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.424-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.427-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -8592,6 +8592,209 @@ shared/logger.lua: Startup console: one line per step, nothing printed twice (#6
 tests/config_update.lua: Startup console: one line per step, nothing printed twice (#68) by jumalley
 
 tests/startup.lua: Startup console: one line per step, nothing printed twice (#68) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.427</strong> – 2026-12-24 21:52</summary>
+
+## Changelog for v1.2.427
+
+client/custom/crew/hrs_crew.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/functions_01_selection.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/functions_03_vehicle_info.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/functions_04_groups_animations.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/modules/adminduty/entity_debug.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/modules/callbacks.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/modules/integrations/crew.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/modules/jail.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/modules/offlineplayers.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/modules/ped_preview.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/modules/settings/admins.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/modules/settings/main.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/modules/showdata/crew.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/modules/showdata/manage.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/modules/showdata/sanctions.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+client/modules/showdata/troll.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+config/config.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+config/hrs_airdrop.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+config/options.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+config/perms.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+defaults/config/config.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+defaults/config/hrs_airdrop.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+defaults/config/options.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+defaults/config/perms.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/commands-data.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/assets/js/docs-pages.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/assets/js/docs.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/assets/js/fr.generated.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/assets/js/fr.manual.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/assets/js/menus-player.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/assets/js/menus-settings.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/assets/js/mock.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/assets/js/perms-data.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/assets/js/site-data.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/assets/js/sql-data.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/source/config/config.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/source/locales/fr.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+demo/public/source/manifest.json: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+locales/en.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+locales/fr.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+missing.json: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/custom/crew/fallback.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/custom/crew/hrs_base_building.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/custom/crew/hrs_crew.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/custom/framework/esx.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/custom/framework/qb.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/database.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/events.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/functions.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/admins.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/callbacks/02_players_groups.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/callbacks/04_player_lists.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/callbacks/07_world_tools.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/callbacks/08_money_entities.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/callbacks/10_cfg_health_modes.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/callbacks/11_presets_spectate.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/commands.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/crew.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/discord.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/jail.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/oldqueue.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/permissions.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/player_records.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/prison.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/sanctions.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/settings/cfg.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/modules/vehiclemodifications.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/security/policy.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/web/api.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/web/players.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+server/web/roles.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+shared/autoconfig/defaults.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+sql/adminmenu.sql: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+tests/admins.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+tests/crew.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+tests/identity.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+tests/lib/sanctionsdb.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+tests/lib/webmock.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+tests/sanctions.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+tests/web_connector.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+tests/web_panel.lua: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+web/app.css: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+web/app.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
+
+web/i18n.js: Unfinished features: crews, administrators, sanctions, jail, QBCore/Qbox lookups, unused code (#75) by jumalley
 
 
 
