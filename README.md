@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.430-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.431-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -9212,6 +9212,161 @@ tests/keyboard.lua: Short, clear names everywhere, in English and French (#80) b
 tests/option_names.lua: Short, clear names everywhere, in English and French (#80) by jumalley
 
 web/i18n.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.431</strong> – 2026-12-25 01:26</summary>
+
+## Changelog for v1.2.431
+
+client/modules/reports.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+client/modules/settings/config_menu.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+client/modules/settings/staff_stats.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+client/ui/home.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+client/ui/reports.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+config/cfg/server.cfg.example: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+config/config.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+config/perms.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+config/webhooks.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/Dockerfile: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/css/style.css: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/app.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/js/docs-pages.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/js/docs.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/js/fr.generated.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/js/fr.manual.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/js/guides.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/js/menus-core.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/js/menus-reports.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/js/menus-settings.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/js/mock.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/js/oxlib.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/js/reports-strings.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/js/site-data.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/assets/js/sql-data.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/index.html: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/source/config/cfg/server.cfg.example: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/source/config/config.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/source/locales/en.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/source/locales/fr.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/public/source/manifest.json: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/server.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/tools/build_i18n.py: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+demo/tools/build_sql.py: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+html/index.html: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+html/reports.css: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+html/reports.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+html/ui.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+locales/en.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+locales/fr.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+server/modules/alerts.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+server/modules/diagnostics.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+server/modules/logs/webhooks.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+server/modules/menu_tables.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+server/modules/reports.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+server/modules/staff_stats.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+server/security/policy.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+server/web/players.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+shared/reports.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+shared/settings_schema.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+sql/adminmenu.sql: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+tests/config_update.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+tests/lib/minisql.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+tests/lib/webmock.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+tests/reports_menu.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+tests/staff_tools.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+tests/web_connector.lua: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+web/app.css: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+web/app.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+web/i18n.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+web/index.html: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
 
 
 
