@@ -1,713 +1,641 @@
 {
-  "version": "1.2.428",
+  "version": "1.2.429",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
   ],
   "file_changes": [
     {
-      "file": "client/modules/reports.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 17113,
-      "previous_size": 12952,
-      "size_diff": 4161
+      "file": "client/modules/build.lua",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 16483,
+      "previous_size": 14624,
+      "size_diff": 1859
     },
     {
-      "file": "client/modules/settings/main.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 12837,
-      "previous_size": 12472,
-      "size_diff": 365
-    },
-    {
-      "file": "client/modules/settings/staff_stats.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 2776,
-      "previous_size": 0,
-      "size_diff": 2776
-    },
-    {
-      "file": "client/modules/showdata/logs.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 4839,
-      "previous_size": 13325,
-      "size_diff": -8486
+      "file": "client/modules/main.lua",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 4723,
+      "previous_size": 4533,
+      "size_diff": 190
     },
     {
       "file": "client/modules/showdata/main.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 13067,
-      "previous_size": 12961,
-      "size_diff": 106
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 13156,
+      "previous_size": 13067,
+      "size_diff": 89
     },
     {
-      "file": "client/modules/showdata/manage.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 26644,
-      "previous_size": 25781,
-      "size_diff": 863
+      "file": "client/ui/bridge.lua",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 17595,
+      "previous_size": 13399,
+      "size_diff": 4196
     },
     {
-      "file": "client/modules/showdata/notes.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 3910,
+      "file": "client/ui/home.lua",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 2010,
       "previous_size": 0,
-      "size_diff": 3910
-    },
-    {
-      "file": "client/modules/showdata/sanctions.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 8905,
-      "previous_size": 6316,
-      "size_diff": 2589
+      "size_diff": 2010
     },
     {
       "file": "config/config.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 23320,
-      "previous_size": 22481,
-      "size_diff": 839
+      "previous_size": 23320,
+      "size_diff": 0
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 52044,
       "previous_size": 52044,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 30130,
-      "previous_size": 29729,
-      "size_diff": 401
+      "previous_size": 30130,
+      "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 4523,
       "previous_size": 4523,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 23320,
-      "previous_size": 22481,
-      "size_diff": 839
+      "previous_size": 23320,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 52044,
       "previous_size": 52044,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 30130,
-      "previous_size": 29729,
-      "size_diff": 401
+      "previous_size": 30130,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "c38c0e4 - 🔖 Automatically increment version to v1.2.428",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c38c0e4",
+      "commit_info": "3dfeffd - 🔖 Automatically increment version to v1.2.429",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3dfeffd",
       "current_size": 4523,
       "previous_size": 4523,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 53055,
-      "previous_size": 44639,
-      "size_diff": 8416
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 54476,
+      "previous_size": 53055,
+      "size_diff": 1421
+    },
+    {
+      "file": "demo/admin/paneldemo/demo-launcher.js",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 6027,
+      "previous_size": 5911,
+      "size_diff": 116
+    },
+    {
+      "file": "demo/public/assets/css/style.css",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 98947,
+      "previous_size": 98871,
+      "size_diff": 76
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "8868918 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8868918",
+      "commit_info": "b2e81df - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b2e81df",
       "current_size": 158786,
-      "previous_size": 157844,
-      "size_diff": 942
+      "previous_size": 158786,
+      "size_diff": 0
+    },
+    {
+      "file": "demo/public/assets/js/app.js",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 90201,
+      "previous_size": 90379,
+      "size_diff": -178
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 71307,
-      "previous_size": 70633,
-      "size_diff": 674
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 73763,
+      "previous_size": 71307,
+      "size_diff": 2456
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 87009,
-      "previous_size": 84022,
-      "size_diff": 2987
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 87200,
+      "previous_size": 87009,
+      "size_diff": 191
     },
     {
       "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 45127,
-      "previous_size": 44234,
-      "size_diff": 893
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 44746,
+      "previous_size": 45127,
+      "size_diff": -381
     },
     {
       "file": "demo/public/assets/js/fr.manual.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 30573,
-      "previous_size": 28677,
-      "size_diff": 1896
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 30572,
+      "previous_size": 30573,
+      "size_diff": -1
     },
     {
       "file": "demo/public/assets/js/guides.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 55018,
-      "previous_size": 55016,
-      "size_diff": 2
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 55351,
+      "previous_size": 55018,
+      "size_diff": 333
+    },
+    {
+      "file": "demo/public/assets/js/i18n.js",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 28442,
+      "previous_size": 28693,
+      "size_diff": -251
+    },
+    {
+      "file": "demo/public/assets/js/integrations.js",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 278909,
+      "previous_size": 278906,
+      "size_diff": 3
     },
     {
       "file": "demo/public/assets/js/menus-core.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 38806,
-      "previous_size": 36045,
-      "size_diff": 2761
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 41270,
+      "previous_size": 38806,
+      "size_diff": 2464
     },
     {
       "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 60998,
-      "previous_size": 57528,
-      "size_diff": 3470
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 61036,
+      "previous_size": 60998,
+      "size_diff": 38
     },
     {
-      "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 55193,
-      "previous_size": 53186,
-      "size_diff": 2007
+      "file": "demo/public/assets/js/oxlib.js",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 28349,
+      "previous_size": 25629,
+      "size_diff": 2720
     },
     {
-      "file": "demo/public/assets/js/mock.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 13098,
-      "previous_size": 11579,
-      "size_diff": 1519
-    },
-    {
-      "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 22157,
-      "previous_size": 21791,
-      "size_diff": 366
-    },
-    {
-      "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 40439,
-      "previous_size": 35218,
-      "size_diff": 5221
+      "file": "demo/public/assets/media/city.webp",
+      "commit_info": "d9fb138 - Site: plain background behind the menus, NUI preview follows the language (#77)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d9fb138",
+      "current_size": 0,
+      "previous_size": 47650,
+      "size_diff": -47650
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "commit_info": "b2e81df - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b2e81df",
       "current_size": 22824,
-      "previous_size": 21999,
-      "size_diff": 825
+      "previous_size": 22824,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "f293f9a - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
+      "commit_info": "b2e81df - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b2e81df",
       "current_size": 50840,
       "previous_size": 50840,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "f293f9a - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
+      "commit_info": "b2e81df - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b2e81df",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "f293f9a - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
+      "commit_info": "b2e81df - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b2e81df",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "f293f9a - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
+      "commit_info": "b2e81df - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b2e81df",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "f293f9a - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
+      "commit_info": "b2e81df - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b2e81df",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "f293f9a - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
+      "commit_info": "b2e81df - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b2e81df",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "f293f9a - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
+      "commit_info": "b2e81df - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b2e81df",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "commit_info": "b2e81df - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b2e81df",
       "current_size": 30130,
-      "previous_size": 29729,
-      "size_diff": 401
+      "previous_size": 30130,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "f293f9a - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
+      "commit_info": "b2e81df - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b2e81df",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "f293f9a - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f293f9a",
+      "commit_info": "b2e81df - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b2e81df",
       "current_size": 4496,
       "previous_size": 4496,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 371168,
-      "previous_size": 369522,
-      "size_diff": 1646
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 371876,
+      "previous_size": 371168,
+      "size_diff": 708
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 410567,
-      "previous_size": 409023,
-      "size_diff": 1544
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 410833,
+      "previous_size": 410567,
+      "size_diff": 266
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
       "current_size": 1435,
       "previous_size": 1435,
       "size_diff": 0
     },
     {
-      "file": "demo/tools/build_sql.py",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 13063,
-      "previous_size": 11963,
-      "size_diff": 1100
+      "file": "demo/server.js",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 17250,
+      "previous_size": 16933,
+      "size_diff": 317
+    },
+    {
+      "file": "demo/tools/city.py",
+      "commit_info": "d9fb138 - Site: plain background behind the menus, NUI preview follows the language (#77)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d9fb138",
+      "current_size": 0,
+      "previous_size": 6773,
+      "size_diff": -6773
+    },
+    {
+      "file": "html/console.css",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 4698,
+      "previous_size": 4705,
+      "size_diff": -7
+    },
+    {
+      "file": "html/index.html",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 3320,
+      "previous_size": 2870,
+      "size_diff": 450
+    },
+    {
+      "file": "html/ui.css",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 16350,
+      "previous_size": 8752,
+      "size_diff": 7598
+    },
+    {
+      "file": "html/ui.js",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 34852,
+      "previous_size": 18213,
+      "size_diff": 16639
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 377238,
-      "previous_size": 375567,
-      "size_diff": 1671
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 377963,
+      "previous_size": 377238,
+      "size_diff": 725
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 416635,
-      "previous_size": 415066,
-      "size_diff": 1569
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 416918,
+      "previous_size": 416635,
+      "size_diff": 283
     },
     {
-      "file": "server/events.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 9212,
-      "previous_size": 9133,
-      "size_diff": 79
-    },
-    {
-      "file": "server/modules/evidence.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 5092,
+      "file": "server/modules/overview.lua",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 3218,
       "previous_size": 0,
-      "size_diff": 5092
-    },
-    {
-      "file": "server/modules/jail.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 17174,
-      "previous_size": 17139,
-      "size_diff": 35
-    },
-    {
-      "file": "server/modules/logs/logs.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 2518,
-      "previous_size": 12258,
-      "size_diff": -9740
-    },
-    {
-      "file": "server/modules/menu_tables.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 13778,
-      "previous_size": 9390,
-      "size_diff": 4388
-    },
-    {
-      "file": "server/modules/notes.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 5338,
-      "previous_size": 0,
-      "size_diff": 5338
-    },
-    {
-      "file": "server/modules/player_history.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 8283,
-      "previous_size": 0,
-      "size_diff": 8283
-    },
-    {
-      "file": "server/modules/player_records.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 22534,
-      "previous_size": 22378,
-      "size_diff": 156
-    },
-    {
-      "file": "server/modules/prison.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 3947,
-      "previous_size": 3912,
-      "size_diff": 35
-    },
-    {
-      "file": "server/modules/reports.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 22171,
-      "previous_size": 14154,
-      "size_diff": 8017
-    },
-    {
-      "file": "server/modules/sanctions.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 23431,
-      "previous_size": 22144,
-      "size_diff": 1287
+      "size_diff": 3218
     },
     {
       "file": "server/modules/staff_stats.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 5636,
-      "previous_size": 0,
-      "size_diff": 5636
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 5969,
+      "previous_size": 5636,
+      "size_diff": 333
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 44029,
-      "previous_size": 42946,
-      "size_diff": 1083
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 44152,
+      "previous_size": 44029,
+      "size_diff": 123
     },
     {
       "file": "server/web/api.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 15197,
-      "previous_size": 14804,
-      "size_diff": 393
-    },
-    {
-      "file": "server/web/players.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 26524,
-      "previous_size": 24578,
-      "size_diff": 1946
-    },
-    {
-      "file": "server/web/roles.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 7064,
-      "previous_size": 6925,
-      "size_diff": 139
-    },
-    {
-      "file": "shared/settings_schema.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 13813,
-      "previous_size": 13379,
-      "size_diff": 434
-    },
-    {
-      "file": "sql/adminmenu.sql",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 24099,
-      "previous_size": 21032,
-      "size_diff": 3067
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 15338,
+      "previous_size": 15197,
+      "size_diff": 141
     },
     {
       "file": "tests/lib/minisql.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 7309,
-      "previous_size": 0,
-      "size_diff": 7309
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 7433,
+      "previous_size": 7309,
+      "size_diff": 124
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 18679,
-      "previous_size": 17900,
-      "size_diff": 779
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 18834,
+      "previous_size": 18679,
+      "size_diff": 155
     },
     {
-      "file": "tests/sanctions.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 12714,
-      "previous_size": 10222,
-      "size_diff": 2492
-    },
-    {
-      "file": "tests/staff_tools.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 11432,
-      "previous_size": 0,
-      "size_diff": 11432
-    },
-    {
-      "file": "tests/web_connector.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 17057,
-      "previous_size": 14608,
-      "size_diff": 2449
-    },
-    {
-      "file": "tests/web_panel.lua",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 15487,
-      "previous_size": 15156,
+      "file": "tests/server/e2e.js",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 13909,
+      "previous_size": 13578,
       "size_diff": 331
     },
     {
+      "file": "tests/staff_tools.lua",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 13220,
+      "previous_size": 11432,
+      "size_diff": 1788
+    },
+    {
+      "file": "tests/ui_bridge.lua",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 13300,
+      "previous_size": 9222,
+      "size_diff": 4078
+    },
+    {
+      "file": "tests/web_panel.lua",
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 15663,
+      "previous_size": 15487,
+      "size_diff": 176
+    },
+    {
       "file": "web/app.css",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 17271,
-      "previous_size": 15779,
-      "size_diff": 1492
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 22578,
+      "previous_size": 17271,
+      "size_diff": 5307
     },
     {
       "file": "web/app.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 74477,
-      "previous_size": 64604,
-      "size_diff": 9873
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 88348,
+      "previous_size": 74477,
+      "size_diff": 13871
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 24820,
-      "previous_size": 22275,
-      "size_diff": 2545
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 33119,
+      "previous_size": 24820,
+      "size_diff": 8299
     },
     {
       "file": "web/index.html",
-      "commit_info": "c2b7d03 - Staff notes, player history, report conversations, evidence, staff activity (#76)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c2b7d03",
-      "current_size": 11594,
-      "previous_size": 11026,
-      "size_diff": 568
+      "commit_info": "997602c - Clearer in-game and web panels, with the colours of the menu (#79)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/997602c",
+      "current_size": 13501,
+      "previous_size": 11594,
+      "size_diff": 1907
     }
   ]
 }

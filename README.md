@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.428-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.429-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -8944,6 +8944,129 @@ web/app.js: Staff notes, player history, report conversations, evidence, staff a
 web/i18n.js: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
 
 web/index.html: Staff notes, player history, report conversations, evidence, staff activity (#76) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.429</strong> – 2026-12-25 00:26</summary>
+
+## Changelog for v1.2.429
+
+client/modules/build.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+client/modules/main.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+client/modules/showdata/main.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+client/ui/bridge.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+client/ui/home.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/admin/paneldemo/demo-launcher.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/assets/css/style.css: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/app.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/assets/js/docs-pages.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/assets/js/docs.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/assets/js/fr.generated.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/assets/js/fr.manual.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/assets/js/guides.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/assets/js/i18n.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/assets/js/integrations.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/assets/js/menus-core.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/assets/js/menus-player.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/assets/js/oxlib.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/assets/media/city.webp: Site: plain background behind the menus, NUI preview follows the language (#77) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/source/locales/fr.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/public/source/manifest.json: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/server.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+demo/tools/city.py: Site: plain background behind the menus, NUI preview follows the language (#77) by jumalley
+
+html/console.css: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+html/index.html: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+html/ui.css: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+html/ui.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+locales/en.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+locales/fr.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+server/modules/overview.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+server/modules/staff_stats.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+server/security/policy.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+server/web/api.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+tests/lib/minisql.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+tests/lib/webmock.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+tests/server/e2e.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+tests/staff_tools.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+tests/ui_bridge.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+tests/web_panel.lua: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+web/app.css: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+web/app.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+web/i18n.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+web/index.html: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
 
 
 
