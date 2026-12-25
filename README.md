@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.433-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.434-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -9655,6 +9655,233 @@ web/app.js: Catalogue of the server, own pictures and photo studio (#83) by juma
 web/i18n.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
 
 web/index.html: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.434</strong> – 2026-12-25 11:45</summary>
+
+## Changelog for v1.2.434
+
+client/custom/voice/mumble-voip.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/custom/voice/pma-voice.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/custom/voice/saltychat.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/functions_02_locations.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/adminduty/pistol.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/build.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/callbacks.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/catalogue.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/main.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/onlineplayers.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/ped_preview.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/showdata/appearance.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/showdata/health.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/showdata/inventory.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/showdata/main.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/showdata/manage.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/showdata/mute.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/showdata/tags.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/showdata/voice.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/tracking/attendance.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/tracking/economy.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/tracking/files.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/tracking/jobs.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/tracking/main.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/modules/tracking/voice.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+client/ui/bridge.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+config/config.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+config/detect.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+config/perms.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/app.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/docs-pages.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/docs.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/fr.generated.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/fr.manual.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/integrations.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/media.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/menus-core.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/menus-player.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/menus-settings.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/oxlib.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/perms-data.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/sql-data.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/index.html: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/source/config/config.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/source/config/detect.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/source/locales/fr.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/public/source/manifest.json: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/tools/build_i18n.py: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+demo/tools/build_sql.py: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+html/ui.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+images/map/README.txt: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+locales/en.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+locales/fr.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/files/watch.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/alerts.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/attendance.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/callbacks/04_player_lists.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/callbacks/07_world_tools.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/economy.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/file_changes.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/job_config.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/live_map.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/menu_tables.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/notes.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/pictures.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/player_history.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/player_records.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/society.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/tags.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/modules/voice_mutes.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/security/policy.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/web/api.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/web/players.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/web/roles.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+server/web/tracking.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+shared/images.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+shared/settings_schema.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+sql/adminmenu.sql: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+tests/icons.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+tests/lib/icons.txt: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+tests/lib/minisql.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+tests/lib/realsql.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+tests/lib/webmock.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+tests/live_map.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+tests/server/e2e.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+tests/server/watch.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+tests/sql/run.sh: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+tests/sql/tracking.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+tests/tracking_menu.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+tests/ui_bridge.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+tests/web_connector.lua: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+web/app.css: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+web/app.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+web/i18n.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+web/index.html: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
 
 
 
