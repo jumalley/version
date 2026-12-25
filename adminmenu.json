@@ -1,1033 +1,425 @@
 {
-  "version": "1.2.434",
+  "version": "1.2.435",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
   ],
   "file_changes": [
     {
-      "file": "client/custom/voice/mumble-voip.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 2643,
-      "previous_size": 2799,
-      "size_diff": -156
-    },
-    {
-      "file": "client/custom/voice/pma-voice.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 11097,
-      "previous_size": 11270,
-      "size_diff": -173
-    },
-    {
-      "file": "client/custom/voice/saltychat.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 1886,
-      "previous_size": 1999,
-      "size_diff": -113
-    },
-    {
-      "file": "client/functions_02_locations.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 18033,
-      "previous_size": 17917,
-      "size_diff": 116
-    },
-    {
-      "file": "client/modules/adminduty/pistol.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 38642,
-      "previous_size": 38639,
-      "size_diff": 3
-    },
-    {
-      "file": "client/modules/build.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 17133,
-      "previous_size": 16949,
-      "size_diff": 184
-    },
-    {
-      "file": "client/modules/callbacks.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 10391,
-      "previous_size": 10708,
-      "size_diff": -317
-    },
-    {
-      "file": "client/modules/catalogue.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 21329,
-      "previous_size": 21310,
-      "size_diff": 19
-    },
-    {
-      "file": "client/modules/main.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 5189,
-      "previous_size": 4796,
-      "size_diff": 393
-    },
-    {
-      "file": "client/modules/onlineplayers.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 51554,
-      "previous_size": 51436,
-      "size_diff": 118
-    },
-    {
-      "file": "client/modules/ped_preview.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 23267,
-      "previous_size": 23008,
-      "size_diff": 259
-    },
-    {
-      "file": "client/modules/showdata/appearance.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 20499,
-      "previous_size": 20367,
-      "size_diff": 132
-    },
-    {
-      "file": "client/modules/showdata/health.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 15896,
-      "previous_size": 15895,
-      "size_diff": 1
-    },
-    {
-      "file": "client/modules/showdata/inventory.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 52594,
-      "previous_size": 52382,
-      "size_diff": 212
-    },
-    {
-      "file": "client/modules/showdata/main.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 13537,
-      "previous_size": 13466,
-      "size_diff": 71
-    },
-    {
-      "file": "client/modules/showdata/manage.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 25361,
-      "previous_size": 26617,
-      "size_diff": -1256
-    },
-    {
-      "file": "client/modules/showdata/mute.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 2524,
+      "file": "client/modules/live_map.lua",
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 1921,
       "previous_size": 0,
-      "size_diff": 2524
-    },
-    {
-      "file": "client/modules/showdata/tags.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 1742,
-      "previous_size": 0,
-      "size_diff": 1742
-    },
-    {
-      "file": "client/modules/showdata/voice.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 10667,
-      "previous_size": 10585,
-      "size_diff": 82
-    },
-    {
-      "file": "client/modules/tracking/attendance.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 4112,
-      "previous_size": 0,
-      "size_diff": 4112
-    },
-    {
-      "file": "client/modules/tracking/economy.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 8955,
-      "previous_size": 0,
-      "size_diff": 8955
-    },
-    {
-      "file": "client/modules/tracking/files.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 2294,
-      "previous_size": 0,
-      "size_diff": 2294
-    },
-    {
-      "file": "client/modules/tracking/jobs.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 9300,
-      "previous_size": 0,
-      "size_diff": 9300
-    },
-    {
-      "file": "client/modules/tracking/main.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 4217,
-      "previous_size": 0,
-      "size_diff": 4217
-    },
-    {
-      "file": "client/modules/tracking/voice.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 2525,
-      "previous_size": 0,
-      "size_diff": 2525
-    },
-    {
-      "file": "client/ui/bridge.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 22166,
-      "previous_size": 17806,
-      "size_diff": 4360
+      "size_diff": 1921
     },
     {
       "file": "config/config.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
-      "current_size": 30973,
-      "previous_size": 27725,
-      "size_diff": 3248
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
+      "current_size": 31042,
+      "previous_size": 30973,
+      "size_diff": 69
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 52154,
-      "previous_size": 52044,
-      "size_diff": 110
+      "previous_size": 52154,
+      "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 31501,
-      "previous_size": 30500,
-      "size_diff": 1001
+      "previous_size": 31501,
+      "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
-      "current_size": 30973,
-      "previous_size": 27725,
-      "size_diff": 3248
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
+      "current_size": 31042,
+      "previous_size": 30973,
+      "size_diff": 69
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 52154,
-      "previous_size": 52044,
-      "size_diff": 110
+      "previous_size": 52154,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 31501,
-      "previous_size": 30500,
-      "size_diff": 1001
+      "previous_size": 31501,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "64bff35 - 🔖 Automatically increment version to v1.2.434",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/64bff35",
+      "commit_info": "62c550b - 🔖 Automatically increment version to v1.2.435",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/62c550b",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 80930,
-      "previous_size": 61574,
-      "size_diff": 19356
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 84043,
+      "previous_size": 80930,
+      "size_diff": 3113
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "c76b9ef - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c76b9ef",
-      "current_size": 161001,
-      "previous_size": 160560,
-      "size_diff": 441
-    },
-    {
-      "file": "demo/public/assets/js/app.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 90453,
-      "previous_size": 90367,
-      "size_diff": 86
+      "commit_info": "aac762b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/aac762b",
+      "current_size": 161444,
+      "previous_size": 161001,
+      "size_diff": 443
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 100856,
-      "previous_size": 88365,
-      "size_diff": 12491
-    },
-    {
-      "file": "demo/public/assets/js/docs.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 91110,
-      "previous_size": 86815,
-      "size_diff": 4295
-    },
-    {
-      "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 44585,
-      "previous_size": 44430,
-      "size_diff": 155
-    },
-    {
-      "file": "demo/public/assets/js/fr.manual.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 24677,
-      "previous_size": 24462,
-      "size_diff": 215
-    },
-    {
-      "file": "demo/public/assets/js/integrations.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 277945,
-      "previous_size": 277929,
-      "size_diff": 16
-    },
-    {
-      "file": "demo/public/assets/js/media.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 7673,
-      "previous_size": 7347,
-      "size_diff": 326
-    },
-    {
-      "file": "demo/public/assets/js/menus-core.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 38248,
-      "previous_size": 38032,
-      "size_diff": 216
-    },
-    {
-      "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 59726,
-      "previous_size": 59987,
-      "size_diff": -261
-    },
-    {
-      "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 53380,
-      "previous_size": 53364,
-      "size_diff": 16
-    },
-    {
-      "file": "demo/public/assets/js/menus-tracking.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 24354,
-      "previous_size": 0,
-      "size_diff": 24354
-    },
-    {
-      "file": "demo/public/assets/js/oxlib.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 30068,
-      "previous_size": 29030,
-      "size_diff": 1038
-    },
-    {
-      "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 23081,
-      "previous_size": 22402,
-      "size_diff": 679
-    },
-    {
-      "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 50955,
-      "previous_size": 42900,
-      "size_diff": 8055
-    },
-    {
-      "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 15935,
-      "previous_size": 0,
-      "size_diff": 15935
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 101641,
+      "previous_size": 100856,
+      "size_diff": 785
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
       "current_size": 22122,
-      "previous_size": 22084,
-      "size_diff": 38
+      "previous_size": 22122,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 30377,
-      "previous_size": 27174,
-      "size_diff": 3203
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 30446,
+      "previous_size": 30377,
+      "size_diff": 69
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
+      "commit_info": "aac762b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/aac762b",
       "current_size": 50949,
-      "previous_size": 50840,
-      "size_diff": 109
+      "previous_size": 50949,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "c76b9ef - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c76b9ef",
+      "commit_info": "aac762b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/aac762b",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "c76b9ef - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c76b9ef",
+      "commit_info": "aac762b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/aac762b",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "c76b9ef - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c76b9ef",
+      "commit_info": "aac762b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/aac762b",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "c76b9ef - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c76b9ef",
+      "commit_info": "aac762b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/aac762b",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "c76b9ef - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c76b9ef",
+      "commit_info": "aac762b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/aac762b",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "c76b9ef - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c76b9ef",
+      "commit_info": "aac762b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/aac762b",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
+      "commit_info": "aac762b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/aac762b",
       "current_size": 31501,
-      "previous_size": 30500,
-      "size_diff": 1001
+      "previous_size": 31501,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "c76b9ef - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c76b9ef",
+      "commit_info": "aac762b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/aac762b",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "c76b9ef - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c76b9ef",
+      "commit_info": "aac762b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/aac762b",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
-      "file": "demo/public/source/locales/en.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 400718,
-      "previous_size": 391149,
-      "size_diff": 9569
-    },
-    {
-      "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 436909,
-      "previous_size": 426698,
-      "size_diff": 10211
-    },
-    {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
       "current_size": 1435,
       "previous_size": 1435,
       "size_diff": 0
     },
     {
-      "file": "demo/tools/build_i18n.py",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 4555,
-      "previous_size": 3831,
-      "size_diff": 724
-    },
-    {
-      "file": "demo/tools/build_sql.py",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 15591,
-      "previous_size": 13692,
-      "size_diff": 1899
-    },
-    {
-      "file": "html/ui.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 38276,
-      "previous_size": 37675,
-      "size_diff": 601
-    },
-    {
-      "file": "images/map/README.txt",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 282,
-      "previous_size": 0,
-      "size_diff": 282
-    },
-    {
-      "file": "locales/en.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 407527,
-      "previous_size": 397769,
-      "size_diff": 9758
-    },
-    {
-      "file": "locales/fr.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 443716,
-      "previous_size": 433316,
-      "size_diff": 10400
-    },
-    {
-      "file": "server/files/watch.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 6755,
-      "previous_size": 0,
-      "size_diff": 6755
-    },
-    {
-      "file": "server/modules/alerts.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 5530,
-      "previous_size": 5400,
-      "size_diff": 130
-    },
-    {
-      "file": "server/modules/attendance.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 8006,
-      "previous_size": 0,
-      "size_diff": 8006
-    },
-    {
-      "file": "server/modules/callbacks/04_player_lists.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 13585,
-      "previous_size": 13524,
-      "size_diff": 61
-    },
-    {
-      "file": "server/modules/callbacks/07_world_tools.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 8084,
-      "previous_size": 8446,
-      "size_diff": -362
-    },
-    {
-      "file": "server/modules/economy.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 19012,
-      "previous_size": 0,
-      "size_diff": 19012
-    },
-    {
-      "file": "server/modules/file_changes.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 7390,
-      "previous_size": 0,
-      "size_diff": 7390
-    },
-    {
-      "file": "server/modules/job_config.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 23960,
-      "previous_size": 0,
-      "size_diff": 23960
+      "file": "demo/server.js",
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 17715,
+      "previous_size": 17691,
+      "size_diff": 24
     },
     {
       "file": "server/modules/live_map.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 7433,
-      "previous_size": 0,
-      "size_diff": 7433
-    },
-    {
-      "file": "server/modules/menu_tables.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 21665,
-      "previous_size": 15752,
-      "size_diff": 5913
-    },
-    {
-      "file": "server/modules/notes.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 5802,
-      "previous_size": 5338,
-      "size_diff": 464
-    },
-    {
-      "file": "server/modules/pictures.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 10338,
-      "previous_size": 10328,
-      "size_diff": 10
-    },
-    {
-      "file": "server/modules/player_history.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 8528,
-      "previous_size": 8283,
-      "size_diff": 245
-    },
-    {
-      "file": "server/modules/player_records.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 25676,
-      "previous_size": 22622,
-      "size_diff": 3054
-    },
-    {
-      "file": "server/modules/society.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 7514,
-      "previous_size": 7448,
-      "size_diff": 66
-    },
-    {
-      "file": "server/modules/tags.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 3957,
-      "previous_size": 0,
-      "size_diff": 3957
-    },
-    {
-      "file": "server/modules/voice_mutes.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 8732,
-      "previous_size": 0,
-      "size_diff": 8732
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 9312,
+      "previous_size": 7433,
+      "size_diff": 1879
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 47060,
-      "previous_size": 45312,
-      "size_diff": 1748
-    },
-    {
-      "file": "server/web/api.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 15400,
-      "previous_size": 15358,
-      "size_diff": 42
-    },
-    {
-      "file": "server/web/players.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 29180,
-      "previous_size": 28976,
-      "size_diff": 204
-    },
-    {
-      "file": "server/web/roles.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 7495,
-      "previous_size": 7136,
-      "size_diff": 359
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 47115,
+      "previous_size": 47060,
+      "size_diff": 55
     },
     {
       "file": "server/web/tracking.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 5885,
-      "previous_size": 0,
-      "size_diff": 5885
-    },
-    {
-      "file": "shared/images.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 5352,
-      "previous_size": 5287,
-      "size_diff": 65
-    },
-    {
-      "file": "shared/settings_schema.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 16042,
-      "previous_size": 14495,
-      "size_diff": 1547
-    },
-    {
-      "file": "sql/adminmenu.sql",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 30330,
-      "previous_size": 25554,
-      "size_diff": 4776
-    },
-    {
-      "file": "tests/icons.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 1993,
-      "previous_size": 0,
-      "size_diff": 1993
-    },
-    {
-      "file": "tests/lib/icons.txt",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 32158,
-      "previous_size": 0,
-      "size_diff": 32158
-    },
-    {
-      "file": "tests/lib/minisql.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 7625,
-      "previous_size": 7554,
-      "size_diff": 71
-    },
-    {
-      "file": "tests/lib/realsql.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 2965,
-      "previous_size": 0,
-      "size_diff": 2965
-    },
-    {
-      "file": "tests/lib/webmock.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 20304,
-      "previous_size": 19206,
-      "size_diff": 1098
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 5902,
+      "previous_size": 5885,
+      "size_diff": 17
     },
     {
       "file": "tests/live_map.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 5466,
-      "previous_size": 0,
-      "size_diff": 5466
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 8101,
+      "previous_size": 5466,
+      "size_diff": 2635
     },
     {
       "file": "tests/server/e2e.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 19462,
-      "previous_size": 16953,
-      "size_diff": 2509
-    },
-    {
-      "file": "tests/server/watch.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 4333,
-      "previous_size": 0,
-      "size_diff": 4333
-    },
-    {
-      "file": "tests/sql/run.sh",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 380,
-      "previous_size": 0,
-      "size_diff": 380
-    },
-    {
-      "file": "tests/sql/tracking.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 25018,
-      "previous_size": 0,
-      "size_diff": 25018
-    },
-    {
-      "file": "tests/tracking_menu.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 10352,
-      "previous_size": 0,
-      "size_diff": 10352
-    },
-    {
-      "file": "tests/ui_bridge.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 15263,
-      "previous_size": 13300,
-      "size_diff": 1963
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 19588,
+      "previous_size": 19462,
+      "size_diff": 126
     },
     {
       "file": "tests/web_connector.lua",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 21579,
-      "previous_size": 18164,
-      "size_diff": 3415
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 21621,
+      "previous_size": 21579,
+      "size_diff": 42
+    },
+    {
+      "file": "tests/web_panel.lua",
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 16947,
+      "previous_size": 16911,
+      "size_diff": 36
     },
     {
       "file": "web/app.css",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 36858,
-      "previous_size": 30250,
-      "size_diff": 6608
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 37053,
+      "previous_size": 36858,
+      "size_diff": 195
     },
     {
       "file": "web/app.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 147834,
-      "previous_size": 103310,
-      "size_diff": 44524
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 153212,
+      "previous_size": 147834,
+      "size_diff": 5378
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 52014,
-      "previous_size": 41028,
-      "size_diff": 10986
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 52630,
+      "previous_size": 52014,
+      "size_diff": 616
     },
     {
       "file": "web/index.html",
-      "commit_info": "0347fef - Server tracking, live map, and icons of the ox_lib menus (#84)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0347fef",
-      "current_size": 17748,
-      "previous_size": 14500,
-      "size_diff": 3248
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 17993,
+      "previous_size": 17748,
+      "size_diff": 245
+    },
+    {
+      "file": "web/map3d.js",
+      "commit_info": "b6b396e - Live map in 3D (#85)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6b396e",
+      "current_size": 13233,
+      "previous_size": 0,
+      "size_diff": 13233
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.434-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.435-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -9882,6 +9882,77 @@ web/app.js: Server tracking, live map, and icons of the ox_lib menus (#84) by ju
 web/i18n.js: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
 
 web/index.html: Server tracking, live map, and icons of the ox_lib menus (#84) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.435</strong> – 2026-12-25 11:55</summary>
+
+## Changelog for v1.2.435
+
+client/modules/live_map.lua: Live map in 3D (#85) by jumalley
+
+config/config.lua: Live map in 3D (#85) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Live map in 3D (#85) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Live map in 3D (#85) by jumalley
+
+demo/public/index.html: Live map in 3D (#85) by jumalley
+
+demo/public/source/config/config.lua: Live map in 3D (#85) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/manifest.json: Live map in 3D (#85) by jumalley
+
+demo/server.js: Live map in 3D (#85) by jumalley
+
+server/modules/live_map.lua: Live map in 3D (#85) by jumalley
+
+server/security/policy.lua: Live map in 3D (#85) by jumalley
+
+server/web/tracking.lua: Live map in 3D (#85) by jumalley
+
+tests/live_map.lua: Live map in 3D (#85) by jumalley
+
+tests/server/e2e.js: Live map in 3D (#85) by jumalley
+
+tests/web_connector.lua: Live map in 3D (#85) by jumalley
+
+tests/web_panel.lua: Live map in 3D (#85) by jumalley
+
+web/app.css: Live map in 3D (#85) by jumalley
+
+web/app.js: Live map in 3D (#85) by jumalley
+
+web/i18n.js: Live map in 3D (#85) by jumalley
+
+web/index.html: Live map in 3D (#85) by jumalley
+
+web/map3d.js: Live map in 3D (#85) by jumalley
 
 
 
