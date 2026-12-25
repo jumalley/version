@@ -1,649 +1,777 @@
 {
-  "version": "1.2.432",
+  "version": "1.2.433",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
   ],
   "file_changes": [
     {
-      "file": "client/modules/item_history.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 16066,
-      "previous_size": 16134,
-      "size_diff": -68
+      "file": "client/modules/catalogue.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 21310,
+      "previous_size": 0,
+      "size_diff": 21310
     },
     {
-      "file": "client/modules/onlineplayers.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 51436,
-      "previous_size": 51228,
-      "size_diff": 208
+      "file": "client/modules/main.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 4796,
+      "previous_size": 4723,
+      "size_diff": 73
     },
     {
-      "file": "client/modules/owned_vehicles.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 5504,
-      "previous_size": 5026,
-      "size_diff": 478
+      "file": "client/modules/pictures.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 2380,
+      "previous_size": 0,
+      "size_diff": 2380
     },
     {
-      "file": "client/modules/reports.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 33271,
-      "previous_size": 32320,
-      "size_diff": 951
+      "file": "client/modules/shells.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 4967,
+      "previous_size": 0,
+      "size_diff": 4967
     },
     {
-      "file": "client/modules/showdata/inventory.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 52382,
-      "previous_size": 51540,
-      "size_diff": 842
-    },
-    {
-      "file": "client/modules/showdata/main.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 13466,
-      "previous_size": 13156,
-      "size_diff": 310
-    },
-    {
-      "file": "client/modules/showdata/vehicles.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 23940,
-      "previous_size": 22979,
-      "size_diff": 961
+      "file": "client/modules/studio.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 15676,
+      "previous_size": 0,
+      "size_diff": 15676
     },
     {
       "file": "client/modules/weapons.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 5617,
-      "previous_size": 5669,
-      "size_diff": -52
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 0,
+      "previous_size": 5617,
+      "size_diff": -5617
+    },
+    {
+      "file": "client/modules/wiki.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 0,
+      "previous_size": 585,
+      "size_diff": -585
     },
     {
       "file": "client/ui/bridge.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 17742,
-      "previous_size": 17595,
-      "size_diff": 147
-    },
-    {
-      "file": "client/ui/reports.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 9376,
-      "previous_size": 8954,
-      "size_diff": 422
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 17806,
+      "previous_size": 17742,
+      "size_diff": 64
     },
     {
       "file": "config/config.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
-      "current_size": 26362,
-      "previous_size": 25694,
-      "size_diff": 668
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
+      "current_size": 27725,
+      "previous_size": 26362,
+      "size_diff": 1363
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 52044,
       "previous_size": 52044,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
-      "current_size": 30133,
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
+      "current_size": 30500,
       "previous_size": 30133,
-      "size_diff": 0
+      "size_diff": 367
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
-      "current_size": 26362,
-      "previous_size": 25694,
-      "size_diff": 668
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
+      "current_size": 27725,
+      "previous_size": 26362,
+      "size_diff": 1363
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 52044,
       "previous_size": 52044,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
-      "current_size": 30133,
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
+      "current_size": 30500,
       "previous_size": 30133,
-      "size_diff": 0
+      "size_diff": 367
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "commit_info": "179bbab - 🔖 Automatically increment version to v1.2.433",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/179bbab",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
+      "file": "demo/Dockerfile",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 2141,
+      "previous_size": 2102,
+      "size_diff": 39
+    },
+    {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 59142,
-      "previous_size": 58132,
-      "size_diff": 1010
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 61574,
+      "previous_size": 59142,
+      "size_diff": 2432
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "e72d671 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
-      "current_size": 160135,
-      "previous_size": 159672,
-      "size_diff": 463
+      "commit_info": "5d57d92 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5d57d92",
+      "current_size": 160560,
+      "previous_size": 160135,
+      "size_diff": 425
+    },
+    {
+      "file": "demo/public/assets/js/catalogue-data.js",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 131870,
+      "previous_size": 0,
+      "size_diff": 131870
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 82471,
-      "previous_size": 80562,
-      "size_diff": 1909
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 88365,
+      "previous_size": 82471,
+      "size_diff": 5894
+    },
+    {
+      "file": "demo/public/assets/js/docs.js",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 86815,
+      "previous_size": 86047,
+      "size_diff": 768
     },
     {
       "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 44667,
-      "previous_size": 44647,
-      "size_diff": 20
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 44430,
+      "previous_size": 44667,
+      "size_diff": -237
+    },
+    {
+      "file": "demo/public/assets/js/fr.manual.js",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 24462,
+      "previous_size": 24338,
+      "size_diff": 124
+    },
+    {
+      "file": "demo/public/assets/js/media.js",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 7347,
+      "previous_size": 7302,
+      "size_diff": 45
+    },
+    {
+      "file": "demo/public/assets/js/menus-catalogue.js",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 7263,
+      "previous_size": 0,
+      "size_diff": 7263
     },
     {
       "file": "demo/public/assets/js/menus-core.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 39191,
-      "previous_size": 39051,
-      "size_diff": 140
-    },
-    {
-      "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 59987,
-      "previous_size": 58790,
-      "size_diff": 1197
-    },
-    {
-      "file": "demo/public/assets/js/menus-reports.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 19856,
-      "previous_size": 19140,
-      "size_diff": 716
-    },
-    {
-      "file": "demo/public/assets/js/mock.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 15372,
-      "previous_size": 14718,
-      "size_diff": 654
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 38032,
+      "previous_size": 39191,
+      "size_diff": -1159
     },
     {
       "file": "demo/public/assets/js/oxlib.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 28994,
-      "previous_size": 28919,
-      "size_diff": 75
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 29030,
+      "previous_size": 28994,
+      "size_diff": 36
     },
     {
-      "file": "demo/public/assets/js/reports-strings.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 5275,
-      "previous_size": 5191,
-      "size_diff": 84
+      "file": "demo/public/assets/js/perms-data.js",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 22402,
+      "previous_size": 22157,
+      "size_diff": 245
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 21965,
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 22084,
       "previous_size": 21965,
-      "size_diff": 0
+      "size_diff": 119
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 25831,
-      "previous_size": 25173,
-      "size_diff": 658
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 27174,
+      "previous_size": 25831,
+      "size_diff": 1343
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "e72d671 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
+      "commit_info": "5d57d92 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5d57d92",
       "current_size": 50840,
       "previous_size": 50840,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "e72d671 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
+      "commit_info": "5d57d92 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5d57d92",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "e72d671 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
+      "commit_info": "5d57d92 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5d57d92",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "e72d671 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
+      "commit_info": "5d57d92 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5d57d92",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "e72d671 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
+      "commit_info": "5d57d92 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5d57d92",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "e72d671 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
+      "commit_info": "5d57d92 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5d57d92",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "e72d671 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
+      "commit_info": "5d57d92 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5d57d92",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "e72d671 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
-      "current_size": 30133,
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 30500,
       "previous_size": 30133,
-      "size_diff": 0
+      "size_diff": 367
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "e72d671 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
+      "commit_info": "5d57d92 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5d57d92",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "e72d671 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
+      "commit_info": "5d57d92 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5d57d92",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 382772,
-      "previous_size": 382645,
-      "size_diff": 127
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 391149,
+      "previous_size": 382772,
+      "size_diff": 8377
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 417827,
-      "previous_size": 417688,
-      "size_diff": 139
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 426698,
+      "previous_size": 417827,
+      "size_diff": 8871
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
       "current_size": 1435,
       "previous_size": 1435,
       "size_diff": 0
     },
     {
       "file": "demo/server.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 17389,
-      "previous_size": 17279,
-      "size_diff": 110
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 17691,
+      "previous_size": 17389,
+      "size_diff": 302
+    },
+    {
+      "file": "demo/tools/build_catalogue.py",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 6368,
+      "previous_size": 0,
+      "size_diff": 6368
     },
     {
       "file": "html/index.html",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 3615,
-      "previous_size": 3561,
-      "size_diff": 54
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 3651,
+      "previous_size": 3615,
+      "size_diff": 36
     },
     {
-      "file": "html/reports.css",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 14281,
-      "previous_size": 13378,
-      "size_diff": 903
-    },
-    {
-      "file": "html/reports.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 24800,
-      "previous_size": 24425,
-      "size_diff": 375
+      "file": "html/studio.js",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 8941,
+      "previous_size": 0,
+      "size_diff": 8941
     },
     {
       "file": "html/ui.css",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 18207,
-      "previous_size": 16350,
-      "size_diff": 1857
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 20105,
+      "previous_size": 18207,
+      "size_diff": 1898
     },
     {
       "file": "html/ui.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 37114,
-      "previous_size": 34903,
-      "size_diff": 2211
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 37675,
+      "previous_size": 37114,
+      "size_diff": 561
+    },
+    {
+      "file": "images/items/README.txt",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 128,
+      "previous_size": 0,
+      "size_diff": 128
+    },
+    {
+      "file": "images/objects/README.txt",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 128,
+      "previous_size": 0,
+      "size_diff": 128
+    },
+    {
+      "file": "images/peds/README.txt",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 128,
+      "previous_size": 0,
+      "size_diff": 128
+    },
+    {
+      "file": "images/shells/README.txt",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 128,
+      "previous_size": 0,
+      "size_diff": 128
+    },
+    {
+      "file": "images/vehicles/README.txt",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 128,
+      "previous_size": 0,
+      "size_diff": 128
+    },
+    {
+      "file": "images/weapons/README.txt",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 128,
+      "previous_size": 0,
+      "size_diff": 128
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 389221,
-      "previous_size": 389091,
-      "size_diff": 130
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 397769,
+      "previous_size": 389221,
+      "size_diff": 8548
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 424274,
-      "previous_size": 424132,
-      "size_diff": 142
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 433316,
+      "previous_size": 424274,
+      "size_diff": 9042
     },
     {
-      "file": "server/modules/player_records.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 22622,
-      "previous_size": 22534,
-      "size_diff": 88
+      "file": "server/custom/inventory/jaksam.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 4739,
+      "previous_size": 4646,
+      "size_diff": 93
     },
     {
-      "file": "server/modules/reports.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 48413,
-      "previous_size": 47935,
-      "size_diff": 478
+      "file": "server/data/objects.txt",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 320341,
+      "previous_size": 0,
+      "size_diff": 320341
+    },
+    {
+      "file": "server/modules/catalogue.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 15743,
+      "previous_size": 0,
+      "size_diff": 15743
+    },
+    {
+      "file": "server/modules/pictures.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 10328,
+      "previous_size": 0,
+      "size_diff": 10328
+    },
+    {
+      "file": "server/security/policy.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 45312,
+      "previous_size": 44668,
+      "size_diff": 644
+    },
+    {
+      "file": "server/web/api.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 15358,
+      "previous_size": 15338,
+      "size_diff": 20
+    },
+    {
+      "file": "server/web/catalogue.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 3831,
+      "previous_size": 0,
+      "size_diff": 3831
     },
     {
       "file": "server/web/http.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 9132,
-      "previous_size": 8148,
-      "size_diff": 984
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 9747,
+      "previous_size": 9132,
+      "size_diff": 615
     },
     {
-      "file": "server/web/players.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 28976,
-      "previous_size": 28206,
-      "size_diff": 770
+      "file": "server/web/roles.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 7136,
+      "previous_size": 7064,
+      "size_diff": 72
+    },
+    {
+      "file": "shared/catalogue.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 22102,
+      "previous_size": 0,
+      "size_diff": 22102
     },
     {
       "file": "shared/images.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 2851,
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 5287,
+      "previous_size": 2851,
+      "size_diff": 2436
+    },
+    {
+      "file": "shared/ped_models.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 13522,
       "previous_size": 0,
-      "size_diff": 2851
+      "size_diff": 13522
     },
     {
       "file": "shared/vehicle_models.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 8267,
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 17657,
+      "previous_size": 8267,
+      "size_diff": 9390
+    },
+    {
+      "file": "shared/weapon_models.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 3781,
       "previous_size": 0,
-      "size_diff": 8267
+      "size_diff": 3781
+    },
+    {
+      "file": "tests/catalogue.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 8638,
+      "previous_size": 0,
+      "size_diff": 8638
+    },
+    {
+      "file": "tests/catalogue_menu.lua",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 14369,
+      "previous_size": 0,
+      "size_diff": 14369
     },
     {
       "file": "tests/images.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 2605,
-      "previous_size": 0,
-      "size_diff": 2605
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 3708,
+      "previous_size": 2605,
+      "size_diff": 1103
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 18902,
-      "previous_size": 18826,
-      "size_diff": 76
-    },
-    {
-      "file": "tests/reports_menu.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 8546,
-      "previous_size": 8273,
-      "size_diff": 273
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 19206,
+      "previous_size": 18902,
+      "size_diff": 304
     },
     {
       "file": "tests/server/e2e.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 14354,
-      "previous_size": 13909,
-      "size_diff": 445
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 16953,
+      "previous_size": 14354,
+      "size_diff": 2599
     },
     {
-      "file": "tests/staff_tools.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 20249,
-      "previous_size": 20029,
-      "size_diff": 220
-    },
-    {
-      "file": "tests/web_panel.lua",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 16911,
-      "previous_size": 15663,
-      "size_diff": 1248
+      "file": "tests/server/studio.js",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 3699,
+      "previous_size": 0,
+      "size_diff": 3699
     },
     {
       "file": "web/app.css",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 27709,
-      "previous_size": 26345,
-      "size_diff": 1364
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 30250,
+      "previous_size": 27709,
+      "size_diff": 2541
     },
     {
       "file": "web/app.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 96776,
-      "previous_size": 95706,
-      "size_diff": 1070
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 103310,
+      "previous_size": 96776,
+      "size_diff": 6534
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
-      "current_size": 34195,
-      "previous_size": 34240,
-      "size_diff": -45
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 41028,
+      "previous_size": 34195,
+      "size_diff": 6833
+    },
+    {
+      "file": "web/index.html",
+      "commit_info": "9aa7a1f - Catalogue of the server, own pictures and photo studio (#83)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9aa7a1f",
+      "current_size": 14500,
+      "previous_size": 13651,
+      "size_diff": 849
     }
   ]
 }

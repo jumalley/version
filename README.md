@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.432-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.433-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -9494,6 +9494,167 @@ web/app.css: Real pictures and bars instead of text (#82) by jumalley
 web/app.js: Real pictures and bars instead of text (#82) by jumalley
 
 web/i18n.js: Real pictures and bars instead of text (#82) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.433</strong> – 2026-12-25 10:50</summary>
+
+## Changelog for v1.2.433
+
+client/modules/catalogue.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+client/modules/main.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+client/modules/pictures.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+client/modules/shells.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+client/modules/studio.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+client/modules/weapons.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+client/modules/wiki.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+client/ui/bridge.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+config/config.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+config/perms.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/Dockerfile: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/catalogue-data.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/assets/js/docs-pages.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/assets/js/docs.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/assets/js/fr.generated.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/assets/js/fr.manual.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/assets/js/media.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/assets/js/menus-catalogue.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/assets/js/menus-core.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/assets/js/oxlib.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/assets/js/perms-data.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/index.html: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/source/config/config.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/source/locales/fr.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/public/source/manifest.json: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/server.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+demo/tools/build_catalogue.py: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+html/index.html: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+html/studio.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+html/ui.css: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+html/ui.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+images/items/README.txt: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+images/objects/README.txt: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+images/peds/README.txt: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+images/shells/README.txt: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+images/vehicles/README.txt: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+images/weapons/README.txt: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+locales/en.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+locales/fr.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+server/custom/inventory/jaksam.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+server/data/objects.txt: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+server/modules/catalogue.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+server/modules/pictures.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+server/security/policy.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+server/web/api.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+server/web/catalogue.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+server/web/http.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+server/web/roles.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+shared/catalogue.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+shared/images.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+shared/ped_models.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+shared/vehicle_models.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+shared/weapon_models.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+tests/catalogue.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+tests/catalogue_menu.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+tests/images.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+tests/lib/webmock.lua: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+tests/server/e2e.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+tests/server/studio.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+web/app.css: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+web/app.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+web/i18n.js: Catalogue of the server, own pictures and photo studio (#83) by jumalley
+
+web/index.html: Catalogue of the server, own pictures and photo studio (#83) by jumalley
 
 
 
