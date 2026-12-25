@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.436-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.437-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -9994,6 +9994,85 @@ web/app.css: Live map: realistic rendering (#86) by jumalley
 web/app.js: Live map: realistic rendering (#86) by jumalley
 
 web/map3d.js: Live map: realistic rendering (#86) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.437</strong> – 2026-12-25 12:30</summary>
+
+## Changelog for v1.2.437
+
+client/modules/catalogue.lua: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+client/modules/studio.lua: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+config/config.lua: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/catalogue-data.js: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+demo/public/assets/js/docs-pages.js: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+demo/public/assets/js/menus-catalogue.js: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+demo/public/index.html: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+demo/public/source/config/config.lua: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+demo/public/source/locales/fr.lua: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+demo/public/source/manifest.json: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+html/studio.js: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+images/map/README.txt: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+locales/en.lua: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+locales/fr.lua: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+server/modules/live_map.lua: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+tests/catalogue_menu.lua: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+tests/live_map.lua: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+tests/server/studio.js: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+web/app.css: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+web/app.js: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+web/i18n.js: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+web/map3d.js: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
 
 
 

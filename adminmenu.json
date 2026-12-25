@@ -1,313 +1,457 @@
 {
-  "version": "1.2.436",
+  "version": "1.2.437",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
   ],
   "file_changes": [
     {
+      "file": "client/modules/catalogue.lua",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 21946,
+      "previous_size": 21329,
+      "size_diff": 617
+    },
+    {
+      "file": "client/modules/studio.lua",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 20220,
+      "previous_size": 15676,
+      "size_diff": 4544
+    },
+    {
       "file": "config/config.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
-      "current_size": 31042,
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
+      "current_size": 31169,
       "previous_size": 31042,
-      "size_diff": 0
+      "size_diff": 127
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 31501,
       "previous_size": 31501,
       "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
-      "current_size": 31042,
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
+      "current_size": 31169,
       "previous_size": 31042,
-      "size_diff": 0
+      "size_diff": 127
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 31501,
       "previous_size": 31501,
       "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "445cfb2 - 🔖 Automatically increment version to v1.2.436",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/445cfb2",
+      "commit_info": "57a45b9 - 🔖 Automatically increment version to v1.2.437",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/57a45b9",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "41bddc0 - Live map: realistic rendering (#86)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/41bddc0",
-      "current_size": 88036,
-      "previous_size": 84043,
-      "size_diff": 3993
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 88652,
+      "previous_size": 88036,
+      "size_diff": 616
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "5fb13af - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/5fb13af",
-      "current_size": 161845,
-      "previous_size": 161444,
-      "size_diff": 401
+      "commit_info": "915bbf1 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/915bbf1",
+      "current_size": 162261,
+      "previous_size": 161845,
+      "size_diff": 416
     },
     {
-      "file": "demo/public/source/config/config.lua",
-      "commit_info": "5fb13af - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/5fb13af",
-      "current_size": 30446,
-      "previous_size": 30446,
+      "file": "demo/public/assets/js/catalogue-data.js",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 132556,
+      "previous_size": 131870,
+      "size_diff": 686
+    },
+    {
+      "file": "demo/public/assets/js/docs-pages.js",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 102338,
+      "previous_size": 101641,
+      "size_diff": 697
+    },
+    {
+      "file": "demo/public/assets/js/menus-catalogue.js",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 7539,
+      "previous_size": 7263,
+      "size_diff": 276
+    },
+    {
+      "file": "demo/public/index.html",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 22122,
+      "previous_size": 22122,
       "size_diff": 0
     },
     {
+      "file": "demo/public/source/config/config.lua",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 30573,
+      "previous_size": 30446,
+      "size_diff": 127
+    },
+    {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "5fb13af - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/5fb13af",
+      "commit_info": "915bbf1 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/915bbf1",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "5fb13af - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/5fb13af",
+      "commit_info": "915bbf1 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/915bbf1",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "5fb13af - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/5fb13af",
+      "commit_info": "915bbf1 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/915bbf1",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "5fb13af - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/5fb13af",
+      "commit_info": "915bbf1 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/915bbf1",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "5fb13af - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/5fb13af",
+      "commit_info": "915bbf1 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/915bbf1",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "5fb13af - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/5fb13af",
+      "commit_info": "915bbf1 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/915bbf1",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "5fb13af - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/5fb13af",
+      "commit_info": "915bbf1 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/915bbf1",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "5fb13af - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/5fb13af",
+      "commit_info": "915bbf1 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/915bbf1",
       "current_size": 31501,
       "previous_size": 31501,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "5fb13af - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/5fb13af",
+      "commit_info": "915bbf1 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/915bbf1",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "5fb13af - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/5fb13af",
+      "commit_info": "915bbf1 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/915bbf1",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
+      "file": "demo/public/source/locales/en.lua",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 401108,
+      "previous_size": 400718,
+      "size_diff": 390
+    },
+    {
+      "file": "demo/public/source/locales/fr.lua",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 437339,
+      "previous_size": 436909,
+      "size_diff": 430
+    },
+    {
+      "file": "demo/public/source/manifest.json",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 1435,
+      "previous_size": 1435,
+      "size_diff": 0
+    },
+    {
+      "file": "html/studio.js",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 10089,
+      "previous_size": 8941,
+      "size_diff": 1148
+    },
+    {
+      "file": "images/map/README.txt",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 463,
+      "previous_size": 282,
+      "size_diff": 181
+    },
+    {
+      "file": "locales/en.lua",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 407921,
+      "previous_size": 407527,
+      "size_diff": 394
+    },
+    {
+      "file": "locales/fr.lua",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 444150,
+      "previous_size": 443716,
+      "size_diff": 434
+    },
+    {
+      "file": "server/modules/live_map.lua",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 9854,
+      "previous_size": 9312,
+      "size_diff": 542
+    },
+    {
+      "file": "tests/catalogue_menu.lua",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 15264,
+      "previous_size": 14369,
+      "size_diff": 895
+    },
+    {
+      "file": "tests/live_map.lua",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 8293,
+      "previous_size": 8101,
+      "size_diff": 192
+    },
+    {
+      "file": "tests/server/studio.js",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 4685,
+      "previous_size": 3699,
+      "size_diff": 986
+    },
+    {
       "file": "web/app.css",
-      "commit_info": "41bddc0 - Live map: realistic rendering (#86)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/41bddc0",
-      "current_size": 37051,
-      "previous_size": 37053,
-      "size_diff": -2
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 37065,
+      "previous_size": 37051,
+      "size_diff": 14
     },
     {
       "file": "web/app.js",
-      "commit_info": "41bddc0 - Live map: realistic rendering (#86)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/41bddc0",
-      "current_size": 154955,
-      "previous_size": 153212,
-      "size_diff": 1743
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 159473,
+      "previous_size": 154955,
+      "size_diff": 4518
+    },
+    {
+      "file": "web/i18n.js",
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 52694,
+      "previous_size": 52630,
+      "size_diff": 64
     },
     {
       "file": "web/map3d.js",
-      "commit_info": "41bddc0 - Live map: realistic rendering (#86)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/41bddc0",
-      "current_size": 22842,
-      "previous_size": 13233,
-      "size_diff": 9609
+      "commit_info": "40600f4 - Live map: real plan in 2D, map photographed from the sky in game (#87)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/40600f4",
+      "current_size": 22958,
+      "previous_size": 22842,
+      "size_diff": 116
     }
   ]
 }
