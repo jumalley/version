@@ -1,5 +1,5 @@
 {
-  "version": "1.2.438",
+  "version": "1.2.439",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,379 +7,443 @@
   "file_changes": [
     {
       "file": "config/config.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
-      "current_size": 31409,
-      "previous_size": 31169,
-      "size_diff": 240
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
+      "current_size": 31785,
+      "previous_size": 31409,
+      "size_diff": 376
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 31501,
       "previous_size": 31501,
       "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
-      "current_size": 31409,
-      "previous_size": 31169,
-      "size_diff": 240
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
+      "current_size": 31785,
+      "previous_size": 31409,
+      "size_diff": 376
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 31501,
       "previous_size": 31501,
       "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "c379618 - 🔖 Automatically increment version to v1.2.438",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c379618",
+      "commit_info": "8c40dae - 🔖 Automatically increment version to v1.2.439",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8c40dae",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
+      "file": "demo/admin/paneldemo/demo-api.js",
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 81464,
+      "previous_size": 88652,
+      "size_diff": -7188
+    },
+    {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "195c920 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/195c920",
-      "current_size": 162712,
-      "previous_size": 162261,
-      "size_diff": 451
+      "commit_info": "fa9216b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa9216b",
+      "current_size": 163150,
+      "previous_size": 162712,
+      "size_diff": 438
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
-      "current_size": 103285,
-      "previous_size": 102338,
-      "size_diff": 947
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 104302,
+      "previous_size": 103285,
+      "size_diff": 1017
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
       "current_size": 22122,
       "previous_size": 22122,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
-      "current_size": 30812,
-      "previous_size": 30573,
-      "size_diff": 239
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 31186,
+      "previous_size": 30812,
+      "size_diff": 374
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "195c920 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/195c920",
+      "commit_info": "fa9216b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa9216b",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "195c920 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/195c920",
+      "commit_info": "fa9216b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa9216b",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "195c920 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/195c920",
+      "commit_info": "fa9216b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa9216b",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "195c920 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/195c920",
+      "commit_info": "fa9216b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa9216b",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "195c920 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/195c920",
+      "commit_info": "fa9216b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa9216b",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "195c920 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/195c920",
+      "commit_info": "fa9216b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa9216b",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "195c920 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/195c920",
+      "commit_info": "fa9216b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa9216b",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "195c920 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/195c920",
+      "commit_info": "fa9216b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa9216b",
       "current_size": 31501,
       "previous_size": 31501,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "195c920 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/195c920",
+      "commit_info": "fa9216b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa9216b",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "195c920 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/195c920",
+      "commit_info": "fa9216b - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa9216b",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
       "current_size": 1435,
       "previous_size": 1435,
       "size_diff": 0
     },
     {
+      "file": "demo/server.js",
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 17859,
+      "previous_size": 17715,
+      "size_diff": 144
+    },
+    {
       "file": "server/modules/live_map.lua",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
-      "current_size": 10012,
-      "previous_size": 9854,
-      "size_diff": 158
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 10833,
+      "previous_size": 10012,
+      "size_diff": 821
     },
     {
       "file": "server/web/http.lua",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
-      "current_size": 9874,
-      "previous_size": 9747,
-      "size_diff": 127
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 9908,
+      "previous_size": 9874,
+      "size_diff": 34
     },
     {
       "file": "server/web/map_model.lua",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
-      "current_size": 3154,
-      "previous_size": 0,
-      "size_diff": 3154
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 3497,
+      "previous_size": 3154,
+      "size_diff": 343
     },
     {
-      "file": "tests/lib/webmock.lua",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
-      "current_size": 20367,
-      "previous_size": 20304,
-      "size_diff": 63
+      "file": "server/web/roles.lua",
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 7522,
+      "previous_size": 7495,
+      "size_diff": 27
+    },
+    {
+      "file": "server/web/tracking.lua",
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 6861,
+      "previous_size": 5902,
+      "size_diff": 959
+    },
+    {
+      "file": "tests/live_map.lua",
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 8445,
+      "previous_size": 8293,
+      "size_diff": 152
     },
     {
       "file": "tests/server/e2e.js",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
-      "current_size": 20048,
-      "previous_size": 19588,
-      "size_diff": 460
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 21043,
+      "previous_size": 20048,
+      "size_diff": 995
+    },
+    {
+      "file": "tests/web_connector.lua",
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 22629,
+      "previous_size": 21621,
+      "size_diff": 1008
     },
     {
       "file": "tests/web_panel.lua",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
-      "current_size": 18655,
-      "previous_size": 16947,
-      "size_diff": 1708
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 18828,
+      "previous_size": 18655,
+      "size_diff": 173
+    },
+    {
+      "file": "web/app.css",
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 38933,
+      "previous_size": 37065,
+      "size_diff": 1868
     },
     {
       "file": "web/app.js",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
-      "current_size": 161874,
-      "previous_size": 159473,
-      "size_diff": 2401
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 164690,
+      "previous_size": 161874,
+      "size_diff": 2816
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
-      "current_size": 52918,
-      "previous_size": 52694,
-      "size_diff": 224
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 54799,
+      "previous_size": 52918,
+      "size_diff": 1881
     },
     {
-      "file": "web/map3d-model.js",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
-      "current_size": 6557,
-      "previous_size": 0,
-      "size_diff": 6557
+      "file": "web/index.html",
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 18200,
+      "previous_size": 17993,
+      "size_diff": 207
     },
     {
       "file": "web/map3d.js",
-      "commit_info": "82de934 - Live map: 3D model of the map from another resource (#88)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/82de934",
-      "current_size": 28773,
-      "previous_size": 22958,
-      "size_diff": 5815
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 9944,
+      "previous_size": 28773,
+      "size_diff": -18829
+    },
+    {
+      "file": "web/three-lib.js",
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 556638,
+      "previous_size": 0,
+      "size_diff": 556638
+    },
+    {
+      "file": "web/zones.js",
+      "commit_info": "13c4e18 - Live map: the GTA V map by satellite and in 3D (three.js), zones (#89)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/13c4e18",
+      "current_size": 19436,
+      "previous_size": 0,
+      "size_diff": 19436
     }
   ]
 }
