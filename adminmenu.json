@@ -1,745 +1,649 @@
 {
-  "version": "1.2.431",
+  "version": "1.2.432",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
   ],
   "file_changes": [
     {
+      "file": "client/modules/item_history.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 16066,
+      "previous_size": 16134,
+      "size_diff": -68
+    },
+    {
+      "file": "client/modules/onlineplayers.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 51436,
+      "previous_size": 51228,
+      "size_diff": 208
+    },
+    {
+      "file": "client/modules/owned_vehicles.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 5504,
+      "previous_size": 5026,
+      "size_diff": 478
+    },
+    {
       "file": "client/modules/reports.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 32320,
-      "previous_size": 17113,
-      "size_diff": 15207
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 33271,
+      "previous_size": 32320,
+      "size_diff": 951
     },
     {
-      "file": "client/modules/settings/config_menu.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 19662,
-      "previous_size": 19604,
-      "size_diff": 58
+      "file": "client/modules/showdata/inventory.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 52382,
+      "previous_size": 51540,
+      "size_diff": 842
     },
     {
-      "file": "client/modules/settings/staff_stats.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 2931,
-      "previous_size": 2776,
-      "size_diff": 155
+      "file": "client/modules/showdata/main.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 13466,
+      "previous_size": 13156,
+      "size_diff": 310
     },
     {
-      "file": "client/ui/home.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 2037,
-      "previous_size": 2010,
-      "size_diff": 27
+      "file": "client/modules/showdata/vehicles.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 23940,
+      "previous_size": 22979,
+      "size_diff": 961
+    },
+    {
+      "file": "client/modules/weapons.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 5617,
+      "previous_size": 5669,
+      "size_diff": -52
+    },
+    {
+      "file": "client/ui/bridge.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 17742,
+      "previous_size": 17595,
+      "size_diff": 147
     },
     {
       "file": "client/ui/reports.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 8954,
-      "previous_size": 0,
-      "size_diff": 8954
-    },
-    {
-      "file": "config/cfg/server.cfg.example",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 4166,
-      "previous_size": 4043,
-      "size_diff": 123
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 9376,
+      "previous_size": 8954,
+      "size_diff": 422
     },
     {
       "file": "config/config.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
-      "current_size": 25694,
-      "previous_size": 23320,
-      "size_diff": 2374
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "current_size": 26362,
+      "previous_size": 25694,
+      "size_diff": 668
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 52044,
       "previous_size": 52044,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 30133,
-      "previous_size": 30130,
-      "size_diff": 3
+      "previous_size": 30133,
+      "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 4657,
-      "previous_size": 4523,
-      "size_diff": 134
+      "previous_size": 4657,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
-      "current_size": 25694,
-      "previous_size": 23320,
-      "size_diff": 2374
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
+      "current_size": 26362,
+      "previous_size": 25694,
+      "size_diff": 668
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 52044,
       "previous_size": 52044,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 30133,
-      "previous_size": 30130,
-      "size_diff": 3
+      "previous_size": 30133,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "71dac97 - 🔖 Automatically increment version to v1.2.431",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/71dac97",
+      "commit_info": "037a905 - 🔖 Automatically increment version to v1.2.432",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/037a905",
       "current_size": 4657,
-      "previous_size": 4523,
-      "size_diff": 134
-    },
-    {
-      "file": "demo/Dockerfile",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 2102,
-      "previous_size": 2069,
-      "size_diff": 33
+      "previous_size": 4657,
+      "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 58132,
-      "previous_size": 54476,
-      "size_diff": 3656
-    },
-    {
-      "file": "demo/public/assets/css/style.css",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 99049,
-      "previous_size": 98947,
-      "size_diff": 102
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 59142,
+      "previous_size": 58132,
+      "size_diff": 1010
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "b9361a1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b9361a1",
-      "current_size": 159672,
-      "previous_size": 159233,
-      "size_diff": 439
-    },
-    {
-      "file": "demo/public/assets/js/app.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 90367,
-      "previous_size": 90205,
-      "size_diff": 162
+      "commit_info": "e72d671 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
+      "current_size": 160135,
+      "previous_size": 159672,
+      "size_diff": 463
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 80562,
-      "previous_size": 73662,
-      "size_diff": 6900
-    },
-    {
-      "file": "demo/public/assets/js/docs.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 86047,
-      "previous_size": 86245,
-      "size_diff": -198
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 82471,
+      "previous_size": 80562,
+      "size_diff": 1909
     },
     {
       "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 44647,
-      "previous_size": 41475,
-      "size_diff": 3172
-    },
-    {
-      "file": "demo/public/assets/js/fr.manual.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 24338,
-      "previous_size": 24201,
-      "size_diff": 137
-    },
-    {
-      "file": "demo/public/assets/js/guides.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 55702,
-      "previous_size": 55468,
-      "size_diff": 234
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 44667,
+      "previous_size": 44647,
+      "size_diff": 20
     },
     {
       "file": "demo/public/assets/js/menus-core.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 39051,
-      "previous_size": 41752,
-      "size_diff": -2701
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 39191,
+      "previous_size": 39051,
+      "size_diff": 140
+    },
+    {
+      "file": "demo/public/assets/js/menus-player.js",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 59987,
+      "previous_size": 58790,
+      "size_diff": 1197
     },
     {
       "file": "demo/public/assets/js/menus-reports.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 19140,
-      "previous_size": 0,
-      "size_diff": 19140
-    },
-    {
-      "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 53364,
-      "previous_size": 52411,
-      "size_diff": 953
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 19856,
+      "previous_size": 19140,
+      "size_diff": 716
     },
     {
       "file": "demo/public/assets/js/mock.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 14718,
-      "previous_size": 13098,
-      "size_diff": 1620
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 15372,
+      "previous_size": 14718,
+      "size_diff": 654
     },
     {
       "file": "demo/public/assets/js/oxlib.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 28919,
-      "previous_size": 28346,
-      "size_diff": 573
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 28994,
+      "previous_size": 28919,
+      "size_diff": 75
     },
     {
       "file": "demo/public/assets/js/reports-strings.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 5191,
-      "previous_size": 0,
-      "size_diff": 5191
-    },
-    {
-      "file": "demo/public/assets/js/site-data.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 50645,
-      "previous_size": 50429,
-      "size_diff": 216
-    },
-    {
-      "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 42900,
-      "previous_size": 40439,
-      "size_diff": 2461
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 5275,
+      "previous_size": 5191,
+      "size_diff": 84
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
       "current_size": 21965,
-      "previous_size": 21847,
-      "size_diff": 118
-    },
-    {
-      "file": "demo/public/source/config/cfg/server.cfg.example",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 4105,
-      "previous_size": 3991,
-      "size_diff": 114
+      "previous_size": 21965,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 25173,
-      "previous_size": 22824,
-      "size_diff": 2349
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 25831,
+      "previous_size": 25173,
+      "size_diff": 658
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "b9361a1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b9361a1",
+      "commit_info": "e72d671 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
       "current_size": 50840,
       "previous_size": 50840,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "b9361a1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b9361a1",
+      "commit_info": "e72d671 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "b9361a1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b9361a1",
+      "commit_info": "e72d671 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "b9361a1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b9361a1",
+      "commit_info": "e72d671 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "b9361a1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b9361a1",
+      "commit_info": "e72d671 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "b9361a1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b9361a1",
+      "commit_info": "e72d671 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "b9361a1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b9361a1",
+      "commit_info": "e72d671 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
+      "commit_info": "e72d671 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
       "current_size": 30133,
-      "previous_size": 30130,
-      "size_diff": 3
+      "previous_size": 30133,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "b9361a1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b9361a1",
+      "commit_info": "e72d671 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
+      "commit_info": "e72d671 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e72d671",
       "current_size": 4621,
-      "previous_size": 4496,
-      "size_diff": 125
+      "previous_size": 4621,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 382645,
-      "previous_size": 377410,
-      "size_diff": 5235
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 382772,
+      "previous_size": 382645,
+      "size_diff": 127
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 417688,
-      "previous_size": 412162,
-      "size_diff": 5526
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 417827,
+      "previous_size": 417688,
+      "size_diff": 139
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
       "current_size": 1435,
       "previous_size": 1435,
       "size_diff": 0
     },
     {
       "file": "demo/server.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 17279,
-      "previous_size": 17250,
-      "size_diff": 29
-    },
-    {
-      "file": "demo/tools/build_i18n.py",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 3831,
-      "previous_size": 3090,
-      "size_diff": 741
-    },
-    {
-      "file": "demo/tools/build_sql.py",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 13692,
-      "previous_size": 13063,
-      "size_diff": 629
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 17389,
+      "previous_size": 17279,
+      "size_diff": 110
     },
     {
       "file": "html/index.html",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 3561,
-      "previous_size": 3320,
-      "size_diff": 241
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 3615,
+      "previous_size": 3561,
+      "size_diff": 54
     },
     {
       "file": "html/reports.css",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 13378,
-      "previous_size": 0,
-      "size_diff": 13378
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 14281,
+      "previous_size": 13378,
+      "size_diff": 903
     },
     {
       "file": "html/reports.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 24425,
-      "previous_size": 0,
-      "size_diff": 24425
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 24800,
+      "previous_size": 24425,
+      "size_diff": 375
+    },
+    {
+      "file": "html/ui.css",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 18207,
+      "previous_size": 16350,
+      "size_diff": 1857
     },
     {
       "file": "html/ui.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 34903,
-      "previous_size": 34847,
-      "size_diff": 56
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 37114,
+      "previous_size": 34903,
+      "size_diff": 2211
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 389091,
-      "previous_size": 383770,
-      "size_diff": 5321
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 389221,
+      "previous_size": 389091,
+      "size_diff": 130
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 424132,
-      "previous_size": 418520,
-      "size_diff": 5612
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 424274,
+      "previous_size": 424132,
+      "size_diff": 142
     },
     {
-      "file": "server/modules/alerts.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 5400,
-      "previous_size": 5400,
-      "size_diff": 0
-    },
-    {
-      "file": "server/modules/diagnostics.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 5325,
-      "previous_size": 5275,
-      "size_diff": 50
-    },
-    {
-      "file": "server/modules/logs/webhooks.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 6669,
-      "previous_size": 5167,
-      "size_diff": 1502
-    },
-    {
-      "file": "server/modules/menu_tables.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 15752,
-      "previous_size": 13778,
-      "size_diff": 1974
+      "file": "server/modules/player_records.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 22622,
+      "previous_size": 22534,
+      "size_diff": 88
     },
     {
       "file": "server/modules/reports.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 47935,
-      "previous_size": 22171,
-      "size_diff": 25764
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 48413,
+      "previous_size": 47935,
+      "size_diff": 478
     },
     {
-      "file": "server/modules/staff_stats.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 6192,
-      "previous_size": 5969,
-      "size_diff": 223
-    },
-    {
-      "file": "server/security/policy.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 44668,
-      "previous_size": 44152,
-      "size_diff": 516
+      "file": "server/web/http.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 9132,
+      "previous_size": 8148,
+      "size_diff": 984
     },
     {
       "file": "server/web/players.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 28206,
-      "previous_size": 26524,
-      "size_diff": 1682
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 28976,
+      "previous_size": 28206,
+      "size_diff": 770
     },
     {
-      "file": "shared/reports.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 888,
+      "file": "shared/images.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 2851,
       "previous_size": 0,
-      "size_diff": 888
+      "size_diff": 2851
     },
     {
-      "file": "shared/settings_schema.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 14495,
-      "previous_size": 13813,
-      "size_diff": 682
+      "file": "shared/vehicle_models.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 8267,
+      "previous_size": 0,
+      "size_diff": 8267
     },
     {
-      "file": "sql/adminmenu.sql",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 25554,
-      "previous_size": 24099,
-      "size_diff": 1455
-    },
-    {
-      "file": "tests/config_update.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 7369,
-      "previous_size": 7167,
-      "size_diff": 202
-    },
-    {
-      "file": "tests/lib/minisql.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 7554,
-      "previous_size": 7433,
-      "size_diff": 121
+      "file": "tests/images.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 2605,
+      "previous_size": 0,
+      "size_diff": 2605
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 18826,
-      "previous_size": 18834,
-      "size_diff": -8
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 18902,
+      "previous_size": 18826,
+      "size_diff": 76
     },
     {
       "file": "tests/reports_menu.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 8273,
-      "previous_size": 0,
-      "size_diff": 8273
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 8546,
+      "previous_size": 8273,
+      "size_diff": 273
+    },
+    {
+      "file": "tests/server/e2e.js",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 14354,
+      "previous_size": 13909,
+      "size_diff": 445
     },
     {
       "file": "tests/staff_tools.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 20029,
-      "previous_size": 13220,
-      "size_diff": 6809
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 20249,
+      "previous_size": 20029,
+      "size_diff": 220
     },
     {
-      "file": "tests/web_connector.lua",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 18164,
-      "previous_size": 17057,
-      "size_diff": 1107
+      "file": "tests/web_panel.lua",
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 16911,
+      "previous_size": 15663,
+      "size_diff": 1248
     },
     {
       "file": "web/app.css",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 26345,
-      "previous_size": 22578,
-      "size_diff": 3767
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 27709,
+      "previous_size": 26345,
+      "size_diff": 1364
     },
     {
       "file": "web/app.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 95706,
-      "previous_size": 88348,
-      "size_diff": 7358
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 96776,
+      "previous_size": 95706,
+      "size_diff": 1070
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 34240,
-      "previous_size": 32230,
-      "size_diff": 2010
-    },
-    {
-      "file": "web/index.html",
-      "commit_info": "7da68b2 - Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7da68b2",
-      "current_size": 13651,
-      "previous_size": 13501,
-      "size_diff": 150
+      "commit_info": "43f0928 - Real pictures and bars instead of text (#82)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/43f0928",
+      "current_size": 34195,
+      "previous_size": 34240,
+      "size_diff": -45
     }
   ]
 }

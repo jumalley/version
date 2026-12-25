@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.431-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.432-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -9367,6 +9367,133 @@ web/app.js: Reports: chat window, one-click reports, staff-only messages, tags, 
 web/i18n.js: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
 
 web/index.html: Reports: chat window, one-click reports, staff-only messages, tags, timeline (#81) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.432</strong> – 2026-12-25 01:35</summary>
+
+## Changelog for v1.2.432
+
+client/modules/item_history.lua: Real pictures and bars instead of text (#82) by jumalley
+
+client/modules/onlineplayers.lua: Real pictures and bars instead of text (#82) by jumalley
+
+client/modules/owned_vehicles.lua: Real pictures and bars instead of text (#82) by jumalley
+
+client/modules/reports.lua: Real pictures and bars instead of text (#82) by jumalley
+
+client/modules/showdata/inventory.lua: Real pictures and bars instead of text (#82) by jumalley
+
+client/modules/showdata/main.lua: Real pictures and bars instead of text (#82) by jumalley
+
+client/modules/showdata/vehicles.lua: Real pictures and bars instead of text (#82) by jumalley
+
+client/modules/weapons.lua: Real pictures and bars instead of text (#82) by jumalley
+
+client/ui/bridge.lua: Real pictures and bars instead of text (#82) by jumalley
+
+client/ui/reports.lua: Real pictures and bars instead of text (#82) by jumalley
+
+config/config.lua: Real pictures and bars instead of text (#82) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Real pictures and bars instead of text (#82) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Real pictures and bars instead of text (#82) by jumalley
+
+demo/public/assets/js/fr.generated.js: Real pictures and bars instead of text (#82) by jumalley
+
+demo/public/assets/js/menus-core.js: Real pictures and bars instead of text (#82) by jumalley
+
+demo/public/assets/js/menus-player.js: Real pictures and bars instead of text (#82) by jumalley
+
+demo/public/assets/js/menus-reports.js: Real pictures and bars instead of text (#82) by jumalley
+
+demo/public/assets/js/mock.js: Real pictures and bars instead of text (#82) by jumalley
+
+demo/public/assets/js/oxlib.js: Real pictures and bars instead of text (#82) by jumalley
+
+demo/public/assets/js/reports-strings.js: Real pictures and bars instead of text (#82) by jumalley
+
+demo/public/index.html: Real pictures and bars instead of text (#82) by jumalley
+
+demo/public/source/config/config.lua: Real pictures and bars instead of text (#82) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Real pictures and bars instead of text (#82) by jumalley
+
+demo/public/source/locales/fr.lua: Real pictures and bars instead of text (#82) by jumalley
+
+demo/public/source/manifest.json: Real pictures and bars instead of text (#82) by jumalley
+
+demo/server.js: Real pictures and bars instead of text (#82) by jumalley
+
+html/index.html: Real pictures and bars instead of text (#82) by jumalley
+
+html/reports.css: Real pictures and bars instead of text (#82) by jumalley
+
+html/reports.js: Real pictures and bars instead of text (#82) by jumalley
+
+html/ui.css: Real pictures and bars instead of text (#82) by jumalley
+
+html/ui.js: Real pictures and bars instead of text (#82) by jumalley
+
+locales/en.lua: Real pictures and bars instead of text (#82) by jumalley
+
+locales/fr.lua: Real pictures and bars instead of text (#82) by jumalley
+
+server/modules/player_records.lua: Real pictures and bars instead of text (#82) by jumalley
+
+server/modules/reports.lua: Real pictures and bars instead of text (#82) by jumalley
+
+server/web/http.lua: Real pictures and bars instead of text (#82) by jumalley
+
+server/web/players.lua: Real pictures and bars instead of text (#82) by jumalley
+
+shared/images.lua: Real pictures and bars instead of text (#82) by jumalley
+
+shared/vehicle_models.lua: Real pictures and bars instead of text (#82) by jumalley
+
+tests/images.lua: Real pictures and bars instead of text (#82) by jumalley
+
+tests/lib/webmock.lua: Real pictures and bars instead of text (#82) by jumalley
+
+tests/reports_menu.lua: Real pictures and bars instead of text (#82) by jumalley
+
+tests/server/e2e.js: Real pictures and bars instead of text (#82) by jumalley
+
+tests/staff_tools.lua: Real pictures and bars instead of text (#82) by jumalley
+
+tests/web_panel.lua: Real pictures and bars instead of text (#82) by jumalley
+
+web/app.css: Real pictures and bars instead of text (#82) by jumalley
+
+web/app.js: Real pictures and bars instead of text (#82) by jumalley
+
+web/i18n.js: Real pictures and bars instead of text (#82) by jumalley
 
 
 
