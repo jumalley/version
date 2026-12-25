@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.429-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.430-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -9067,6 +9067,151 @@ web/app.js: Clearer in-game and web panels, with the colours of the menu (#79) b
 web/i18n.js: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
 
 web/index.html: Clearer in-game and web panels, with the colours of the menu (#79) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.430</strong> – 2026-12-25 01:01</summary>
+
+## Changelog for v1.2.430
+
+client/custom/appearance/native_fallback.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/custom/inventory/admin_duty_stash.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/custom/target/ox_target.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/functions_01_selection.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/functions_04_groups_animations.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/functions_11_actions.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/adminduty/core.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/adminduty/hrs_integration.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/adminduty/pistol.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/adminduty/preferences.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/build.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/car.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/integrations/airdrop.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/integrations/doorlock_handlers.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/jail.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/keyboard.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/modes/spectate.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/object_gizmo.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/offlineplayers.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/onlineplayers.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/option_names.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/settings/modules.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/settings/permissions.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/settings/server.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/show.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/showdata/inventory.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/showdata/manage.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/showdata/miscs.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/showdata/permissions.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/staff_inventory.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/vehiclemodifications.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+client/modules/weapons.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/app.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/js/commands-data.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/js/docs-pages.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/js/docs.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/js/fr.generated.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/js/fr.manual.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/js/fxconsole.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/js/guides.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/js/integrations.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/js/menus-core.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/js/menus-player.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/js/menus-settings.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/js/oxlib.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/assets/js/site-data.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/source/locales/fr.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+demo/public/source/manifest.json: Short, clear names everywhere, in English and French (#80) by jumalley
+
+html/ui.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+launcher/ui/app.js: Short, clear names everywhere, in English and French (#80) by jumalley
+
+locales/en.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+locales/fr.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+tests/keyboard.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+tests/option_names.lua: Short, clear names everywhere, in English and French (#80) by jumalley
+
+web/i18n.js: Short, clear names everywhere, in English and French (#80) by jumalley
 
 
 
