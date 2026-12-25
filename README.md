@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.437-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.438-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -10073,6 +10073,67 @@ web/app.js: Live map: real plan in 2D, map photographed from the sky in game (#8
 web/i18n.js: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
 
 web/map3d.js: Live map: real plan in 2D, map photographed from the sky in game (#87) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.438</strong> – 2026-12-25 12:43</summary>
+
+## Changelog for v1.2.438
+
+config/config.lua: Live map: 3D model of the map from another resource (#88) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Live map: 3D model of the map from another resource (#88) by jumalley
+
+demo/public/index.html: Live map: 3D model of the map from another resource (#88) by jumalley
+
+demo/public/source/config/config.lua: Live map: 3D model of the map from another resource (#88) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/manifest.json: Live map: 3D model of the map from another resource (#88) by jumalley
+
+server/modules/live_map.lua: Live map: 3D model of the map from another resource (#88) by jumalley
+
+server/web/http.lua: Live map: 3D model of the map from another resource (#88) by jumalley
+
+server/web/map_model.lua: Live map: 3D model of the map from another resource (#88) by jumalley
+
+tests/lib/webmock.lua: Live map: 3D model of the map from another resource (#88) by jumalley
+
+tests/server/e2e.js: Live map: 3D model of the map from another resource (#88) by jumalley
+
+tests/web_panel.lua: Live map: 3D model of the map from another resource (#88) by jumalley
+
+web/app.js: Live map: 3D model of the map from another resource (#88) by jumalley
+
+web/i18n.js: Live map: 3D model of the map from another resource (#88) by jumalley
+
+web/map3d-model.js: Live map: 3D model of the map from another resource (#88) by jumalley
+
+web/map3d.js: Live map: 3D model of the map from another resource (#88) by jumalley
 
 
 
