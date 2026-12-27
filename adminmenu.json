@@ -1,5 +1,5 @@
 {
-  "version": "1.2.457",
+  "version": "1.2.458",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,491 +7,331 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
-      "current_size": 19673,
-      "previous_size": 18883,
-      "size_diff": 790
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
+      "current_size": 20314,
+      "previous_size": 19673,
+      "size_diff": 641
     },
     {
       "file": "config/config.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 44299,
       "previous_size": 44299,
       "size_diff": 0
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 33325,
       "previous_size": 33325,
       "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 44299,
       "previous_size": 44299,
       "size_diff": 0
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 33325,
       "previous_size": 33325,
       "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "2781353f - 🔖 Automatically increment version to v1.2.457",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2781353f",
+      "commit_info": "39e9131f - 🔖 Automatically increment version to v1.2.458",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/39e9131f",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
-      "file": "demo/public/assets/css/style.css",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 100955,
-      "previous_size": 101095,
-      "size_diff": -140
-    },
-    {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "3a9ec348 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3a9ec348",
-      "current_size": 185746,
-      "previous_size": 182337,
-      "size_diff": 3409
-    },
-    {
-      "file": "demo/public/assets/js/app.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 91663,
-      "previous_size": 91782,
-      "size_diff": -119
-    },
-    {
-      "file": "demo/public/assets/js/i18n.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 30688,
-      "previous_size": 28784,
-      "size_diff": 1904
+      "commit_info": "f1956a4d - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f1956a4d",
+      "current_size": 187251,
+      "previous_size": 185746,
+      "size_diff": 1505
     },
     {
       "file": "demo/public/assets/js/lang/de.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 203143,
-      "previous_size": 0,
-      "size_diff": 203143
+      "commit_info": "1fe31c18 - Site: help of every option in Spanish, German and Portuguese (#111)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1fe31c18",
+      "current_size": 275951,
+      "previous_size": 203143,
+      "size_diff": 72808
     },
     {
       "file": "demo/public/assets/js/lang/es.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 204994,
-      "previous_size": 0,
-      "size_diff": 204994
+      "commit_info": "1fe31c18 - Site: help of every option in Spanish, German and Portuguese (#111)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1fe31c18",
+      "current_size": 277519,
+      "previous_size": 204994,
+      "size_diff": 72525
     },
     {
       "file": "demo/public/assets/js/lang/pt.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 203358,
-      "previous_size": 0,
-      "size_diff": 203358
-    },
-    {
-      "file": "demo/public/assets/js/menus-appeals.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 7557,
-      "previous_size": 7595,
-      "size_diff": -38
-    },
-    {
-      "file": "demo/public/assets/js/menus-catalogue.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 7503,
-      "previous_size": 7539,
-      "size_diff": -36
-    },
-    {
-      "file": "demo/public/assets/js/menus-core.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 41787,
-      "previous_size": 41830,
-      "size_diff": -43
-    },
-    {
-      "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 55174,
-      "previous_size": 55189,
-      "size_diff": -15
-    },
-    {
-      "file": "demo/public/assets/js/menus-reports.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 31692,
-      "previous_size": 31633,
-      "size_diff": 59
-    },
-    {
-      "file": "demo/public/assets/js/menus-scale.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 6621,
-      "previous_size": 6642,
-      "size_diff": -21
-    },
-    {
-      "file": "demo/public/assets/js/menus-schedule.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 7145,
-      "previous_size": 7181,
-      "size_diff": -36
-    },
-    {
-      "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 62436,
-      "previous_size": 62486,
-      "size_diff": -50
-    },
-    {
-      "file": "demo/public/assets/js/menus-tracking.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 35779,
-      "previous_size": 35813,
-      "size_diff": -34
-    },
-    {
-      "file": "demo/public/assets/js/oxlib.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 31638,
-      "previous_size": 31317,
-      "size_diff": 321
+      "commit_info": "1fe31c18 - Site: help of every option in Spanish, German and Portuguese (#111)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1fe31c18",
+      "current_size": 275018,
+      "previous_size": 203358,
+      "size_diff": 71660
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 22840,
-      "previous_size": 22399,
-      "size_diff": 441
+      "commit_info": "1fe31c18 - Site: help of every option in Spanish, German and Portuguese (#111)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1fe31c18",
+      "current_size": 22704,
+      "previous_size": 22840,
+      "size_diff": -136
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "144a7d84 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/144a7d84",
+      "commit_info": "b593d27c - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b593d27c",
       "current_size": 43582,
       "previous_size": 43582,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "144a7d84 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/144a7d84",
+      "commit_info": "b593d27c - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b593d27c",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "144a7d84 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/144a7d84",
+      "commit_info": "b593d27c - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b593d27c",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "144a7d84 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/144a7d84",
+      "commit_info": "b593d27c - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b593d27c",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "144a7d84 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/144a7d84",
+      "commit_info": "b593d27c - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b593d27c",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "144a7d84 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/144a7d84",
+      "commit_info": "b593d27c - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b593d27c",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "144a7d84 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/144a7d84",
+      "commit_info": "b593d27c - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b593d27c",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "144a7d84 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/144a7d84",
+      "commit_info": "b593d27c - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b593d27c",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "144a7d84 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/144a7d84",
+      "commit_info": "b593d27c - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b593d27c",
       "current_size": 33325,
       "previous_size": 33325,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "144a7d84 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/144a7d84",
+      "commit_info": "b593d27c - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b593d27c",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "144a7d84 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/144a7d84",
+      "commit_info": "b593d27c - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b593d27c",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
-      "file": "demo/public/source/locales/de.lua",
-      "commit_info": "3a9ec348 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3a9ec348",
-      "current_size": 409553,
-      "previous_size": 409565,
-      "size_diff": -12
-    },
-    {
-      "file": "demo/public/source/manifest.json",
-      "commit_info": "3a9ec348 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3a9ec348",
-      "current_size": 1723,
-      "previous_size": 1723,
-      "size_diff": 0
-    },
-    {
-      "file": "demo/tools/build-dist.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 4005,
-      "previous_size": 3279,
-      "size_diff": 726
-    },
-    {
-      "file": "demo/tools/build_i18n.py",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 6871,
-      "previous_size": 5146,
-      "size_diff": 1725
-    },
-    {
-      "file": "demo/tools/lang_missing.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 3034,
-      "previous_size": 0,
-      "size_diff": 3034
-    },
-    {
       "file": "demo/tools/site_lang.tsv",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 209467,
-      "previous_size": 0,
-      "size_diff": 209467
-    },
-    {
-      "file": "locales/de.lua",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 416442,
-      "previous_size": 416454,
-      "size_diff": -12
-    },
-    {
-      "file": "tests/server/docs.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 2723,
-      "previous_size": 2690,
-      "size_diff": 33
+      "commit_info": "1fe31c18 - Site: help of every option in Spanish, German and Portuguese (#111)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1fe31c18",
+      "current_size": 354868,
+      "previous_size": 209467,
+      "size_diff": 145401
     },
     {
       "file": "tests/server/site_languages.js",
-      "commit_info": "a103222f - Site in Spanish, German and Portuguese (#110)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a103222f",
-      "current_size": 2066,
-      "previous_size": 0,
-      "size_diff": 2066
+      "commit_info": "1fe31c18 - Site: help of every option in Spanish, German and Portuguese (#111)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1fe31c18",
+      "current_size": 2288,
+      "previous_size": 2066,
+      "size_diff": 222
     }
   ]
 }

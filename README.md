@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.457-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.458-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -12353,6 +12353,53 @@ locales/de.lua: Site in Spanish, German and Portuguese (#110) by jumalley
 tests/server/docs.js: Site in Spanish, German and Portuguese (#110) by jumalley
 
 tests/server/site_languages.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.458</strong> – 2026-12-27 23:12</summary>
+
+## Changelog for v1.2.458
+
+changelog.json: Site: help of every option in Spanish, German and Portuguese (#111) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/lang/de.js: Site: help of every option in Spanish, German and Portuguese (#111) by jumalley
+
+demo/public/assets/js/lang/es.js: Site: help of every option in Spanish, German and Portuguese (#111) by jumalley
+
+demo/public/assets/js/lang/pt.js: Site: help of every option in Spanish, German and Portuguese (#111) by jumalley
+
+demo/public/index.html: Site: help of every option in Spanish, German and Portuguese (#111) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/tools/site_lang.tsv: Site: help of every option in Spanish, German and Portuguese (#111) by jumalley
+
+tests/server/site_languages.js: Site: help of every option in Spanish, German and Portuguese (#111) by jumalley
 
 
 
