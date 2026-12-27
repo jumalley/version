@@ -1,545 +1,617 @@
 {
-  "version": "1.2.451",
+  "version": "1.2.452",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
   ],
   "file_changes": [
     {
+      "file": ".github/scripts/release_notes.py",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 4403,
+      "previous_size": 0,
+      "size_diff": 4403
+    },
+    {
       "file": "changelog.json",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
-      "current_size": 11757,
-      "previous_size": 10851,
-      "size_diff": 906
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
+      "current_size": 13508,
+      "previous_size": 11757,
+      "size_diff": 1751
+    },
+    {
+      "file": "client/custom/inventory/ox.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 4535,
+      "previous_size": 4430,
+      "size_diff": 105
+    },
+    {
+      "file": "client/functions_01_selection.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 9338,
+      "previous_size": 13162,
+      "size_diff": -3824
+    },
+    {
+      "file": "client/functions_03_vehicle_info.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 35206,
+      "previous_size": 35856,
+      "size_diff": -650
+    },
+    {
+      "file": "client/functions_06_player_status.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 3337,
+      "previous_size": 3853,
+      "size_diff": -516
+    },
+    {
+      "file": "client/functions_10_entities.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 1949,
+      "previous_size": 7858,
+      "size_diff": -5909
     },
     {
       "file": "client/functions_11_actions.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 5279,
-      "previous_size": 4701,
-      "size_diff": 578
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 4469,
+      "previous_size": 5279,
+      "size_diff": -810
     },
     {
-      "file": "client/modules/announce.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 3096,
-      "previous_size": 11759,
-      "size_diff": -8663
+      "file": "client/modules/adminduty/core.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 6266,
+      "previous_size": 7296,
+      "size_diff": -1030
     },
     {
-      "file": "client/modules/option_names.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 8494,
-      "previous_size": 8394,
-      "size_diff": 100
+      "file": "client/modules/adminduty/hrs_integration.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 28503,
+      "previous_size": 28486,
+      "size_diff": 17
     },
     {
-      "file": "client/modules/options.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 738,
-      "previous_size": 552,
-      "size_diff": 186
+      "file": "client/modules/integrations/doorlock_handlers.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 23611,
+      "previous_size": 24290,
+      "size_diff": -679
     },
     {
-      "file": "client/utils.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 9758,
-      "previous_size": 9571,
-      "size_diff": 187
+      "file": "client/modules/languages.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 1067,
+      "previous_size": 0,
+      "size_diff": 1067
+    },
+    {
+      "file": "client/modules/modes/modes.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 27645,
+      "previous_size": 27936,
+      "size_diff": -291
+    },
+    {
+      "file": "client/modules/modes/noclip.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 4516,
+      "previous_size": 4293,
+      "size_diff": 223
+    },
+    {
+      "file": "client/modules/modes/utils.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 22172,
+      "previous_size": 22262,
+      "size_diff": -90
+    },
+    {
+      "file": "client/modules/object_gizmo.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 30041,
+      "previous_size": 29935,
+      "size_diff": 106
+    },
+    {
+      "file": "client/modules/showdata/inventory.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 50894,
+      "previous_size": 52594,
+      "size_diff": -1700
+    },
+    {
+      "file": "client/modules/stinky_troll.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 13089,
+      "previous_size": 13171,
+      "size_diff": -82
     },
     {
       "file": "config/config.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 37907,
       "previous_size": 37907,
       "size_diff": 0
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 19736,
-      "previous_size": 19344,
-      "size_diff": 392
+      "previous_size": 19736,
+      "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 32857,
-      "previous_size": 32847,
-      "size_diff": 10
+      "previous_size": 32857,
+      "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 37907,
       "previous_size": 37907,
       "size_diff": 0
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 19736,
-      "previous_size": 19344,
-      "size_diff": 392
+      "previous_size": 19736,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 32857,
-      "previous_size": 32847,
-      "size_diff": 10
+      "previous_size": 32857,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "1ffc6455 - 🔖 Automatically increment version to v1.2.451",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1ffc6455",
+      "commit_info": "a4326dea - 🔖 Automatically increment version to v1.2.452",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a4326dea",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 186371,
-      "previous_size": 166741,
-      "size_diff": 19630
+      "commit_info": "65fc85ed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/65fc85ed",
+      "current_size": 171466,
+      "previous_size": 186371,
+      "size_diff": -14905
     },
     {
       "file": "demo/public/assets/js/app.js",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 91751,
-      "previous_size": 91763,
-      "size_diff": -12
-    },
-    {
-      "file": "demo/public/assets/js/docs.js",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 96266,
-      "previous_size": 96004,
-      "size_diff": 262
-    },
-    {
-      "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 54591,
-      "previous_size": 45775,
-      "size_diff": 8816
-    },
-    {
-      "file": "demo/public/assets/js/fr.manual.js",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 26007,
-      "previous_size": 24766,
-      "size_diff": 1241
-    },
-    {
-      "file": "demo/public/assets/js/media.js",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 7928,
-      "previous_size": 7920,
-      "size_diff": 8
-    },
-    {
-      "file": "demo/public/assets/js/menus-core.js",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 41699,
-      "previous_size": 40662,
-      "size_diff": 1037
-    },
-    {
-      "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 55123,
-      "previous_size": 59793,
-      "size_diff": -4670
-    },
-    {
-      "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 57735,
-      "previous_size": 56482,
-      "size_diff": 1253
-    },
-    {
-      "file": "demo/public/assets/js/menus-world.js",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 29554,
-      "previous_size": 0,
-      "size_diff": 29554
-    },
-    {
-      "file": "demo/public/assets/js/site-data.js",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 51640,
-      "previous_size": 51622,
-      "size_diff": 18
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 91782,
+      "previous_size": 91751,
+      "size_diff": 31
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
       "current_size": 22284,
-      "previous_size": 22228,
-      "size_diff": 56
+      "previous_size": 22284,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "af9cd400 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/af9cd400",
+      "commit_info": "65fc85ed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/65fc85ed",
       "current_size": 37257,
       "previous_size": 37257,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "af9cd400 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/af9cd400",
+      "commit_info": "65fc85ed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/65fc85ed",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "af9cd400 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/af9cd400",
+      "commit_info": "65fc85ed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/65fc85ed",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "af9cd400 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/af9cd400",
+      "commit_info": "65fc85ed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/65fc85ed",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "af9cd400 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/af9cd400",
+      "commit_info": "65fc85ed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/65fc85ed",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "af9cd400 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/af9cd400",
+      "commit_info": "65fc85ed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/65fc85ed",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
+      "commit_info": "65fc85ed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/65fc85ed",
       "current_size": 19736,
-      "previous_size": 19344,
-      "size_diff": 392
+      "previous_size": 19736,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "af9cd400 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/af9cd400",
+      "commit_info": "65fc85ed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/65fc85ed",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
+      "commit_info": "65fc85ed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/65fc85ed",
       "current_size": 32857,
-      "previous_size": 32847,
-      "size_diff": 10
+      "previous_size": 32857,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "af9cd400 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/af9cd400",
+      "commit_info": "65fc85ed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/65fc85ed",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "af9cd400 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/af9cd400",
+      "commit_info": "65fc85ed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/65fc85ed",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 398414,
-      "previous_size": 400000,
-      "size_diff": -1586
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 398215,
+      "previous_size": 398414,
+      "size_diff": -199
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 417340,
-      "previous_size": 418795,
-      "size_diff": -1455
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 417141,
+      "previous_size": 417340,
+      "size_diff": -199
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 399063,
-      "previous_size": 400757,
-      "size_diff": -1694
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 398864,
+      "previous_size": 399063,
+      "size_diff": -199
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 454973,
-      "previous_size": 456565,
-      "size_diff": -1592
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 454767,
+      "previous_size": 454973,
+      "size_diff": -206
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 395472,
-      "previous_size": 397137,
-      "size_diff": -1665
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 395275,
+      "previous_size": 395472,
+      "size_diff": -197
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
       "current_size": 1723,
       "previous_size": 1723,
       "size_diff": 0
     },
     {
+      "file": "demo/tools/build_readme.py",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 4843,
+      "previous_size": 0,
+      "size_diff": 4843
+    },
+    {
       "file": "locales/de.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 405116,
-      "previous_size": 406740,
-      "size_diff": -1624
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 404912,
+      "previous_size": 405116,
+      "size_diff": -204
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 424417,
-      "previous_size": 425908,
-      "size_diff": -1491
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 424213,
+      "previous_size": 424417,
+      "size_diff": -204
     },
     {
       "file": "locales/es.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 405765,
-      "previous_size": 407497,
-      "size_diff": -1732
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 405561,
+      "previous_size": 405765,
+      "size_diff": -204
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 462048,
-      "previous_size": 463676,
-      "size_diff": -1628
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 461837,
+      "previous_size": 462048,
+      "size_diff": -211
     },
     {
       "file": "locales/pt.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 402174,
-      "previous_size": 403877,
-      "size_diff": -1703
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 401972,
+      "previous_size": 402174,
+      "size_diff": -202
     },
     {
-      "file": "server/modules/announce.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 1848,
+      "file": "server/database.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 47733,
+      "previous_size": 47897,
+      "size_diff": -164
+    },
+    {
+      "file": "server/functions.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 25948,
+      "previous_size": 27806,
+      "size_diff": -1858
+    },
+    {
+      "file": "server/modules/crew.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 15189,
+      "previous_size": 14193,
+      "size_diff": 996
+    },
+    {
+      "file": "server/web/http.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 10525,
+      "previous_size": 10104,
+      "size_diff": 421
+    },
+    {
+      "file": "shared/settings_schema.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 19429,
+      "previous_size": 19314,
+      "size_diff": 115
+    },
+    {
+      "file": "tests/crew.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 4909,
+      "previous_size": 4516,
+      "size_diff": 393
+    },
+    {
+      "file": "tests/idle_cost.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 9839,
       "previous_size": 0,
-      "size_diff": 1848
+      "size_diff": 9839
     },
     {
-      "file": "server/modules/callbacks/07_world_tools.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 7718,
-      "previous_size": 8325,
-      "size_diff": -607
-    },
-    {
-      "file": "server/modules/save_players.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 1818,
+      "file": "tests/modes.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 6032,
       "previous_size": 0,
-      "size_diff": 1818
+      "size_diff": 6032
     },
     {
-      "file": "tests/announce_save.lua",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 2584,
+      "file": "tests/server/docs.js",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 2690,
       "previous_size": 0,
-      "size_diff": 2584
+      "size_diff": 2690
     },
     {
-      "file": "tests/server/demo_menus.js",
-      "commit_info": "51590519 - The site shows the real menu; announcement tool; saving on every framework (#104)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51590519",
-      "current_size": 3310,
-      "previous_size": 0,
-      "size_diff": 3310
+      "file": "tests/web_panel.lua",
+      "commit_info": "26fbb7e8 - Lighter for the players, modes that really stop, documentation written from the code (#105)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/26fbb7e8",
+      "current_size": 19194,
+      "previous_size": 18828,
+      "size_diff": 366
     }
   ]
 }

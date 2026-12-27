@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.451-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.452-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -11583,6 +11583,123 @@ server/modules/save_players.lua: The site shows the real menu; announcement tool
 tests/announce_save.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
 
 tests/server/demo_menus.js: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.452</strong> – 2026-12-27 20:07</summary>
+
+## Changelog for v1.2.452
+
+.github/scripts/release_notes.py: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+changelog.json: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/custom/inventory/ox.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/functions_01_selection.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/functions_03_vehicle_info.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/functions_06_player_status.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/functions_10_entities.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/functions_11_actions.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/modules/adminduty/core.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/modules/adminduty/hrs_integration.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/modules/integrations/doorlock_handlers.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/modules/languages.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/modules/modes/modes.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/modules/modes/noclip.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/modules/modes/utils.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/modules/object_gizmo.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/modules/showdata/inventory.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+client/modules/stinky_troll.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/app.js: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+demo/public/index.html: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+demo/public/source/locales/en.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+demo/public/source/locales/es.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+demo/public/source/locales/fr.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+demo/public/source/locales/pt.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+demo/public/source/manifest.json: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+demo/tools/build_readme.py: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+locales/de.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+locales/en.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+locales/es.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+locales/fr.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+locales/pt.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+server/database.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+server/functions.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+server/modules/crew.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+server/web/http.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+shared/settings_schema.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+tests/crew.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+tests/idle_cost.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+tests/modes.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+tests/server/docs.js: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+tests/web_panel.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
 
 
 
