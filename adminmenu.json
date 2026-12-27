@@ -1,5 +1,5 @@
 {
-  "version": "1.2.454",
+  "version": "1.2.455",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,707 +7,651 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
-      "current_size": 16118,
-      "previous_size": 15005,
-      "size_diff": 1113
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "current_size": 17195,
+      "previous_size": 16118,
+      "size_diff": 1077
     },
     {
-      "file": "client/modules/settings/main.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 13479,
-      "previous_size": 13101,
-      "size_diff": 378
-    },
-    {
-      "file": "client/modules/showdata/manage.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 25444,
-      "previous_size": 25361,
-      "size_diff": 83
+      "file": "client/modules/showdata/main.lua",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 13762,
+      "previous_size": 13687,
+      "size_diff": 75
     },
     {
       "file": "client/modules/showdata/permissions.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 17257,
-      "previous_size": 17170,
-      "size_diff": 87
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 17466,
+      "previous_size": 17257,
+      "size_diff": 209
     },
     {
-      "file": "client/modules/showdata/scale.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 6897,
+      "file": "client/modules/tracking/linked.lua",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 3093,
       "previous_size": 0,
-      "size_diff": 6897
+      "size_diff": 3093
     },
     {
       "file": "config/config.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
-      "current_size": 41489,
-      "previous_size": 39915,
-      "size_diff": 1574
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "current_size": 42385,
+      "previous_size": 41489,
+      "size_diff": 896
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 19736,
       "previous_size": 19736,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
-      "current_size": 32940,
-      "previous_size": 32857,
-      "size_diff": 83
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "current_size": 33198,
+      "previous_size": 32940,
+      "size_diff": 258
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
-      "current_size": 41489,
-      "previous_size": 39915,
-      "size_diff": 1574
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "current_size": 42385,
+      "previous_size": 41489,
+      "size_diff": 896
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 19736,
       "previous_size": 19736,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
-      "current_size": 32940,
-      "previous_size": 32857,
-      "size_diff": 83
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "current_size": 33198,
+      "previous_size": 32940,
+      "size_diff": 258
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 111637,
-      "previous_size": 108051,
-      "size_diff": 3586
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 112428,
+      "previous_size": 111637,
+      "size_diff": 791
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "5e71dc6d - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/5e71dc6d",
-      "current_size": 178007,
-      "previous_size": 175012,
-      "size_diff": 2995
+      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
+      "current_size": 180206,
+      "previous_size": 178007,
+      "size_diff": 2199
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 136815,
-      "previous_size": 133719,
-      "size_diff": 3096
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 140241,
+      "previous_size": 136815,
+      "size_diff": 3426
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 97990,
-      "previous_size": 97084,
-      "size_diff": 906
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 98774,
+      "previous_size": 97990,
+      "size_diff": 784
     },
     {
       "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 56904,
-      "previous_size": 56880,
-      "size_diff": 24
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 56957,
+      "previous_size": 56904,
+      "size_diff": 53
     },
     {
       "file": "demo/public/assets/js/media.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 7969,
-      "previous_size": 7928,
-      "size_diff": 41
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 8011,
+      "previous_size": 7969,
+      "size_diff": 42
     },
     {
       "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 55154,
-      "previous_size": 55123,
-      "size_diff": 31
-    },
-    {
-      "file": "demo/public/assets/js/menus-scale.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 6642,
-      "previous_size": 0,
-      "size_diff": 6642
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 55189,
+      "previous_size": 55154,
+      "size_diff": 35
     },
     {
       "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 62411,
-      "previous_size": 62188,
-      "size_diff": 223
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 62486,
+      "previous_size": 62411,
+      "size_diff": 75
+    },
+    {
+      "file": "demo/public/assets/js/menus-tracking.js",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 32472,
+      "previous_size": 30720,
+      "size_diff": 1752
     },
     {
       "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 23717,
-      "previous_size": 23625,
-      "size_diff": 92
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 23903,
+      "previous_size": 23717,
+      "size_diff": 186
     },
     {
       "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 60467,
-      "previous_size": 58989,
-      "size_diff": 1478
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 61394,
+      "previous_size": 60467,
+      "size_diff": 927
     },
     {
       "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 34154,
-      "previous_size": 30485,
-      "size_diff": 3669
-    },
-    {
-      "file": "demo/public/index.html",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 22340,
-      "previous_size": 22284,
-      "size_diff": 56
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 35757,
+      "previous_size": 34154,
+      "size_diff": 1603
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 40810,
-      "previous_size": 39253,
-      "size_diff": 1557
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 41694,
+      "previous_size": 40810,
+      "size_diff": 884
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
+      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
+      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
+      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
+      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
+      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
+      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
       "current_size": 19736,
       "previous_size": 19736,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
+      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 32940,
-      "previous_size": 32857,
-      "size_diff": 83
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 33198,
+      "previous_size": 32940,
+      "size_diff": 258
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
+      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
+      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 403446,
-      "previous_size": 401095,
-      "size_diff": 2351
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 405097,
+      "previous_size": 403446,
+      "size_diff": 1651
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 422081,
-      "previous_size": 419847,
-      "size_diff": 2234
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 423664,
+      "previous_size": 422081,
+      "size_diff": 1583
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 404040,
-      "previous_size": 401734,
-      "size_diff": 2306
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 405684,
+      "previous_size": 404040,
+      "size_diff": 1644
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 460142,
-      "previous_size": 457686,
-      "size_diff": 2456
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 461864,
+      "previous_size": 460142,
+      "size_diff": 1722
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 400350,
-      "previous_size": 398055,
-      "size_diff": 2295
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 401996,
+      "previous_size": 400350,
+      "size_diff": 1646
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
       "current_size": 1723,
       "previous_size": 1723,
       "size_diff": 0
     },
     {
       "file": "demo/tools/build_i18n.py",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 5091,
-      "previous_size": 5033,
-      "size_diff": 58
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 5099,
+      "previous_size": 5091,
+      "size_diff": 8
     },
     {
       "file": "demo/tools/build_sql.py",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 17813,
-      "previous_size": 17357,
-      "size_diff": 456
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 18132,
+      "previous_size": 17813,
+      "size_diff": 319
     },
     {
       "file": "locales/de.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 410228,
-      "previous_size": 407837,
-      "size_diff": 2391
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 411903,
+      "previous_size": 410228,
+      "size_diff": 1675
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 429238,
-      "previous_size": 426964,
-      "size_diff": 2274
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 430845,
+      "previous_size": 429238,
+      "size_diff": 1607
     },
     {
       "file": "locales/es.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 410822,
-      "previous_size": 408476,
-      "size_diff": 2346
-    },
-    {
-      "file": "locales/fr.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 467297,
-      "previous_size": 464801,
-      "size_diff": 2496
-    },
-    {
-      "file": "locales/pt.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 407132,
-      "previous_size": 404797,
-      "size_diff": 2335
-    },
-    {
-      "file": "server/modules/jail.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 17205,
-      "previous_size": 17196,
-      "size_diff": 9
-    },
-    {
-      "file": "server/modules/menu_tables.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 29030,
-      "previous_size": 28019,
-      "size_diff": 1011
-    },
-    {
-      "file": "server/modules/player_records.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 25984,
-      "previous_size": 25847,
-      "size_diff": 137
-    },
-    {
-      "file": "server/modules/prison.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 3990,
-      "previous_size": 3947,
-      "size_diff": 43
-    },
-    {
-      "file": "server/modules/sanction_scale.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 13226,
-      "previous_size": 0,
-      "size_diff": 13226
-    },
-    {
-      "file": "server/modules/sanctions.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 25366,
-      "previous_size": 25181,
-      "size_diff": 185
-    },
-    {
-      "file": "server/modules/saved_lists.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 1501,
-      "previous_size": 0,
-      "size_diff": 1501
-    },
-    {
-      "file": "server/security/policy.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 49659,
-      "previous_size": 48806,
-      "size_diff": 853
-    },
-    {
-      "file": "server/web/roles.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 7766,
-      "previous_size": 7733,
-      "size_diff": 33
-    },
-    {
-      "file": "server/web/tracking.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 10578,
-      "previous_size": 8910,
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 412490,
+      "previous_size": 410822,
       "size_diff": 1668
     },
     {
+      "file": "locales/fr.lua",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 469043,
+      "previous_size": 467297,
+      "size_diff": 1746
+    },
+    {
+      "file": "locales/pt.lua",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 408802,
+      "previous_size": 407132,
+      "size_diff": 1670
+    },
+    {
+      "file": "server/modules/linked_accounts.lua",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 9138,
+      "previous_size": 0,
+      "size_diff": 9138
+    },
+    {
+      "file": "server/modules/menu_tables.lua",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 29663,
+      "previous_size": 29030,
+      "size_diff": 633
+    },
+    {
+      "file": "server/modules/queue.lua",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 12741,
+      "previous_size": 12594,
+      "size_diff": 147
+    },
+    {
+      "file": "server/security/policy.lua",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 49789,
+      "previous_size": 49659,
+      "size_diff": 130
+    },
+    {
+      "file": "server/web/roles.lua",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 7839,
+      "previous_size": 7766,
+      "size_diff": 73
+    },
+    {
+      "file": "server/web/tracking.lua",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 11203,
+      "previous_size": 10578,
+      "size_diff": 625
+    },
+    {
+      "file": "shared/alert_kinds.lua",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 4208,
+      "previous_size": 4059,
+      "size_diff": 149
+    },
+    {
       "file": "shared/settings_schema.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 17321,
-      "previous_size": 17131,
-      "size_diff": 190
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 17639,
+      "previous_size": 17321,
+      "size_diff": 318
     },
     {
       "file": "sql/adminmenu.sql",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 35796,
-      "previous_size": 34937,
-      "size_diff": 859
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 36360,
+      "previous_size": 35796,
+      "size_diff": 564
     },
     {
       "file": "tests/lib/minisql.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 8176,
-      "previous_size": 8140,
-      "size_diff": 36
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 8658,
+      "previous_size": 8176,
+      "size_diff": 482
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 22012,
-      "previous_size": 21742,
-      "size_diff": 270
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 22265,
+      "previous_size": 22012,
+      "size_diff": 253
     },
     {
-      "file": "tests/sanction_scale.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 9440,
+      "file": "tests/linked_accounts.lua",
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 5583,
       "previous_size": 0,
-      "size_diff": 9440
-    },
-    {
-      "file": "tests/sanctions.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 13708,
-      "previous_size": 13646,
-      "size_diff": 62
+      "size_diff": 5583
     },
     {
       "file": "tests/web_connector.lua",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 27474,
-      "previous_size": 26027,
-      "size_diff": 1447
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 28286,
+      "previous_size": 27474,
+      "size_diff": 812
     },
     {
       "file": "web/app.css",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 48889,
-      "previous_size": 48200,
-      "size_diff": 689
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 48927,
+      "previous_size": 48889,
+      "size_diff": 38
     },
     {
       "file": "web/app.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 207127,
-      "previous_size": 203063,
-      "size_diff": 4064
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 208528,
+      "previous_size": 207127,
+      "size_diff": 1401
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 74938,
-      "previous_size": 72880,
-      "size_diff": 2058
-    },
-    {
-      "file": "web/index.html",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 20584,
-      "previous_size": 20299,
-      "size_diff": 285
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 75832,
+      "previous_size": 74938,
+      "size_diff": 894
     },
     {
       "file": "web/lang-de.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 46388,
-      "previous_size": 45199,
-      "size_diff": 1189
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 46908,
+      "previous_size": 46388,
+      "size_diff": 520
     },
     {
       "file": "web/lang-es.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 46140,
-      "previous_size": 44973,
-      "size_diff": 1167
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 46667,
+      "previous_size": 46140,
+      "size_diff": 527
     },
     {
       "file": "web/lang-pt.js",
-      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
-      "current_size": 45534,
-      "previous_size": 44357,
-      "size_diff": 1177
+      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "current_size": 46042,
+      "previous_size": 45534,
+      "size_diff": 508
     }
   ]
 }

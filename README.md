@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.454-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.455-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -11984,6 +11984,137 @@ web/lang-de.js: Sanction scale: the next step proposed from what the player alre
 web/lang-es.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
 
 web/lang-pt.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.455</strong> – 2026-12-27 22:44</summary>
+
+## Changelog for v1.2.455
+
+changelog.json: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+client/modules/showdata/main.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+client/modules/showdata/permissions.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+client/modules/tracking/linked.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+config/config.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+config/perms.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/assets/js/docs.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/assets/js/fr.generated.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/assets/js/media.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/assets/js/menus-player.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/assets/js/menus-settings.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/assets/js/perms-data.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/assets/js/sql-data.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/source/config/config.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/source/locales/en.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/source/locales/es.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/source/locales/fr.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/source/locales/pt.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/public/source/manifest.json: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/tools/build_i18n.py: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+demo/tools/build_sql.py: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+locales/de.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+locales/en.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+locales/es.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+locales/fr.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+locales/pt.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+server/modules/linked_accounts.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+server/modules/menu_tables.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+server/modules/queue.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+server/security/policy.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+server/web/roles.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+server/web/tracking.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+shared/alert_kinds.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+shared/settings_schema.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+sql/adminmenu.sql: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+tests/lib/minisql.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+tests/lib/webmock.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+tests/linked_accounts.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+tests/web_connector.lua: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+web/app.css: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+web/app.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+web/i18n.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+web/lang-de.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+web/lang-es.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+web/lang-pt.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
 
 
 
