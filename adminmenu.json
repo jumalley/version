@@ -1,5 +1,5 @@
 {
-  "version": "1.2.455",
+  "version": "1.2.456",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,651 +7,739 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
-      "current_size": 17195,
-      "previous_size": 16118,
-      "size_diff": 1077
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
+      "current_size": 18883,
+      "previous_size": 17195,
+      "size_diff": 1688
     },
     {
-      "file": "client/modules/showdata/main.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 13762,
-      "previous_size": 13687,
-      "size_diff": 75
+      "file": "client/modules/option_names.lua",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 8606,
+      "previous_size": 8494,
+      "size_diff": 112
+    },
+    {
+      "file": "client/modules/schedule.lua",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 7920,
+      "previous_size": 0,
+      "size_diff": 7920
     },
     {
       "file": "client/modules/showdata/permissions.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 17466,
-      "previous_size": 17257,
-      "size_diff": 209
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 17552,
+      "previous_size": 17466,
+      "size_diff": 86
     },
     {
-      "file": "client/modules/tracking/linked.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 3093,
+      "file": "client/modules/tracking/errors.lua",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 4093,
       "previous_size": 0,
-      "size_diff": 3093
+      "size_diff": 4093
+    },
+    {
+      "file": "client/modules/tracking/main.lua",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 5555,
+      "previous_size": 5286,
+      "size_diff": 269
     },
     {
       "file": "config/config.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
-      "current_size": 42385,
-      "previous_size": 41489,
-      "size_diff": 896
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
+      "current_size": 44299,
+      "previous_size": 42385,
+      "size_diff": 1914
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
-      "current_size": 19736,
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
+      "current_size": 20099,
       "previous_size": 19736,
-      "size_diff": 0
+      "size_diff": 363
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
-      "current_size": 33198,
-      "previous_size": 32940,
-      "size_diff": 258
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
+      "current_size": 33325,
+      "previous_size": 33198,
+      "size_diff": 127
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
-      "current_size": 42385,
-      "previous_size": 41489,
-      "size_diff": 896
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
+      "current_size": 44299,
+      "previous_size": 42385,
+      "size_diff": 1914
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
-      "current_size": 19736,
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
+      "current_size": 20099,
       "previous_size": 19736,
-      "size_diff": 0
+      "size_diff": 363
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
-      "current_size": 33198,
-      "previous_size": 32940,
-      "size_diff": 258
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
+      "current_size": 33325,
+      "previous_size": 33198,
+      "size_diff": 127
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "ab828b53 - 🔖 Automatically increment version to v1.2.455",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab828b53",
+      "commit_info": "00b73170 - 🔖 Automatically increment version to v1.2.456",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/00b73170",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 112428,
-      "previous_size": 111637,
-      "size_diff": 791
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 118141,
+      "previous_size": 112428,
+      "size_diff": 5713
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
-      "current_size": 180206,
-      "previous_size": 178007,
-      "size_diff": 2199
+      "commit_info": "6ec32531 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6ec32531",
+      "current_size": 182337,
+      "previous_size": 180206,
+      "size_diff": 2131
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 140241,
-      "previous_size": 136815,
-      "size_diff": 3426
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 146257,
+      "previous_size": 140241,
+      "size_diff": 6016
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 98774,
-      "previous_size": 97990,
-      "size_diff": 784
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 100386,
+      "previous_size": 98774,
+      "size_diff": 1612
     },
     {
       "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 56957,
-      "previous_size": 56904,
-      "size_diff": 53
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 57104,
+      "previous_size": 56957,
+      "size_diff": 147
     },
     {
       "file": "demo/public/assets/js/media.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 8011,
-      "previous_size": 7969,
-      "size_diff": 42
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 8106,
+      "previous_size": 8011,
+      "size_diff": 95
     },
     {
-      "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 55189,
-      "previous_size": 55154,
-      "size_diff": 35
+      "file": "demo/public/assets/js/menus-core.js",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 41830,
+      "previous_size": 41699,
+      "size_diff": 131
     },
     {
-      "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 62486,
-      "previous_size": 62411,
-      "size_diff": 75
+      "file": "demo/public/assets/js/menus-schedule.js",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 7181,
+      "previous_size": 0,
+      "size_diff": 7181
     },
     {
       "file": "demo/public/assets/js/menus-tracking.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 32472,
-      "previous_size": 30720,
-      "size_diff": 1752
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 35813,
+      "previous_size": 32472,
+      "size_diff": 3341
     },
     {
       "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 23903,
-      "previous_size": 23717,
-      "size_diff": 186
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 23985,
+      "previous_size": 23903,
+      "size_diff": 82
+    },
+    {
+      "file": "demo/public/assets/js/site-data.js",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 51857,
+      "previous_size": 51640,
+      "size_diff": 217
     },
     {
       "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 61394,
-      "previous_size": 60467,
-      "size_diff": 927
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 62796,
+      "previous_size": 61394,
+      "size_diff": 1402
     },
     {
       "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 35757,
-      "previous_size": 34154,
-      "size_diff": 1603
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 42316,
+      "previous_size": 35757,
+      "size_diff": 6559
+    },
+    {
+      "file": "demo/public/index.html",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 22399,
+      "previous_size": 22340,
+      "size_diff": 59
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 41694,
-      "previous_size": 40810,
-      "size_diff": 884
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 43582,
+      "previous_size": 41694,
+      "size_diff": 1888
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
+      "commit_info": "6ec32531 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6ec32531",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
+      "commit_info": "6ec32531 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6ec32531",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
+      "commit_info": "6ec32531 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6ec32531",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
+      "commit_info": "6ec32531 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6ec32531",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
+      "commit_info": "6ec32531 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6ec32531",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
-      "current_size": 19736,
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 20099,
       "previous_size": 19736,
-      "size_diff": 0
+      "size_diff": 363
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
+      "commit_info": "6ec32531 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6ec32531",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 33198,
-      "previous_size": 32940,
-      "size_diff": 258
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 33325,
+      "previous_size": 33198,
+      "size_diff": 127
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
+      "commit_info": "6ec32531 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6ec32531",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "b89543c4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b89543c4",
+      "commit_info": "6ec32531 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6ec32531",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 405097,
-      "previous_size": 403446,
-      "size_diff": 1651
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 409565,
+      "previous_size": 405097,
+      "size_diff": 4468
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 423664,
-      "previous_size": 422081,
-      "size_diff": 1583
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 427990,
+      "previous_size": 423664,
+      "size_diff": 4326
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 405684,
-      "previous_size": 404040,
-      "size_diff": 1644
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 410212,
+      "previous_size": 405684,
+      "size_diff": 4528
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 461864,
-      "previous_size": 460142,
-      "size_diff": 1722
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 466507,
+      "previous_size": 461864,
+      "size_diff": 4643
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 401996,
-      "previous_size": 400350,
-      "size_diff": 1646
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 406436,
+      "previous_size": 401996,
+      "size_diff": 4440
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
       "current_size": 1723,
       "previous_size": 1723,
       "size_diff": 0
     },
     {
       "file": "demo/tools/build_i18n.py",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 5099,
-      "previous_size": 5091,
-      "size_diff": 8
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 5146,
+      "previous_size": 5099,
+      "size_diff": 47
     },
     {
       "file": "demo/tools/build_sql.py",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 18132,
-      "previous_size": 17813,
-      "size_diff": 319
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 18568,
+      "previous_size": 18132,
+      "size_diff": 436
     },
     {
       "file": "locales/de.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 411903,
-      "previous_size": 410228,
-      "size_diff": 1675
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 416454,
+      "previous_size": 411903,
+      "size_diff": 4551
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 430845,
-      "previous_size": 429238,
-      "size_diff": 1607
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 435254,
+      "previous_size": 430845,
+      "size_diff": 4409
     },
     {
       "file": "locales/es.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 412490,
-      "previous_size": 410822,
-      "size_diff": 1668
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 417101,
+      "previous_size": 412490,
+      "size_diff": 4611
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 469043,
-      "previous_size": 467297,
-      "size_diff": 1746
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 473769,
+      "previous_size": 469043,
+      "size_diff": 4726
     },
     {
       "file": "locales/pt.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 408802,
-      "previous_size": 407132,
-      "size_diff": 1670
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 413325,
+      "previous_size": 408802,
+      "size_diff": 4523
     },
     {
-      "file": "server/modules/linked_accounts.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 9138,
-      "previous_size": 0,
-      "size_diff": 9138
+      "file": "server/modules/alert_sources.lua",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 15244,
+      "previous_size": 14889,
+      "size_diff": 355
     },
     {
       "file": "server/modules/menu_tables.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 29663,
-      "previous_size": 29030,
-      "size_diff": 633
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 30507,
+      "previous_size": 29663,
+      "size_diff": 844
     },
     {
-      "file": "server/modules/queue.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 12741,
-      "previous_size": 12594,
-      "size_diff": 147
+      "file": "server/modules/restart.lua",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 3500,
+      "previous_size": 0,
+      "size_diff": 3500
+    },
+    {
+      "file": "server/modules/schedule.lua",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 11469,
+      "previous_size": 0,
+      "size_diff": 11469
+    },
+    {
+      "file": "server/modules/script_errors.lua",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 9532,
+      "previous_size": 0,
+      "size_diff": 9532
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 49789,
-      "previous_size": 49659,
-      "size_diff": 130
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 50242,
+      "previous_size": 49789,
+      "size_diff": 453
+    },
+    {
+      "file": "server/web/api.lua",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 13826,
+      "previous_size": 15961,
+      "size_diff": -2135
     },
     {
       "file": "server/web/roles.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 7839,
-      "previous_size": 7766,
-      "size_diff": 73
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 7865,
+      "previous_size": 7839,
+      "size_diff": 26
     },
     {
       "file": "server/web/tracking.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 11203,
-      "previous_size": 10578,
-      "size_diff": 625
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 12883,
+      "previous_size": 11203,
+      "size_diff": 1680
     },
     {
       "file": "shared/alert_kinds.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 4208,
-      "previous_size": 4059,
-      "size_diff": 149
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 4207,
+      "previous_size": 4208,
+      "size_diff": -1
     },
     {
       "file": "shared/settings_schema.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 17639,
-      "previous_size": 17321,
-      "size_diff": 318
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 17913,
+      "previous_size": 17639,
+      "size_diff": 274
     },
     {
       "file": "sql/adminmenu.sql",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 36360,
-      "previous_size": 35796,
-      "size_diff": 564
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 37135,
+      "previous_size": 36360,
+      "size_diff": 775
+    },
+    {
+      "file": "tests/alert_sources.lua",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 10434,
+      "previous_size": 10357,
+      "size_diff": 77
     },
     {
       "file": "tests/lib/minisql.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 8658,
-      "previous_size": 8176,
-      "size_diff": 482
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 8733,
+      "previous_size": 8658,
+      "size_diff": 75
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 22265,
-      "previous_size": 22012,
-      "size_diff": 253
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 22353,
+      "previous_size": 22265,
+      "size_diff": 88
     },
     {
-      "file": "tests/linked_accounts.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 5583,
+      "file": "tests/schedule.lua",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 6619,
       "previous_size": 0,
-      "size_diff": 5583
+      "size_diff": 6619
+    },
+    {
+      "file": "tests/script_errors.lua",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 6221,
+      "previous_size": 0,
+      "size_diff": 6221
+    },
+    {
+      "file": "tests/tracking_menu.lua",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 13974,
+      "previous_size": 13366,
+      "size_diff": 608
     },
     {
       "file": "tests/web_connector.lua",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 28286,
-      "previous_size": 27474,
-      "size_diff": 812
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 29497,
+      "previous_size": 28286,
+      "size_diff": 1211
     },
     {
       "file": "web/app.css",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 48927,
-      "previous_size": 48889,
-      "size_diff": 38
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 49459,
+      "previous_size": 48927,
+      "size_diff": 532
     },
     {
       "file": "web/app.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 208528,
-      "previous_size": 207127,
-      "size_diff": 1401
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 216864,
+      "previous_size": 208528,
+      "size_diff": 8336
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 75832,
-      "previous_size": 74938,
-      "size_diff": 894
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 79956,
+      "previous_size": 75832,
+      "size_diff": 4124
+    },
+    {
+      "file": "web/index.html",
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 21525,
+      "previous_size": 20584,
+      "size_diff": 941
     },
     {
       "file": "web/lang-de.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 46908,
-      "previous_size": 46388,
-      "size_diff": 520
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 49281,
+      "previous_size": 46908,
+      "size_diff": 2373
     },
     {
       "file": "web/lang-es.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 46667,
-      "previous_size": 46140,
-      "size_diff": 527
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 49124,
+      "previous_size": 46667,
+      "size_diff": 2457
     },
     {
       "file": "web/lang-pt.js",
-      "commit_info": "021248ba - Double accounts: the staff is told when the PC of a banned account comes back (#108)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/021248ba",
-      "current_size": 46042,
-      "previous_size": 45534,
-      "size_diff": 508
+      "commit_info": "a40f7fd4 - Schedule and script errors: planned messages and restarts, every script error with its cause (#109)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a40f7fd4",
+      "current_size": 48413,
+      "previous_size": 46042,
+      "size_diff": 2371
     }
   ]
 }

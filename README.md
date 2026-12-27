@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.455-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.456-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -12115,6 +12115,161 @@ web/lang-de.js: Double accounts: the staff is told when the PC of a banned accou
 web/lang-es.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
 
 web/lang-pt.js: Double accounts: the staff is told when the PC of a banned account comes back (#108) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.456</strong> – 2026-12-27 22:50</summary>
+
+## Changelog for v1.2.456
+
+changelog.json: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+client/modules/option_names.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+client/modules/schedule.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+client/modules/showdata/permissions.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+client/modules/tracking/errors.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+client/modules/tracking/main.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+config/config.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+config/options.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+config/perms.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/assets/js/docs.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/assets/js/fr.generated.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/assets/js/media.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/assets/js/menus-core.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/assets/js/menus-schedule.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/assets/js/perms-data.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/assets/js/site-data.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/assets/js/sql-data.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/index.html: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/source/config/config.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/source/locales/en.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/source/locales/es.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/source/locales/fr.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/source/locales/pt.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/public/source/manifest.json: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/tools/build_i18n.py: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+demo/tools/build_sql.py: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+locales/de.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+locales/en.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+locales/es.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+locales/fr.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+locales/pt.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+server/modules/alert_sources.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+server/modules/menu_tables.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+server/modules/restart.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+server/modules/schedule.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+server/modules/script_errors.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+server/security/policy.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+server/web/api.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+server/web/roles.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+server/web/tracking.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+shared/alert_kinds.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+shared/settings_schema.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+sql/adminmenu.sql: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+tests/alert_sources.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+tests/lib/minisql.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+tests/lib/webmock.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+tests/schedule.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+tests/script_errors.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+tests/tracking_menu.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+tests/web_connector.lua: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+web/app.css: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+web/app.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+web/i18n.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+web/index.html: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+web/lang-de.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+web/lang-es.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+web/lang-pt.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
 
 
 
