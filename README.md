@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.443-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.444-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -10655,6 +10655,107 @@ web/app.js: Suspicious signals: a score per player, the staff decides (#93) by j
 web/i18n.js: Suspicious signals: a score per player, the staff decides (#93) by jumalley
 
 web/index.html: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.444</strong> – 2026-12-27 15:14</summary>
+
+## Changelog for v1.2.444
+
+config/config.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+demo/public/assets/js/sql-data.js: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+demo/public/index.html: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+demo/public/source/config/config.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+demo/public/source/locales/fr.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+demo/public/source/manifest.json: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+demo/server.js: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+demo/tools/build_sql.py: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+locales/en.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+locales/fr.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+server/modules/alerts.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+server/modules/menu_tables.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+server/push/send.js: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+server/web/api.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+server/web/http.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+server/web/push.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+shared/settings_schema.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+sql/adminmenu.sql: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+tests/lib/webmock.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+tests/push.lua: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+tests/server/e2e.js: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+tests/server/push.js: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+testserver/checklist.html: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+web/app.css: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+web/app.js: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+web/i18n.js: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+web/icon-192.png: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+web/icon-512.png: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+web/icon-badge.png: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+web/index.html: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+web/manifest.webmanifest: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+web/sw.js: Notifications on phones and computers, web panel closed (#94) by jumalley
 
 
 
