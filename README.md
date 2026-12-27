@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.439-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.440-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -10211,6 +10211,129 @@ web/map3d.js: Live map: the GTA V map by satellite and in 3D (three.js), zones (
 web/three-lib.js: Live map: the GTA V map by satellite and in 3D (three.js), zones (#89) by jumalley
 
 web/zones.js: Live map: the GTA V map by satellite and in 3D (three.js), zones (#89) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.440</strong> – 2026-12-27 14:48</summary>
+
+## Changelog for v1.2.440
+
+client/modules/dev/zones.lua: Live map: its past, and zones that act (#90) by jumalley
+
+client/modules/zone_rules.lua: Live map: its past, and zones that act (#90) by jumalley
+
+config/config.lua: Live map: its past, and zones that act (#90) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Live map: its past, and zones that act (#90) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Live map: its past, and zones that act (#90) by jumalley
+
+demo/public/assets/js/sql-data.js: Live map: its past, and zones that act (#90) by jumalley
+
+demo/public/index.html: Live map: its past, and zones that act (#90) by jumalley
+
+demo/public/source/config/config.lua: Live map: its past, and zones that act (#90) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Live map: its past, and zones that act (#90) by jumalley
+
+demo/public/source/locales/fr.lua: Live map: its past, and zones that act (#90) by jumalley
+
+demo/public/source/manifest.json: Live map: its past, and zones that act (#90) by jumalley
+
+demo/server.js: Live map: its past, and zones that act (#90) by jumalley
+
+demo/tools/build_sql.py: Live map: its past, and zones that act (#90) by jumalley
+
+locales/en.lua: Live map: its past, and zones that act (#90) by jumalley
+
+locales/fr.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/modules/alerts.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/modules/dev/zones.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/modules/file_changes.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/modules/job_config.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/modules/live_map.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/modules/map_history.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/modules/menu_tables.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/modules/player_history.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/modules/reports.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/modules/sanctions.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/modules/tags.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/modules/voice_mutes.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/modules/zone_rules.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/security/policy.lua: Live map: its past, and zones that act (#90) by jumalley
+
+server/web/tracking.lua: Live map: its past, and zones that act (#90) by jumalley
+
+shared/settings_schema.lua: Live map: its past, and zones that act (#90) by jumalley
+
+sql/adminmenu.sql: Live map: its past, and zones that act (#90) by jumalley
+
+tests/map_history.lua: Live map: its past, and zones that act (#90) by jumalley
+
+tests/server/e2e.js: Live map: its past, and zones that act (#90) by jumalley
+
+tests/sql/tracking.lua: Live map: its past, and zones that act (#90) by jumalley
+
+tests/staff_tools.lua: Live map: its past, and zones that act (#90) by jumalley
+
+tests/web_connector.lua: Live map: its past, and zones that act (#90) by jumalley
+
+tests/zone_rules.lua: Live map: its past, and zones that act (#90) by jumalley
+
+testserver/checklist.html: Live map: its past, and zones that act (#90) by jumalley
+
+testserver/start-test-server.bat: Live map: its past, and zones that act (#90) by jumalley
+
+web/app.css: Live map: its past, and zones that act (#90) by jumalley
+
+web/app.js: Live map: its past, and zones that act (#90) by jumalley
+
+web/i18n.js: Live map: its past, and zones that act (#90) by jumalley
+
+web/index.html: Live map: its past, and zones that act (#90) by jumalley
+
+web/map-past.js: Live map: its past, and zones that act (#90) by jumalley
+
+web/zones.js: Live map: its past, and zones that act (#90) by jumalley
 
 
 
