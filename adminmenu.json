@@ -1,633 +1,569 @@
 {
-  "version": "1.2.440",
+  "version": "1.2.441",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
   ],
   "file_changes": [
     {
-      "file": "client/modules/dev/zones.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 51676,
-      "previous_size": 48683,
-      "size_diff": 2993
-    },
-    {
-      "file": "client/modules/zone_rules.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 6354,
-      "previous_size": 0,
-      "size_diff": 6354
-    },
-    {
       "file": "config/config.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
-      "current_size": 32228,
-      "previous_size": 31785,
-      "size_diff": 443
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "current_size": 33484,
+      "previous_size": 32228,
+      "size_diff": 1256
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 31501,
       "previous_size": 31501,
       "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
-      "current_size": 32228,
-      "previous_size": 31785,
-      "size_diff": 443
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "current_size": 33484,
+      "previous_size": 32228,
+      "size_diff": 1256
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 31501,
       "previous_size": 31501,
       "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "292d4cb3 - 🔖 Automatically increment version to v1.2.440",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/292d4cb3",
+      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 85072,
-      "previous_size": 81464,
-      "size_diff": 3608
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 89779,
+      "previous_size": 85072,
+      "size_diff": 4707
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "23e5e7ea - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/23e5e7ea",
-      "current_size": 164021,
-      "previous_size": 163150,
-      "size_diff": 871
+      "commit_info": "372a5fd9 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/372a5fd9",
+      "current_size": 165154,
+      "previous_size": 164021,
+      "size_diff": 1133
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 106614,
-      "previous_size": 104302,
-      "size_diff": 2312
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 109349,
+      "previous_size": 106614,
+      "size_diff": 2735
     },
     {
       "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 52828,
-      "previous_size": 50955,
-      "size_diff": 1873
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 54188,
+      "previous_size": 52828,
+      "size_diff": 1360
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
       "current_size": 22122,
       "previous_size": 22122,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 31626,
-      "previous_size": 31186,
-      "size_diff": 440
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 32871,
+      "previous_size": 31626,
+      "size_diff": 1245
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "e590bbf6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e590bbf6",
+      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "e590bbf6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e590bbf6",
+      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "e590bbf6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e590bbf6",
+      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "e590bbf6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e590bbf6",
+      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "e590bbf6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e590bbf6",
+      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "e590bbf6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e590bbf6",
+      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "e590bbf6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e590bbf6",
+      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "e590bbf6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e590bbf6",
+      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
       "current_size": 31501,
       "previous_size": 31501,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "e590bbf6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e590bbf6",
+      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "e590bbf6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e590bbf6",
+      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 402489,
-      "previous_size": 401108,
-      "size_diff": 1381
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 402811,
+      "previous_size": 402489,
+      "size_diff": 322
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 438815,
-      "previous_size": 437339,
-      "size_diff": 1476
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 439211,
+      "previous_size": 438815,
+      "size_diff": 396
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
       "current_size": 1435,
       "previous_size": 1435,
       "size_diff": 0
     },
     {
       "file": "demo/server.js",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 17884,
-      "previous_size": 17859,
-      "size_diff": 25
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 18165,
+      "previous_size": 17884,
+      "size_diff": 281
     },
     {
       "file": "demo/tools/build_sql.py",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 16068,
-      "previous_size": 15591,
-      "size_diff": 477
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 16362,
+      "previous_size": 16068,
+      "size_diff": 294
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 409324,
-      "previous_size": 407921,
-      "size_diff": 1403
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 409652,
+      "previous_size": 409324,
+      "size_diff": 328
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 445648,
-      "previous_size": 444150,
-      "size_diff": 1498
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 446050,
+      "previous_size": 445648,
+      "size_diff": 402
     },
     {
       "file": "server/modules/alerts.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 5656,
-      "previous_size": 5530,
-      "size_diff": 126
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 5787,
+      "previous_size": 5656,
+      "size_diff": 131
     },
     {
-      "file": "server/modules/dev/zones.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 11713,
-      "previous_size": 10065,
-      "size_diff": 1648
-    },
-    {
-      "file": "server/modules/file_changes.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 7418,
-      "previous_size": 7390,
-      "size_diff": 28
-    },
-    {
-      "file": "server/modules/job_config.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 23988,
-      "previous_size": 23960,
-      "size_diff": 28
-    },
-    {
-      "file": "server/modules/live_map.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 11254,
-      "previous_size": 10833,
-      "size_diff": 421
-    },
-    {
-      "file": "server/modules/map_history.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 11437,
+      "file": "server/modules/appeals.lua",
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 10656,
       "previous_size": 0,
-      "size_diff": 11437
+      "size_diff": 10656
     },
     {
       "file": "server/modules/menu_tables.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 23224,
-      "previous_size": 21665,
-      "size_diff": 1559
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 24290,
+      "previous_size": 23224,
+      "size_diff": 1066
     },
     {
-      "file": "server/modules/player_history.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 8705,
-      "previous_size": 8528,
-      "size_diff": 177
+      "file": "server/modules/overview.lua",
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 3388,
+      "previous_size": 3218,
+      "size_diff": 170
     },
     {
-      "file": "server/modules/reports.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 48653,
-      "previous_size": 48413,
-      "size_diff": 240
+      "file": "server/modules/queue.lua",
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 8920,
+      "previous_size": 8393,
+      "size_diff": 527
     },
     {
       "file": "server/modules/sanctions.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 23742,
-      "previous_size": 23431,
-      "size_diff": 311
-    },
-    {
-      "file": "server/modules/tags.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 3981,
-      "previous_size": 3957,
-      "size_diff": 24
-    },
-    {
-      "file": "server/modules/voice_mutes.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 8760,
-      "previous_size": 8732,
-      "size_diff": 28
-    },
-    {
-      "file": "server/modules/zone_rules.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 6601,
-      "previous_size": 0,
-      "size_diff": 6601
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 23792,
+      "previous_size": 23742,
+      "size_diff": 50
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 47520,
-      "previous_size": 47115,
-      "size_diff": 405
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 47796,
+      "previous_size": 47520,
+      "size_diff": 276
     },
     {
-      "file": "server/web/tracking.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 7324,
-      "previous_size": 6861,
-      "size_diff": 463
+      "file": "server/web/api.lua",
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 15428,
+      "previous_size": 15400,
+      "size_diff": 28
+    },
+    {
+      "file": "server/web/appeals.lua",
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 2341,
+      "previous_size": 0,
+      "size_diff": 2341
+    },
+    {
+      "file": "server/web/http.lua",
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 10046,
+      "previous_size": 9908,
+      "size_diff": 138
     },
     {
       "file": "shared/settings_schema.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 16607,
-      "previous_size": 16042,
-      "size_diff": 565
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 16930,
+      "previous_size": 16607,
+      "size_diff": 323
     },
     {
       "file": "sql/adminmenu.sql",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 31367,
-      "previous_size": 30330,
-      "size_diff": 1037
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 32197,
+      "previous_size": 31367,
+      "size_diff": 830
     },
     {
-      "file": "tests/map_history.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 5127,
+      "file": "tests/appeals.lua",
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 2974,
       "previous_size": 0,
-      "size_diff": 5127
+      "size_diff": 2974
+    },
+    {
+      "file": "tests/lib/webmock.lua",
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 20417,
+      "previous_size": 20367,
+      "size_diff": 50
+    },
+    {
+      "file": "tests/sanctions.lua",
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 12785,
+      "previous_size": 12714,
+      "size_diff": 71
     },
     {
       "file": "tests/server/e2e.js",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 21722,
-      "previous_size": 21043,
-      "size_diff": 679
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 22263,
+      "previous_size": 21722,
+      "size_diff": 541
     },
     {
       "file": "tests/sql/tracking.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 26034,
-      "previous_size": 25018,
-      "size_diff": 1016
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 30704,
+      "previous_size": 26034,
+      "size_diff": 4670
     },
     {
       "file": "tests/staff_tools.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 20282,
-      "previous_size": 20249,
-      "size_diff": 33
-    },
-    {
-      "file": "tests/web_connector.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 23192,
-      "previous_size": 22629,
-      "size_diff": 563
-    },
-    {
-      "file": "tests/zone_rules.lua",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 7833,
-      "previous_size": 0,
-      "size_diff": 7833
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 20334,
+      "previous_size": 20282,
+      "size_diff": 52
     },
     {
       "file": "testserver/checklist.html",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 11327,
-      "previous_size": 0,
-      "size_diff": 11327
-    },
-    {
-      "file": "testserver/start-test-server.bat",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 1572,
-      "previous_size": 1485,
-      "size_diff": 87
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 12325,
+      "previous_size": 11327,
+      "size_diff": 998
     },
     {
       "file": "web/app.css",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 42297,
-      "previous_size": 38933,
-      "size_diff": 3364
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 43180,
+      "previous_size": 42297,
+      "size_diff": 883
     },
     {
       "file": "web/app.js",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 166180,
-      "previous_size": 164690,
-      "size_diff": 1490
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 171685,
+      "previous_size": 166180,
+      "size_diff": 5505
+    },
+    {
+      "file": "web/appeal.html",
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 549,
+      "previous_size": 0,
+      "size_diff": 549
+    },
+    {
+      "file": "web/appeal.js",
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 4672,
+      "previous_size": 0,
+      "size_diff": 4672
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 57414,
-      "previous_size": 54799,
-      "size_diff": 2615
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 59744,
+      "previous_size": 57414,
+      "size_diff": 2330
     },
     {
       "file": "web/index.html",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 18315,
-      "previous_size": 18200,
-      "size_diff": 115
-    },
-    {
-      "file": "web/map-past.js",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 17112,
-      "previous_size": 0,
-      "size_diff": 17112
-    },
-    {
-      "file": "web/zones.js",
-      "commit_info": "73accb3b - Live map: its past, and zones that act (#90)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/73accb3b",
-      "current_size": 21828,
-      "previous_size": 19436,
-      "size_diff": 2392
+      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "current_size": 18619,
+      "previous_size": 18315,
+      "size_diff": 304
     }
   ]
 }

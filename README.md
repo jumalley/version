@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.440-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.441-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -10334,6 +10334,113 @@ web/index.html: Live map: its past, and zones that act (#90) by jumalley
 web/map-past.js: Live map: its past, and zones that act (#90) by jumalley
 
 web/zones.js: Live map: its past, and zones that act (#90) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.441</strong> – 2026-12-27 14:54</summary>
+
+## Changelog for v1.2.441
+
+config/config.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+demo/public/assets/js/sql-data.js: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+demo/public/index.html: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+demo/public/source/config/config.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+demo/public/source/locales/fr.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+demo/public/source/manifest.json: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+demo/server.js: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+demo/tools/build_sql.py: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+locales/en.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+locales/fr.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+server/modules/alerts.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+server/modules/appeals.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+server/modules/menu_tables.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+server/modules/overview.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+server/modules/queue.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+server/modules/sanctions.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+server/security/policy.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+server/web/api.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+server/web/appeals.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+server/web/http.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+shared/settings_schema.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+sql/adminmenu.sql: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+tests/appeals.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+tests/lib/webmock.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+tests/sanctions.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+tests/server/e2e.js: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+tests/sql/tracking.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+tests/staff_tools.lua: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+testserver/checklist.html: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+web/app.css: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+web/app.js: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+web/appeal.html: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+web/appeal.js: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+web/i18n.js: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+web/index.html: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
 
 
 
