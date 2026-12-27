@@ -1,321 +1,729 @@
 {
-  "version": "1.2.448",
+  "version": "1.2.449",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
   ],
   "file_changes": [
     {
+      "file": ".gitignore",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 58,
+      "previous_size": 45,
+      "size_diff": 13
+    },
+    {
+      "file": "client/modules/reports.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 42085,
+      "previous_size": 33271,
+      "size_diff": 8814
+    },
+    {
+      "file": "client/modules/settings/staff_stats.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 5341,
+      "previous_size": 2931,
+      "size_diff": 2410
+    },
+    {
+      "file": "client/ui/bridge.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 25066,
+      "previous_size": 22166,
+      "size_diff": 2900
+    },
+    {
+      "file": "client/ui/reports.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 15144,
+      "previous_size": 9376,
+      "size_diff": 5768
+    },
+    {
       "file": "config/config.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
-      "current_size": 37305,
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
+      "current_size": 37705,
       "previous_size": 37305,
-      "size_diff": 0
+      "size_diff": 400
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 32171,
       "previous_size": 32171,
       "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
-      "current_size": 37305,
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
+      "current_size": 37705,
       "previous_size": 37305,
-      "size_diff": 0
+      "size_diff": 400
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 32171,
       "previous_size": 32171,
       "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "a513d385 - 🔖 Automatically increment version to v1.2.448",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a513d385",
+      "commit_info": "bc5ca6b6 - 🔖 Automatically increment version to v1.2.449",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bc5ca6b6",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "878424b3 - Live map: the places are read again every few seconds, smooth follow (#98)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/878424b3",
-      "current_size": 101062,
-      "previous_size": 100960,
-      "size_diff": 102
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 107472,
+      "previous_size": 101062,
+      "size_diff": 6410
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "ed7494a5 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ed7494a5",
-      "current_size": 167844,
-      "previous_size": 167392,
-      "size_diff": 452
+      "commit_info": "0d2511d8 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d2511d8",
+      "current_size": 168300,
+      "previous_size": 167844,
+      "size_diff": 456
+    },
+    {
+      "file": "demo/public/assets/js/app.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 90443,
+      "previous_size": 90453,
+      "size_diff": -10
+    },
+    {
+      "file": "demo/public/assets/js/docs-pages.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 125239,
+      "previous_size": 120590,
+      "size_diff": 4649
+    },
+    {
+      "file": "demo/public/assets/js/docs.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 94851,
+      "previous_size": 94212,
+      "size_diff": 639
+    },
+    {
+      "file": "demo/public/assets/js/fr.generated.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 45561,
+      "previous_size": 45001,
+      "size_diff": 560
+    },
+    {
+      "file": "demo/public/assets/js/fr.manual.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 24766,
+      "previous_size": 24677,
+      "size_diff": 89
+    },
+    {
+      "file": "demo/public/assets/js/menus-reports.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 31633,
+      "previous_size": 19856,
+      "size_diff": 11777
+    },
+    {
+      "file": "demo/public/assets/js/menus-settings.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 56482,
+      "previous_size": 55036,
+      "size_diff": 1446
+    },
+    {
+      "file": "demo/public/assets/js/mock.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 16039,
+      "previous_size": 15372,
+      "size_diff": 667
+    },
+    {
+      "file": "demo/public/assets/js/oxlib.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 31250,
+      "previous_size": 30068,
+      "size_diff": 1182
+    },
+    {
+      "file": "demo/public/assets/js/reports-strings.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 9650,
+      "previous_size": 5275,
+      "size_diff": 4375
+    },
+    {
+      "file": "demo/public/assets/js/site-data.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 51622,
+      "previous_size": 51652,
+      "size_diff": -30
+    },
+    {
+      "file": "demo/public/assets/js/sql-data.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 58989,
+      "previous_size": 58778,
+      "size_diff": 211
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "878424b3 - Live map: the places are read again every few seconds, smooth follow (#98)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/878424b3",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
       "current_size": 22137,
       "previous_size": 22137,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "ed7494a5 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ed7494a5",
-      "current_size": 36659,
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 37057,
       "previous_size": 36659,
-      "size_diff": 0
+      "size_diff": 398
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "ed7494a5 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ed7494a5",
+      "commit_info": "0d2511d8 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d2511d8",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "ed7494a5 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ed7494a5",
+      "commit_info": "0d2511d8 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d2511d8",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "ed7494a5 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ed7494a5",
+      "commit_info": "0d2511d8 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d2511d8",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "ed7494a5 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ed7494a5",
+      "commit_info": "0d2511d8 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d2511d8",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "ed7494a5 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ed7494a5",
+      "commit_info": "0d2511d8 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d2511d8",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "ed7494a5 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ed7494a5",
+      "commit_info": "0d2511d8 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d2511d8",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "ed7494a5 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ed7494a5",
+      "commit_info": "0d2511d8 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d2511d8",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "ed7494a5 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ed7494a5",
+      "commit_info": "0d2511d8 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d2511d8",
       "current_size": 32171,
       "previous_size": 32171,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "ed7494a5 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ed7494a5",
+      "commit_info": "0d2511d8 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d2511d8",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "ed7494a5 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ed7494a5",
+      "commit_info": "0d2511d8 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d2511d8",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
-      "file": "tests/server/e2e.js",
-      "commit_info": "878424b3 - Live map: the places are read again every few seconds, smooth follow (#98)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/878424b3",
-      "current_size": 23900,
-      "previous_size": 23655,
-      "size_diff": 245
+      "file": "demo/public/source/locales/de.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 397290,
+      "previous_size": 393466,
+      "size_diff": 3824
+    },
+    {
+      "file": "demo/public/source/locales/en.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 416351,
+      "previous_size": 412684,
+      "size_diff": 3667
+    },
+    {
+      "file": "demo/public/source/locales/es.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 398083,
+      "previous_size": 394268,
+      "size_diff": 3815
+    },
+    {
+      "file": "demo/public/source/locales/fr.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 453800,
+      "previous_size": 449984,
+      "size_diff": 3816
+    },
+    {
+      "file": "demo/public/source/locales/pt.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 394485,
+      "previous_size": 390716,
+      "size_diff": 3769
+    },
+    {
+      "file": "demo/public/source/manifest.json",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 1723,
+      "previous_size": 1723,
+      "size_diff": 0
+    },
+    {
+      "file": "demo/tools/build_i18n.py",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 4919,
+      "previous_size": 4603,
+      "size_diff": 316
+    },
+    {
+      "file": "html/reports.css",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 16801,
+      "previous_size": 14281,
+      "size_diff": 2520
+    },
+    {
+      "file": "html/reports.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 33700,
+      "previous_size": 24800,
+      "size_diff": 8900
+    },
+    {
+      "file": "html/ui.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 38445,
+      "previous_size": 38276,
+      "size_diff": 169
+    },
+    {
+      "file": "locales/de.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 403985,
+      "previous_size": 400104,
+      "size_diff": 3881
+    },
+    {
+      "file": "locales/en.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 423419,
+      "previous_size": 419695,
+      "size_diff": 3724
+    },
+    {
+      "file": "locales/es.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 404778,
+      "previous_size": 400906,
+      "size_diff": 3872
+    },
+    {
+      "file": "locales/fr.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 460866,
+      "previous_size": 456993,
+      "size_diff": 3873
+    },
+    {
+      "file": "locales/pt.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 401180,
+      "previous_size": 397354,
+      "size_diff": 3826
+    },
+    {
+      "file": "server/modules/menu_tables.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 28019,
+      "previous_size": 27557,
+      "size_diff": 462
+    },
+    {
+      "file": "server/modules/report_links.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 22199,
+      "previous_size": 0,
+      "size_diff": 22199
+    },
+    {
+      "file": "server/modules/reports.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 55567,
+      "previous_size": 48653,
+      "size_diff": 6914
+    },
+    {
+      "file": "server/modules/staff_stats.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 8926,
+      "previous_size": 6192,
+      "size_diff": 2734
+    },
+    {
+      "file": "server/modules/vehicles.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 5978,
+      "previous_size": 5735,
+      "size_diff": 243
+    },
+    {
+      "file": "server/security/policy.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 48809,
+      "previous_size": 48372,
+      "size_diff": 437
+    },
+    {
+      "file": "server/web/players.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 30899,
+      "previous_size": 29431,
+      "size_diff": 1468
+    },
+    {
+      "file": "shared/settings_schema.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 19314,
+      "previous_size": 19125,
+      "size_diff": 189
+    },
+    {
+      "file": "sql/adminmenu.sql",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 34937,
+      "previous_size": 34831,
+      "size_diff": 106
+    },
+    {
+      "file": "tests/lib/minisql.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 7781,
+      "previous_size": 7625,
+      "size_diff": 156
+    },
+    {
+      "file": "tests/lib/webmock.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 21465,
+      "previous_size": 20948,
+      "size_diff": 517
+    },
+    {
+      "file": "tests/reports_menu.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 13307,
+      "previous_size": 8546,
+      "size_diff": 4761
+    },
+    {
+      "file": "tests/staff_tools.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 29677,
+      "previous_size": 20334,
+      "size_diff": 9343
+    },
+    {
+      "file": "tests/ui_bridge.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 18253,
+      "previous_size": 15263,
+      "size_diff": 2990
+    },
+    {
+      "file": "tests/web_connector.lua",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 25250,
+      "previous_size": 23192,
+      "size_diff": 2058
+    },
+    {
+      "file": "testserver/checklist.html",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 15107,
+      "previous_size": 14515,
+      "size_diff": 592
+    },
+    {
+      "file": "web/app.css",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 48200,
+      "previous_size": 45917,
+      "size_diff": 2283
     },
     {
       "file": "web/app.js",
-      "commit_info": "878424b3 - Live map: the places are read again every few seconds, smooth follow (#98)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/878424b3",
-      "current_size": 194797,
-      "previous_size": 193512,
-      "size_diff": 1285
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 202474,
+      "previous_size": 194797,
+      "size_diff": 7677
     },
     {
-      "file": "web/map3d.js",
-      "commit_info": "878424b3 - Live map: the places are read again every few seconds, smooth follow (#98)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/878424b3",
-      "current_size": 9972,
-      "previous_size": 9944,
-      "size_diff": 28
+      "file": "web/i18n.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 71802,
+      "previous_size": 69844,
+      "size_diff": 1958
+    },
+    {
+      "file": "web/lang-de.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 44625,
+      "previous_size": 43321,
+      "size_diff": 1304
+    },
+    {
+      "file": "web/lang-es.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 44385,
+      "previous_size": 43104,
+      "size_diff": 1281
+    },
+    {
+      "file": "web/lang-pt.js",
+      "commit_info": "36f483a7 - Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/36f483a7",
+      "current_size": 43795,
+      "previous_size": 42532,
+      "size_diff": 1263
     }
   ]
 }

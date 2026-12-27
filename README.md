@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.448-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.449-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -11118,6 +11118,155 @@ tests/server/e2e.js: Live map: the places are read again every few seconds, smoo
 web/app.js: Live map: the places are read again every few seconds, smooth follow (#98) by jumalley
 
 web/map3d.js: Live map: the places are read again every few seconds, smooth follow (#98) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.449</strong> – 2026-12-27 16:41</summary>
+
+## Changelog for v1.2.449
+
+.gitignore: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+client/modules/reports.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+client/modules/settings/staff_stats.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+client/ui/bridge.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+client/ui/reports.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+config/config.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+defaults/config/config.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/app.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/assets/js/docs-pages.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/assets/js/docs.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/assets/js/fr.generated.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/assets/js/fr.manual.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/assets/js/menus-reports.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/assets/js/menus-settings.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/assets/js/mock.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/assets/js/oxlib.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/assets/js/reports-strings.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/assets/js/site-data.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/assets/js/sql-data.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/index.html: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/source/config/config.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/source/locales/en.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/source/locales/es.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/source/locales/fr.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/source/locales/pt.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/public/source/manifest.json: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+demo/tools/build_i18n.py: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+html/reports.css: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+html/reports.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+html/ui.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+locales/de.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+locales/en.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+locales/es.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+locales/fr.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+locales/pt.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+server/modules/menu_tables.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+server/modules/report_links.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+server/modules/reports.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+server/modules/staff_stats.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+server/modules/vehicles.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+server/security/policy.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+server/web/players.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+shared/settings_schema.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+sql/adminmenu.sql: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+tests/lib/minisql.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+tests/lib/webmock.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+tests/reports_menu.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+tests/staff_tools.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+tests/ui_bridge.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+tests/web_connector.lua: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+testserver/checklist.html: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+web/app.css: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+web/app.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+web/i18n.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+web/lang-de.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+web/lang-es.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+web/lang-pt.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
 
 
 
