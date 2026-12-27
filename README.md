@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.456-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.457-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -12270,6 +12270,89 @@ web/lang-de.js: Schedule and script errors: planned messages and restarts, every
 web/lang-es.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
 
 web/lang-pt.js: Schedule and script errors: planned messages and restarts, every script error with its cause (#109) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.457</strong> – 2026-12-27 23:05</summary>
+
+## Changelog for v1.2.457
+
+changelog.json: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/css/style.css: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/app.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/i18n.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/lang/de.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/lang/es.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/lang/pt.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/menus-appeals.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/menus-catalogue.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/menus-core.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/menus-player.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/menus-reports.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/menus-scale.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/menus-schedule.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/menus-settings.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/assets/js/oxlib.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/index.html: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/tools/build-dist.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/tools/build_i18n.py: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/tools/lang_missing.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+demo/tools/site_lang.tsv: Site in Spanish, German and Portuguese (#110) by jumalley
+
+locales/de.lua: Site in Spanish, German and Portuguese (#110) by jumalley
+
+tests/server/docs.js: Site in Spanish, German and Portuguese (#110) by jumalley
+
+tests/server/site_languages.js: Site in Spanish, German and Portuguese (#110) by jumalley
 
 
 
