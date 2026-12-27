@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.449-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.450-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -11267,6 +11267,219 @@ web/lang-de.js: Reports: quick actions on plates and players, staff ratings, ox_
 web/lang-es.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
 
 web/lang-pt.js: Reports: quick actions on plates and players, staff ratings, ox_lib menus; one interface at a time in the preview (#99) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.450</strong> – 2026-12-27 19:45</summary>
+
+## Changelog for v1.2.450
+
+.github/actions/portal-upload/action.yml: Cfx.re Portal: upload the way the Portal accepts it since December (#102) by jumalley
+
+.github/actions/portal-upload/portal.mjs: Cfx.re Portal: upload the way the Portal accepts it since December (#102) by jumalley
+
+changelog.json: Security audit, and what’s new in the menu (#103) by jumalley
+
+client/functions_09_health_nearby.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+client/modules/main.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+client/modules/news.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+client/modules/tracking/appeals.lua: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+client/modules/tracking/main.lua: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+client/ui/bridge.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+config/config.lua: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+config/perms.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+defaults/config/config.lua: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+defaults/config/perms.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/assets/css/style.css: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+demo/public/assets/data/changelog.json: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/assets/js/app.js: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/assets/js/docs-pages.js: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/assets/js/docs.js: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/assets/js/fr.generated.js: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/assets/js/guides.js: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+demo/public/assets/js/i18n.js: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/assets/js/media.js: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+demo/public/assets/js/menus-appeals.js: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+demo/public/assets/js/menus-core.js: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+demo/public/assets/js/oxlib.js: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+demo/public/index.html: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/source/locales/en.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/source/locales/es.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/source/locales/fr.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/source/locales/pt.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/public/source/manifest.json: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/tools/build_changelog.py: Security audit, and what’s new in the menu (#103) by jumalley
+
+demo/tools/build_i18n.py: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+html/index.html: Security audit, and what’s new in the menu (#103) by jumalley
+
+html/ui.css: Security audit, and what’s new in the menu (#103) by jumalley
+
+html/ui.js: Security audit, and what’s new in the menu (#103) by jumalley
+
+locales/de.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+locales/en.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+locales/es.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+locales/fr.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+locales/pt.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/command_registry.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/events.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/appeals.lua: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+server/modules/callbacks/01_locations_favorites.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/callbacks/03_database.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/callbacks/07_world_tools.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/callbacks/10_cfg_health_modes.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/commands.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/commands_extra.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/inventory.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/jail.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/modes/ptfx.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/modes/spectate.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/news.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/player_history.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/player_records.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/queue.lua: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+server/modules/report_links.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/sanctions.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/stinky_troll.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/voice_mutes.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/modules/wipe.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/security/guard.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/security/policy.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/security/rank.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/security/sql.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/security/targets.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/web/api.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+server/web/connector.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+tests/appeals.lua: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+tests/commands.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+tests/lib/minisql.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+tests/lib/webmock.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+tests/news.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+tests/sanctions.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+tests/security.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+tests/security_entries.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+tests/server/portal.js: Cfx.re Portal: upload the way the Portal accepts it since December (#102) by jumalley
+
+tests/sql/tracking.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+tests/tracking_menu.lua: Ban appeals from the connection screen, answered in game or from the panel (#100) by jumalley
+
+tests/web_connector.lua: Security audit, and what’s new in the menu (#103) by jumalley
+
+testserver/checklist.html: Security audit, and what’s new in the menu (#103) by jumalley
+
+web/app.js: Security audit, and what’s new in the menu (#103) by jumalley
+
+web/i18n.js: Security audit, and what’s new in the menu (#103) by jumalley
+
+web/lang-de.js: Security audit, and what’s new in the menu (#103) by jumalley
+
+web/lang-es.js: Security audit, and what’s new in the menu (#103) by jumalley
+
+web/lang-pt.js: Security audit, and what’s new in the menu (#103) by jumalley
 
 
 
