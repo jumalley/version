@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.445-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.446-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -10873,6 +10873,101 @@ web/app.js: Server health: slowdowns, memory and players, next to what changed (
 web/i18n.js: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
 
 web/index.html: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.446</strong> – 2026-12-27 15:36</summary>
+
+## Changelog for v1.2.446
+
+client/modules/settings/main.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+client/modules/settings/setup.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+config/perms.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs.js: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/public/assets/js/fxconsole.js: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/public/assets/js/guides.js: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/public/assets/js/media.js: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/public/assets/js/menus-settings.js: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/public/assets/js/perms-data.js: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/public/assets/js/site-data.js: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/public/index.html: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/public/source/locales/fr.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/public/source/manifest.json: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+demo/tools/build_i18n.py: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+locales/en.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+locales/fr.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+server/modules/setup_check.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+server/security/policy.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+server/startup_manager.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+server/web/roles.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+server/web/tracking.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+tests/server/e2e.js: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+tests/setup_check.lua: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+testserver/checklist.html: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+web/app.css: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+web/app.js: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+web/i18n.js: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+web/index.html: Installation check: what is missing, and the line that puts it right (#96) by jumalley
 
 
 

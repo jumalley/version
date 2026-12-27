@@ -1,601 +1,521 @@
 {
-  "version": "1.2.445",
+  "version": "1.2.446",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
   ],
   "file_changes": [
     {
-      "file": "client/modules/tracking/health.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 2298,
-      "previous_size": 0,
-      "size_diff": 2298
+      "file": "client/modules/settings/main.lua",
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 13101,
+      "previous_size": 12837,
+      "size_diff": 264
     },
     {
-      "file": "client/modules/tracking/main.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 4970,
-      "previous_size": 4700,
-      "size_diff": 270
+      "file": "client/modules/settings/setup.lua",
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 1389,
+      "previous_size": 0,
+      "size_diff": 1389
     },
     {
       "file": "config/config.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 36783,
-      "previous_size": 35797,
-      "size_diff": 986
+      "previous_size": 36783,
+      "size_diff": 0
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
-      "current_size": 32061,
-      "previous_size": 31924,
-      "size_diff": 137
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
+      "current_size": 32171,
+      "previous_size": 32061,
+      "size_diff": 110
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 36783,
-      "previous_size": 35797,
-      "size_diff": 986
+      "previous_size": 36783,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
-      "current_size": 32061,
-      "previous_size": 31924,
-      "size_diff": 137
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
+      "current_size": 32171,
+      "previous_size": 32061,
+      "size_diff": 110
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "e55431d1 - 🔖 Automatically increment version to v1.2.445",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e55431d1",
+      "commit_info": "0132b425 - 🔖 Automatically increment version to v1.2.446",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0132b425",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 99196,
-      "previous_size": 96134,
-      "size_diff": 3062
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 100974,
+      "previous_size": 99196,
+      "size_diff": 1778
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "23db15aa - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/23db15aa",
-      "current_size": 166936,
-      "previous_size": 166039,
-      "size_diff": 897
-    },
-    {
-      "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 120294,
-      "previous_size": 117859,
-      "size_diff": 2435
+      "commit_info": "c82b8c34 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c82b8c34",
+      "current_size": 167392,
+      "previous_size": 166936,
+      "size_diff": 456
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 93272,
-      "previous_size": 92536,
-      "size_diff": 736
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 94212,
+      "previous_size": 93272,
+      "size_diff": 940
+    },
+    {
+      "file": "demo/public/assets/js/fxconsole.js",
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 21773,
+      "previous_size": 20394,
+      "size_diff": 1379
+    },
+    {
+      "file": "demo/public/assets/js/guides.js",
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 56089,
+      "previous_size": 55702,
+      "size_diff": 387
     },
     {
       "file": "demo/public/assets/js/media.js",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 7822,
-      "previous_size": 7773,
-      "size_diff": 49
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 7870,
+      "previous_size": 7822,
+      "size_diff": 48
     },
     {
-      "file": "demo/public/assets/js/menus-tracking.js",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 30628,
-      "previous_size": 29321,
-      "size_diff": 1307
+      "file": "demo/public/assets/js/menus-settings.js",
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 55036,
+      "previous_size": 53380,
+      "size_diff": 1656
     },
     {
       "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 23541,
-      "previous_size": 23453,
-      "size_diff": 88
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 23625,
+      "previous_size": 23541,
+      "size_diff": 84
     },
     {
-      "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 58778,
-      "previous_size": 57155,
-      "size_diff": 1623
+      "file": "demo/public/assets/js/site-data.js",
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 51323,
+      "previous_size": 50645,
+      "size_diff": 678
     },
     {
       "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 21557,
-      "previous_size": 19502,
-      "size_diff": 2055
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 26684,
+      "previous_size": 21557,
+      "size_diff": 5127
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
       "current_size": 22122,
       "previous_size": 22122,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
+      "commit_info": "5375e3d7 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5375e3d7",
       "current_size": 36138,
-      "previous_size": 35162,
-      "size_diff": 976
+      "previous_size": 36138,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "d49b84dd - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d49b84dd",
+      "commit_info": "5375e3d7 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5375e3d7",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "d49b84dd - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d49b84dd",
+      "commit_info": "5375e3d7 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5375e3d7",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "d49b84dd - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d49b84dd",
+      "commit_info": "5375e3d7 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5375e3d7",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "d49b84dd - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d49b84dd",
+      "commit_info": "5375e3d7 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5375e3d7",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "d49b84dd - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d49b84dd",
+      "commit_info": "5375e3d7 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5375e3d7",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "d49b84dd - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d49b84dd",
+      "commit_info": "5375e3d7 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5375e3d7",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "d49b84dd - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d49b84dd",
+      "commit_info": "5375e3d7 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5375e3d7",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 32061,
-      "previous_size": 31924,
-      "size_diff": 137
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 32171,
+      "previous_size": 32061,
+      "size_diff": 110
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "d49b84dd - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d49b84dd",
+      "commit_info": "5375e3d7 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5375e3d7",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "d49b84dd - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d49b84dd",
+      "commit_info": "5375e3d7 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5375e3d7",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 408289,
-      "previous_size": 406571,
-      "size_diff": 1718
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 411201,
+      "previous_size": 408289,
+      "size_diff": 2912
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 445177,
-      "previous_size": 443297,
-      "size_diff": 1880
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 448319,
+      "previous_size": 445177,
+      "size_diff": 3142
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
       "current_size": 1435,
       "previous_size": 1435,
       "size_diff": 0
     },
     {
       "file": "demo/tools/build_i18n.py",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 4597,
-      "previous_size": 4590,
-      "size_diff": 7
-    },
-    {
-      "file": "demo/tools/build_sql.py",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 17357,
-      "previous_size": 16929,
-      "size_diff": 428
-    },
-    {
-      "file": "launcher/recipe.go",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 12076,
-      "previous_size": 11585,
-      "size_diff": 491
-    },
-    {
-      "file": "launcher/recipe_test.go",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 7333,
-      "previous_size": 6389,
-      "size_diff": 944
-    },
-    {
-      "file": "launcher/testserver.go",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 24239,
-      "previous_size": 23938,
-      "size_diff": 301
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 4603,
+      "previous_size": 4597,
+      "size_diff": 6
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 415229,
-      "previous_size": 413482,
-      "size_diff": 1747
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 418183,
+      "previous_size": 415229,
+      "size_diff": 2954
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 452115,
-      "previous_size": 450206,
-      "size_diff": 1909
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 455299,
+      "previous_size": 452115,
+      "size_diff": 3184
     },
     {
-      "file": "server/health/process.js",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 742,
+      "file": "server/modules/setup_check.lua",
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 9584,
       "previous_size": 0,
-      "size_diff": 742
-    },
-    {
-      "file": "server/modules/alerts.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 6399,
-      "previous_size": 6266,
-      "size_diff": 133
-    },
-    {
-      "file": "server/modules/health.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 10430,
-      "previous_size": 0,
-      "size_diff": 10430
-    },
-    {
-      "file": "server/modules/menu_tables.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 27557,
-      "previous_size": 26410,
-      "size_diff": 1147
+      "size_diff": 9584
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 48314,
-      "previous_size": 48248,
-      "size_diff": 66
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 48372,
+      "previous_size": 48314,
+      "size_diff": 58
     },
     {
-      "file": "server/web/push.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 12713,
-      "previous_size": 12628,
-      "size_diff": 85
+      "file": "server/startup_manager.lua",
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 18895,
+      "previous_size": 18750,
+      "size_diff": 145
     },
     {
       "file": "server/web/roles.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 7710,
-      "previous_size": 7668,
-      "size_diff": 42
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 7733,
+      "previous_size": 7710,
+      "size_diff": 23
     },
     {
       "file": "server/web/tracking.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 8729,
-      "previous_size": 8540,
-      "size_diff": 189
-    },
-    {
-      "file": "shared/settings_schema.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 19125,
-      "previous_size": 18400,
-      "size_diff": 725
-    },
-    {
-      "file": "sql/adminmenu.sql",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 34831,
-      "previous_size": 33881,
-      "size_diff": 950
-    },
-    {
-      "file": "tests/lib/webmock.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 20948,
-      "previous_size": 20897,
-      "size_diff": 51
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 8910,
+      "previous_size": 8729,
+      "size_diff": 181
     },
     {
       "file": "tests/server/e2e.js",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 23122,
-      "previous_size": 22574,
-      "size_diff": 548
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 23655,
+      "previous_size": 23122,
+      "size_diff": 533
     },
     {
-      "file": "tests/sql/tracking.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 38554,
-      "previous_size": 36551,
-      "size_diff": 2003
-    },
-    {
-      "file": "tests/tracking_menu.lua",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 12464,
-      "previous_size": 12117,
-      "size_diff": 347
+      "file": "tests/setup_check.lua",
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 5451,
+      "previous_size": 0,
+      "size_diff": 5451
     },
     {
       "file": "testserver/checklist.html",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 14138,
-      "previous_size": 13734,
-      "size_diff": 404
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 14515,
+      "previous_size": 14138,
+      "size_diff": 377
     },
     {
       "file": "web/app.css",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 45167,
-      "previous_size": 44819,
-      "size_diff": 348
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 45917,
+      "previous_size": 45167,
+      "size_diff": 750
     },
     {
       "file": "web/app.js",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 191662,
-      "previous_size": 183359,
-      "size_diff": 8303
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 193549,
+      "previous_size": 191662,
+      "size_diff": 1887
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 67908,
-      "previous_size": 65718,
-      "size_diff": 2190
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 68595,
+      "previous_size": 67908,
+      "size_diff": 687
     },
     {
       "file": "web/index.html",
-      "commit_info": "dc61e8d8 - Server health: slowdowns, memory and players, next to what changed (#95)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dc61e8d8",
-      "current_size": 19903,
-      "previous_size": 19533,
-      "size_diff": 370
+      "commit_info": "b6883902 - Installation check: what is missing, and the line that puts it right (#96)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b6883902",
+      "current_size": 20319,
+      "previous_size": 19903,
+      "size_diff": 416
     }
   ]
 }
