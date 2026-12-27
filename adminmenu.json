@@ -1,609 +1,513 @@
 {
-  "version": "1.2.442",
+  "version": "1.2.443",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
   ],
   "file_changes": [
     {
-      "file": "client/modules/onlineplayers.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 51662,
-      "previous_size": 51554,
-      "size_diff": 108
-    },
-    {
       "file": "client/modules/showdata/main.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 13610,
-      "previous_size": 13537,
-      "size_diff": 73
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 13687,
+      "previous_size": 13610,
+      "size_diff": 77
     },
     {
       "file": "client/modules/tracking/main.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 4425,
-      "previous_size": 4217,
-      "size_diff": 208
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 4700,
+      "previous_size": 4425,
+      "size_diff": 275
     },
     {
-      "file": "client/modules/tracking/watch.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 3542,
+      "file": "client/modules/tracking/signals.lua",
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 3692,
       "previous_size": 0,
-      "size_diff": 3542
+      "size_diff": 3692
     },
     {
       "file": "config/config.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
-      "current_size": 33528,
-      "previous_size": 33484,
-      "size_diff": 44
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
+      "current_size": 35113,
+      "previous_size": 33528,
+      "size_diff": 1585
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
-      "current_size": 31706,
-      "previous_size": 31501,
-      "size_diff": 205
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
+      "current_size": 31924,
+      "previous_size": 31706,
+      "size_diff": 218
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
-      "current_size": 33528,
-      "previous_size": 33484,
-      "size_diff": 44
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
+      "current_size": 35113,
+      "previous_size": 33528,
+      "size_diff": 1585
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
-      "current_size": 31706,
-      "previous_size": 31501,
-      "size_diff": 205
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
+      "current_size": 31924,
+      "previous_size": 31706,
+      "size_diff": 218
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "commit_info": "155f217a - 🔖 Automatically increment version to v1.2.443",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/155f217a",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 91329,
-      "previous_size": 89779,
-      "size_diff": 1550
-    },
-    {
-      "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "0812286e - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/0812286e",
-      "current_size": 165594,
-      "previous_size": 165154,
-      "size_diff": 440
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 93563,
+      "previous_size": 91329,
+      "size_diff": 2234
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 111245,
-      "previous_size": 109349,
-      "size_diff": 1896
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 114731,
+      "previous_size": 111245,
+      "size_diff": 3486
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 91811,
-      "previous_size": 91110,
-      "size_diff": 701
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 92536,
+      "previous_size": 91811,
+      "size_diff": 725
     },
     {
       "file": "demo/public/assets/js/media.js",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 7723,
-      "previous_size": 7673,
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 7773,
+      "previous_size": 7723,
       "size_diff": 50
     },
     {
-      "file": "demo/public/assets/js/menus-core.js",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 38292,
-      "previous_size": 38248,
-      "size_diff": 44
-    },
-    {
       "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 59757,
-      "previous_size": 59726,
-      "size_diff": 31
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 59793,
+      "previous_size": 59757,
+      "size_diff": 36
     },
     {
       "file": "demo/public/assets/js/menus-tracking.js",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 26430,
-      "previous_size": 24354,
-      "size_diff": 2076
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 29321,
+      "previous_size": 26430,
+      "size_diff": 2891
     },
     {
       "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 23265,
-      "previous_size": 23081,
-      "size_diff": 184
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 23453,
+      "previous_size": 23265,
+      "size_diff": 188
     },
     {
       "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 54949,
-      "previous_size": 54188,
-      "size_diff": 761
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 56012,
+      "previous_size": 54949,
+      "size_diff": 1063
     },
     {
       "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 17606,
-      "previous_size": 15935,
-      "size_diff": 1671
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 19502,
+      "previous_size": 17606,
+      "size_diff": 1896
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
       "current_size": 22122,
       "previous_size": 22122,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 32915,
-      "previous_size": 32871,
-      "size_diff": 44
-    },
-    {
-      "file": "demo/public/source/config/detect.lua",
-      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
-      "current_size": 50949,
-      "previous_size": 50949,
-      "size_diff": 0
-    },
-    {
-      "file": "demo/public/source/config/garages.lua",
-      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
-      "current_size": 3953,
-      "previous_size": 3953,
-      "size_diff": 0
-    },
-    {
-      "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
-      "current_size": 4532,
-      "previous_size": 4532,
-      "size_diff": 0
-    },
-    {
-      "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
-      "current_size": 3587,
-      "previous_size": 3587,
-      "size_diff": 0
-    },
-    {
-      "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
-      "current_size": 2793,
-      "previous_size": 2793,
-      "size_diff": 0
-    },
-    {
-      "file": "demo/public/source/config/options.lua",
-      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
-      "current_size": 19344,
-      "previous_size": 19344,
-      "size_diff": 0
-    },
-    {
-      "file": "demo/public/source/config/peds.lua",
-      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
-      "current_size": 62762,
-      "previous_size": 62762,
-      "size_diff": 0
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 34486,
+      "previous_size": 32915,
+      "size_diff": 1571
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 31706,
-      "previous_size": 31501,
-      "size_diff": 205
-    },
-    {
-      "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
-      "current_size": 25237,
-      "previous_size": 25237,
-      "size_diff": 0
-    },
-    {
-      "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
-      "current_size": 4621,
-      "previous_size": 4621,
-      "size_diff": 0
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 31924,
+      "previous_size": 31706,
+      "size_diff": 218
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 403872,
-      "previous_size": 402811,
-      "size_diff": 1061
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 406080,
+      "previous_size": 403872,
+      "size_diff": 2208
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 440401,
-      "previous_size": 439211,
-      "size_diff": 1190
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 442751,
+      "previous_size": 440401,
+      "size_diff": 2350
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
       "current_size": 1435,
       "previous_size": 1435,
       "size_diff": 0
     },
     {
       "file": "demo/tools/build_i18n.py",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 4583,
-      "previous_size": 4555,
-      "size_diff": 28
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 4590,
+      "previous_size": 4583,
+      "size_diff": 7
     },
     {
       "file": "demo/tools/build_sql.py",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 16507,
-      "previous_size": 16362,
-      "size_diff": 145
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 16680,
+      "previous_size": 16507,
+      "size_diff": 173
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 410736,
-      "previous_size": 409652,
-      "size_diff": 1084
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 412982,
+      "previous_size": 410736,
+      "size_diff": 2246
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 447263,
-      "previous_size": 446050,
-      "size_diff": 1213
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 449651,
+      "previous_size": 447263,
+      "size_diff": 2388
+    },
+    {
+      "file": "server/functions.lua",
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 27806,
+      "previous_size": 27700,
+      "size_diff": 106
     },
     {
       "file": "server/modules/alerts.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 5973,
-      "previous_size": 5787,
-      "size_diff": 186
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 6116,
+      "previous_size": 5973,
+      "size_diff": 143
     },
     {
-      "file": "server/modules/callbacks/04_player_lists.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 13829,
-      "previous_size": 13585,
-      "size_diff": 244
+      "file": "server/modules/economy.lua",
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 19285,
+      "previous_size": 19012,
+      "size_diff": 273
     },
     {
       "file": "server/modules/menu_tables.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 24847,
-      "previous_size": 24290,
-      "size_diff": 557
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 25635,
+      "previous_size": 24847,
+      "size_diff": 788
     },
     {
-      "file": "server/modules/watchlist.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 6517,
+      "file": "server/modules/signals.lua",
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 14005,
       "previous_size": 0,
-      "size_diff": 6517
+      "size_diff": 14005
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 48048,
-      "previous_size": 47796,
-      "size_diff": 252
-    },
-    {
-      "file": "server/web/api.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 15611,
-      "previous_size": 15428,
-      "size_diff": 183
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 48248,
+      "previous_size": 48048,
+      "size_diff": 200
     },
     {
       "file": "server/web/players.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 29283,
-      "previous_size": 29180,
-      "size_diff": 103
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 29431,
+      "previous_size": 29283,
+      "size_diff": 148
     },
     {
       "file": "server/web/roles.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 7593,
-      "previous_size": 7522,
-      "size_diff": 71
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 7668,
+      "previous_size": 7593,
+      "size_diff": 75
     },
     {
       "file": "server/web/tracking.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 7963,
-      "previous_size": 7324,
-      "size_diff": 639
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 8540,
+      "previous_size": 7963,
+      "size_diff": 577
     },
     {
       "file": "shared/settings_schema.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 17249,
-      "previous_size": 16930,
-      "size_diff": 319
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 18317,
+      "previous_size": 17249,
+      "size_diff": 1068
     },
     {
       "file": "sql/adminmenu.sql",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 32624,
-      "previous_size": 32197,
-      "size_diff": 427
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 33230,
+      "previous_size": 32624,
+      "size_diff": 606
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 20505,
-      "previous_size": 20417,
-      "size_diff": 88
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 20646,
+      "previous_size": 20505,
+      "size_diff": 141
     },
     {
       "file": "tests/sql/tracking.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 32539,
-      "previous_size": 30704,
-      "size_diff": 1835
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 36551,
+      "previous_size": 32539,
+      "size_diff": 4012
     },
     {
       "file": "tests/tracking_menu.lua",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 11316,
-      "previous_size": 10352,
-      "size_diff": 964
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 12117,
+      "previous_size": 11316,
+      "size_diff": 801
     },
     {
       "file": "testserver/checklist.html",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 12711,
-      "previous_size": 12325,
-      "size_diff": 386
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 13274,
+      "previous_size": 12711,
+      "size_diff": 563
     },
     {
       "file": "web/app.css",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 43310,
-      "previous_size": 43180,
-      "size_diff": 130
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 44252,
+      "previous_size": 43310,
+      "size_diff": 942
     },
     {
       "file": "web/app.js",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 174517,
-      "previous_size": 171685,
-      "size_diff": 2832
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 176993,
+      "previous_size": 174517,
+      "size_diff": 2476
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 60571,
-      "previous_size": 59744,
-      "size_diff": 827
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 61550,
+      "previous_size": 60571,
+      "size_diff": 979
     },
     {
       "file": "web/index.html",
-      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
-      "current_size": 18690,
-      "previous_size": 18619,
-      "size_diff": 71
+      "commit_info": "33bbf4d6 - Suspicious signals: a score per player, the staff decides (#93)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33bbf4d6",
+      "current_size": 19028,
+      "previous_size": 18690,
+      "size_diff": 338
     }
   ]
 }

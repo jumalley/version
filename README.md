@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.442-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.443-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -10560,6 +10560,101 @@ web/app.js: Watched players: the staff is told when they connect (#92) by jumall
 web/i18n.js: Watched players: the staff is told when they connect (#92) by jumalley
 
 web/index.html: Watched players: the staff is told when they connect (#92) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.443</strong> – 2026-12-27 15:05</summary>
+
+## Changelog for v1.2.443
+
+client/modules/showdata/main.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+client/modules/tracking/main.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+client/modules/tracking/signals.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+config/config.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+config/perms.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/assets/js/docs-pages.js: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/assets/js/docs.js: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/assets/js/media.js: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/assets/js/menus-player.js: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/assets/js/perms-data.js: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/assets/js/sql-data.js: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/index.html: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/source/config/config.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/source/config/perms.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/source/locales/en.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/source/locales/fr.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/public/source/manifest.json: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/tools/build_i18n.py: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+demo/tools/build_sql.py: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+locales/en.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+locales/fr.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+server/functions.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+server/modules/alerts.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+server/modules/economy.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+server/modules/menu_tables.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+server/modules/signals.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+server/security/policy.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+server/web/players.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+server/web/roles.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+server/web/tracking.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+shared/settings_schema.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+sql/adminmenu.sql: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+tests/lib/webmock.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+tests/sql/tracking.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+tests/tracking_menu.lua: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+testserver/checklist.html: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+web/app.css: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+web/app.js: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+web/i18n.js: Suspicious signals: a score per player, the staff decides (#93) by jumalley
+
+web/index.html: Suspicious signals: a score per player, the staff decides (#93) by jumalley
 
 
 
