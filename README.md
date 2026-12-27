@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.453-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.454-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -11839,6 +11839,151 @@ web/lang-de.js: New staff alerts for admins and developers (#106) by jumalley
 web/lang-es.js: New staff alerts for admins and developers (#106) by jumalley
 
 web/lang-pt.js: New staff alerts for admins and developers (#106) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.454</strong> – 2026-12-27 22:33</summary>
+
+## Changelog for v1.2.454
+
+changelog.json: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+client/modules/settings/main.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+client/modules/showdata/manage.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+client/modules/showdata/permissions.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+client/modules/showdata/scale.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+config/config.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+config/perms.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/assets/js/docs.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/assets/js/fr.generated.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/assets/js/media.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/assets/js/menus-player.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/assets/js/menus-scale.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/assets/js/menus-settings.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/assets/js/perms-data.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/assets/js/sql-data.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/index.html: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/source/config/config.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/source/locales/en.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/source/locales/es.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/source/locales/fr.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/source/locales/pt.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/public/source/manifest.json: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/tools/build_i18n.py: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+demo/tools/build_sql.py: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+locales/de.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+locales/en.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+locales/es.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+locales/fr.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+locales/pt.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+server/modules/jail.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+server/modules/menu_tables.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+server/modules/player_records.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+server/modules/prison.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+server/modules/sanction_scale.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+server/modules/sanctions.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+server/modules/saved_lists.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+server/security/policy.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+server/web/roles.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+server/web/tracking.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+shared/settings_schema.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+sql/adminmenu.sql: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+tests/lib/minisql.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+tests/lib/webmock.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+tests/sanction_scale.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+tests/sanctions.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+tests/web_connector.lua: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+web/app.css: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+web/app.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+web/i18n.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+web/index.html: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+web/lang-de.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+web/lang-es.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
+
+web/lang-pt.js: Sanction scale: the next step proposed from what the player already had (#107) by jumalley
 
 
 

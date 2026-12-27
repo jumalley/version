@@ -1,5 +1,5 @@
 {
-  "version": "1.2.453",
+  "version": "1.2.454",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,691 +7,707 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
-      "current_size": 15005,
-      "previous_size": 13508,
-      "size_diff": 1497
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "current_size": 16118,
+      "previous_size": 15005,
+      "size_diff": 1113
     },
     {
-      "file": "client/modules/alerts.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 1851,
-      "previous_size": 608,
-      "size_diff": 1243
+      "file": "client/modules/settings/main.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 13479,
+      "previous_size": 13101,
+      "size_diff": 378
     },
     {
-      "file": "client/modules/settings/config_menu.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 22053,
-      "previous_size": 19662,
-      "size_diff": 2391
+      "file": "client/modules/showdata/manage.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 25444,
+      "previous_size": 25361,
+      "size_diff": 83
     },
     {
-      "file": "client/modules/settings/preferences.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 13705,
-      "previous_size": 13412,
-      "size_diff": 293
+      "file": "client/modules/showdata/permissions.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 17257,
+      "previous_size": 17170,
+      "size_diff": 87
+    },
+    {
+      "file": "client/modules/showdata/scale.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 6897,
+      "previous_size": 0,
+      "size_diff": 6897
     },
     {
       "file": "config/config.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
-      "current_size": 39915,
-      "previous_size": 37907,
-      "size_diff": 2008
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "current_size": 41489,
+      "previous_size": 39915,
+      "size_diff": 1574
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 19736,
       "previous_size": 19736,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
-      "current_size": 32857,
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "current_size": 32940,
       "previous_size": 32857,
-      "size_diff": 0
+      "size_diff": 83
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
-      "current_size": 39915,
-      "previous_size": 37907,
-      "size_diff": 2008
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "current_size": 41489,
+      "previous_size": 39915,
+      "size_diff": 1574
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 19736,
       "previous_size": 19736,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
-      "current_size": 32857,
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
+      "current_size": 32940,
       "previous_size": 32857,
-      "size_diff": 0
+      "size_diff": 83
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "db1adb84 - 🔖 Automatically increment version to v1.2.453",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/db1adb84",
+      "commit_info": "51cb07e2 - 🔖 Automatically increment version to v1.2.454",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/51cb07e2",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 108051,
-      "previous_size": 107472,
-      "size_diff": 579
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 111637,
+      "previous_size": 108051,
+      "size_diff": 3586
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "cc4211ad - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/cc4211ad",
-      "current_size": 175012,
-      "previous_size": 171466,
-      "size_diff": 3546
+      "commit_info": "5e71dc6d - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/5e71dc6d",
+      "current_size": 178007,
+      "previous_size": 175012,
+      "size_diff": 2995
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 133719,
-      "previous_size": 129459,
-      "size_diff": 4260
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 136815,
+      "previous_size": 133719,
+      "size_diff": 3096
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 97084,
-      "previous_size": 96266,
-      "size_diff": 818
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 97990,
+      "previous_size": 97084,
+      "size_diff": 906
     },
     {
       "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 56880,
-      "previous_size": 54591,
-      "size_diff": 2289
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 56904,
+      "previous_size": 56880,
+      "size_diff": 24
     },
     {
-      "file": "demo/public/assets/js/fr.manual.js",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 26156,
-      "previous_size": 26007,
-      "size_diff": 149
+      "file": "demo/public/assets/js/media.js",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 7969,
+      "previous_size": 7928,
+      "size_diff": 41
+    },
+    {
+      "file": "demo/public/assets/js/menus-player.js",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 55154,
+      "previous_size": 55123,
+      "size_diff": 31
+    },
+    {
+      "file": "demo/public/assets/js/menus-scale.js",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 6642,
+      "previous_size": 0,
+      "size_diff": 6642
     },
     {
       "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 62188,
-      "previous_size": 57735,
-      "size_diff": 4453
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 62411,
+      "previous_size": 62188,
+      "size_diff": 223
+    },
+    {
+      "file": "demo/public/assets/js/perms-data.js",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 23717,
+      "previous_size": 23625,
+      "size_diff": 92
+    },
+    {
+      "file": "demo/public/assets/js/sql-data.js",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 60467,
+      "previous_size": 58989,
+      "size_diff": 1478
+    },
+    {
+      "file": "demo/public/assets/js/tracking-strings.js",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 34154,
+      "previous_size": 30485,
+      "size_diff": 3669
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 22284,
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 22340,
       "previous_size": 22284,
-      "size_diff": 0
+      "size_diff": 56
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 39253,
-      "previous_size": 37257,
-      "size_diff": 1996
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 40810,
+      "previous_size": 39253,
+      "size_diff": 1557
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "cc4211ad - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/cc4211ad",
+      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "cc4211ad - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/cc4211ad",
+      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "cc4211ad - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/cc4211ad",
+      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "cc4211ad - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/cc4211ad",
+      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "cc4211ad - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/cc4211ad",
+      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "cc4211ad - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/cc4211ad",
+      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
       "current_size": 19736,
       "previous_size": 19736,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "cc4211ad - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/cc4211ad",
+      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "cc4211ad - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/cc4211ad",
-      "current_size": 32857,
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 32940,
       "previous_size": 32857,
-      "size_diff": 0
+      "size_diff": 83
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "cc4211ad - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/cc4211ad",
+      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "cc4211ad - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/cc4211ad",
+      "commit_info": "0d1ec350 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0d1ec350",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 401095,
-      "previous_size": 398215,
-      "size_diff": 2880
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 403446,
+      "previous_size": 401095,
+      "size_diff": 2351
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 419847,
-      "previous_size": 417141,
-      "size_diff": 2706
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 422081,
+      "previous_size": 419847,
+      "size_diff": 2234
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 401734,
-      "previous_size": 398864,
-      "size_diff": 2870
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 404040,
+      "previous_size": 401734,
+      "size_diff": 2306
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 457686,
-      "previous_size": 454767,
-      "size_diff": 2919
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 460142,
+      "previous_size": 457686,
+      "size_diff": 2456
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 398055,
-      "previous_size": 395275,
-      "size_diff": 2780
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 400350,
+      "previous_size": 398055,
+      "size_diff": 2295
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
       "current_size": 1723,
       "previous_size": 1723,
       "size_diff": 0
     },
     {
+      "file": "demo/tools/build_i18n.py",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 5091,
+      "previous_size": 5033,
+      "size_diff": 58
+    },
+    {
+      "file": "demo/tools/build_sql.py",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 17813,
+      "previous_size": 17357,
+      "size_diff": 456
+    },
+    {
       "file": "locales/de.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 407837,
-      "previous_size": 404912,
-      "size_diff": 2925
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 410228,
+      "previous_size": 407837,
+      "size_diff": 2391
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 426964,
-      "previous_size": 424213,
-      "size_diff": 2751
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 429238,
+      "previous_size": 426964,
+      "size_diff": 2274
     },
     {
       "file": "locales/es.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 408476,
-      "previous_size": 405561,
-      "size_diff": 2915
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 410822,
+      "previous_size": 408476,
+      "size_diff": 2346
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 464801,
-      "previous_size": 461837,
-      "size_diff": 2964
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 467297,
+      "previous_size": 464801,
+      "size_diff": 2496
     },
     {
       "file": "locales/pt.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 404797,
-      "previous_size": 401972,
-      "size_diff": 2825
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 407132,
+      "previous_size": 404797,
+      "size_diff": 2335
     },
     {
-      "file": "server/modules/admins.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 9298,
-      "previous_size": 9051,
-      "size_diff": 247
+      "file": "server/modules/jail.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 17205,
+      "previous_size": 17196,
+      "size_diff": 9
     },
     {
-      "file": "server/modules/alert_sources.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 14889,
+      "file": "server/modules/menu_tables.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 29030,
+      "previous_size": 28019,
+      "size_diff": 1011
+    },
+    {
+      "file": "server/modules/player_records.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 25984,
+      "previous_size": 25847,
+      "size_diff": 137
+    },
+    {
+      "file": "server/modules/prison.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 3990,
+      "previous_size": 3947,
+      "size_diff": 43
+    },
+    {
+      "file": "server/modules/sanction_scale.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 13226,
       "previous_size": 0,
-      "size_diff": 14889
-    },
-    {
-      "file": "server/modules/alerts.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 5414,
-      "previous_size": 6399,
-      "size_diff": -985
-    },
-    {
-      "file": "server/modules/callbacks/07_world_tools.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 7860,
-      "previous_size": 7718,
-      "size_diff": 142
-    },
-    {
-      "file": "server/modules/callbacks/10_cfg_health_modes.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 7599,
-      "previous_size": 7390,
-      "size_diff": 209
-    },
-    {
-      "file": "server/modules/discord_grades.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 6351,
-      "previous_size": 6196,
-      "size_diff": 155
-    },
-    {
-      "file": "server/modules/file_changes.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 7451,
-      "previous_size": 7418,
-      "size_diff": 33
-    },
-    {
-      "file": "server/modules/live_console.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 9861,
-      "previous_size": 9689,
-      "size_diff": 172
+      "size_diff": 13226
     },
     {
       "file": "server/modules/sanctions.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 25181,
-      "previous_size": 24716,
-      "size_diff": 465
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 25366,
+      "previous_size": 25181,
+      "size_diff": 185
     },
     {
-      "file": "server/web/accounts.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 9405,
-      "previous_size": 9152,
-      "size_diff": 253
-    },
-    {
-      "file": "server/web/auth.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 12388,
-      "previous_size": 12359,
-      "size_diff": 29
-    },
-    {
-      "file": "server/web/push.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 12088,
-      "previous_size": 12713,
-      "size_diff": -625
-    },
-    {
-      "file": "shared/alert_kinds.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 4059,
+      "file": "server/modules/saved_lists.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 1501,
       "previous_size": 0,
-      "size_diff": 4059
+      "size_diff": 1501
+    },
+    {
+      "file": "server/security/policy.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 49659,
+      "previous_size": 48806,
+      "size_diff": 853
+    },
+    {
+      "file": "server/web/roles.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 7766,
+      "previous_size": 7733,
+      "size_diff": 33
+    },
+    {
+      "file": "server/web/tracking.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 10578,
+      "previous_size": 8910,
+      "size_diff": 1668
     },
     {
       "file": "shared/settings_schema.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 17131,
-      "previous_size": 19429,
-      "size_diff": -2298
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 17321,
+      "previous_size": 17131,
+      "size_diff": 190
     },
     {
-      "file": "tests/admins.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 5578,
-      "previous_size": 5494,
-      "size_diff": 84
+      "file": "sql/adminmenu.sql",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 35796,
+      "previous_size": 34937,
+      "size_diff": 859
     },
     {
-      "file": "tests/alert_sources.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 10357,
-      "previous_size": 0,
-      "size_diff": 10357
-    },
-    {
-      "file": "tests/alerts.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 3848,
-      "previous_size": 3059,
-      "size_diff": 789
-    },
-    {
-      "file": "tests/config_menu.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 5101,
-      "previous_size": 5062,
-      "size_diff": 39
-    },
-    {
-      "file": "tests/discord_grades.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 2985,
-      "previous_size": 2733,
-      "size_diff": 252
+      "file": "tests/lib/minisql.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 8176,
+      "previous_size": 8140,
+      "size_diff": 36
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 21742,
-      "previous_size": 21542,
-      "size_diff": 200
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 22012,
+      "previous_size": 21742,
+      "size_diff": 270
     },
     {
-      "file": "tests/live_console.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 7890,
-      "previous_size": 7827,
-      "size_diff": 63
+      "file": "tests/sanction_scale.lua",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 9440,
+      "previous_size": 0,
+      "size_diff": 9440
     },
     {
       "file": "tests/sanctions.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 13646,
-      "previous_size": 13287,
-      "size_diff": 359
-    },
-    {
-      "file": "tests/settings.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 4010,
-      "previous_size": 3971,
-      "size_diff": 39
-    },
-    {
-      "file": "tests/store.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 3676,
-      "previous_size": 3637,
-      "size_diff": 39
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 13708,
+      "previous_size": 13646,
+      "size_diff": 62
     },
     {
       "file": "tests/web_connector.lua",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 26027,
-      "previous_size": 25903,
-      "size_diff": 124
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 27474,
+      "previous_size": 26027,
+      "size_diff": 1447
+    },
+    {
+      "file": "web/app.css",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 48889,
+      "previous_size": 48200,
+      "size_diff": 689
     },
     {
       "file": "web/app.js",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 203063,
-      "previous_size": 202484,
-      "size_diff": 579
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 207127,
+      "previous_size": 203063,
+      "size_diff": 4064
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 72880,
-      "previous_size": 72043,
-      "size_diff": 837
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 74938,
+      "previous_size": 72880,
+      "size_diff": 2058
+    },
+    {
+      "file": "web/index.html",
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 20584,
+      "previous_size": 20299,
+      "size_diff": 285
     },
     {
       "file": "web/lang-de.js",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 45199,
-      "previous_size": 44691,
-      "size_diff": 508
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 46388,
+      "previous_size": 45199,
+      "size_diff": 1189
     },
     {
       "file": "web/lang-es.js",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 44973,
-      "previous_size": 44450,
-      "size_diff": 523
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 46140,
+      "previous_size": 44973,
+      "size_diff": 1167
     },
     {
       "file": "web/lang-pt.js",
-      "commit_info": "a05fc1a5 - New staff alerts for admins and developers (#106)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a05fc1a5",
-      "current_size": 44357,
-      "previous_size": 43857,
-      "size_diff": 500
+      "commit_info": "22307d8d - Sanction scale: the next step proposed from what the player already had (#107)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/22307d8d",
+      "current_size": 45534,
+      "previous_size": 44357,
+      "size_diff": 1177
     }
   ]
 }
