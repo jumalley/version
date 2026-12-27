@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.446-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.447-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -10968,6 +10968,113 @@ web/app.js: Installation check: what is missing, and the line that puts it right
 web/i18n.js: Installation check: what is missing, and the line that puts it right (#96) by jumalley
 
 web/index.html: Installation check: what is missing, and the line that puts it right (#96) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.447</strong> – 2026-12-27 15:59</summary>
+
+## Changelog for v1.2.447
+
+client/modules/settings/permissions.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+client/modules/showdata/permissions.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+client/utils.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+config/cfg/server.cfg.example: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+config/config.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+defaults/config/config.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/assets/js/fr.generated.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/assets/js/guides.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/assets/js/i18n.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/assets/js/site-data.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/index.html: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/source/config/cfg/server.cfg.example: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/source/config/config.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/source/locales/en.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/source/locales/es.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/source/locales/fr.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/source/locales/pt.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/public/source/manifest.json: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+demo/server.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+locales/de.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+locales/en.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+locales/es.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+locales/fr.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+locales/pt.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+server/utils.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+tests/language.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+tests/option_names.lua: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+tests/server/languages.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+web/app.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+web/appeal.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+web/i18n.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+web/index.html: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+web/lang-de.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+web/lang-es.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+web/lang-pt.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
 
 
 
