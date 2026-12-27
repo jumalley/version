@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.447-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.448-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -11075,6 +11075,49 @@ web/lang-de.js: Spanish, German and Portuguese, in the game and in the web panel
 web/lang-es.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
 
 web/lang-pt.js: Spanish, German and Portuguese, in the game and in the web panel (#97) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.448</strong> – 2026-12-27 16:08</summary>
+
+## Changelog for v1.2.448
+
+demo/admin/paneldemo/demo-api.js: Live map: the places are read again every few seconds, smooth follow (#98) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/index.html: Live map: the places are read again every few seconds, smooth follow (#98) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+tests/server/e2e.js: Live map: the places are read again every few seconds, smooth follow (#98) by jumalley
+
+web/app.js: Live map: the places are read again every few seconds, smooth follow (#98) by jumalley
+
+web/map3d.js: Live map: the places are read again every few seconds, smooth follow (#98) by jumalley
 
 
 
