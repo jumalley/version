@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.452-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.453-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -11700,6 +11700,145 @@ tests/modes.lua: Lighter for the players, modes that really stop, documentation 
 tests/server/docs.js: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
 
 tests/web_panel.lua: Lighter for the players, modes that really stop, documentation written from the code (#105) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.453</strong> – 2026-12-27 22:04</summary>
+
+## Changelog for v1.2.453
+
+changelog.json: New staff alerts for admins and developers (#106) by jumalley
+
+client/modules/alerts.lua: New staff alerts for admins and developers (#106) by jumalley
+
+client/modules/settings/config_menu.lua: New staff alerts for admins and developers (#106) by jumalley
+
+client/modules/settings/preferences.lua: New staff alerts for admins and developers (#106) by jumalley
+
+config/config.lua: New staff alerts for admins and developers (#106) by jumalley
+
+demo/admin/paneldemo/demo-api.js: New staff alerts for admins and developers (#106) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: New staff alerts for admins and developers (#106) by jumalley
+
+demo/public/assets/js/docs.js: New staff alerts for admins and developers (#106) by jumalley
+
+demo/public/assets/js/fr.generated.js: New staff alerts for admins and developers (#106) by jumalley
+
+demo/public/assets/js/fr.manual.js: New staff alerts for admins and developers (#106) by jumalley
+
+demo/public/assets/js/menus-settings.js: New staff alerts for admins and developers (#106) by jumalley
+
+demo/public/index.html: New staff alerts for admins and developers (#106) by jumalley
+
+demo/public/source/config/config.lua: New staff alerts for admins and developers (#106) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: New staff alerts for admins and developers (#106) by jumalley
+
+demo/public/source/locales/en.lua: New staff alerts for admins and developers (#106) by jumalley
+
+demo/public/source/locales/es.lua: New staff alerts for admins and developers (#106) by jumalley
+
+demo/public/source/locales/fr.lua: New staff alerts for admins and developers (#106) by jumalley
+
+demo/public/source/locales/pt.lua: New staff alerts for admins and developers (#106) by jumalley
+
+demo/public/source/manifest.json: New staff alerts for admins and developers (#106) by jumalley
+
+locales/de.lua: New staff alerts for admins and developers (#106) by jumalley
+
+locales/en.lua: New staff alerts for admins and developers (#106) by jumalley
+
+locales/es.lua: New staff alerts for admins and developers (#106) by jumalley
+
+locales/fr.lua: New staff alerts for admins and developers (#106) by jumalley
+
+locales/pt.lua: New staff alerts for admins and developers (#106) by jumalley
+
+server/modules/admins.lua: New staff alerts for admins and developers (#106) by jumalley
+
+server/modules/alert_sources.lua: New staff alerts for admins and developers (#106) by jumalley
+
+server/modules/alerts.lua: New staff alerts for admins and developers (#106) by jumalley
+
+server/modules/callbacks/07_world_tools.lua: New staff alerts for admins and developers (#106) by jumalley
+
+server/modules/callbacks/10_cfg_health_modes.lua: New staff alerts for admins and developers (#106) by jumalley
+
+server/modules/discord_grades.lua: New staff alerts for admins and developers (#106) by jumalley
+
+server/modules/file_changes.lua: New staff alerts for admins and developers (#106) by jumalley
+
+server/modules/live_console.lua: New staff alerts for admins and developers (#106) by jumalley
+
+server/modules/sanctions.lua: New staff alerts for admins and developers (#106) by jumalley
+
+server/web/accounts.lua: New staff alerts for admins and developers (#106) by jumalley
+
+server/web/auth.lua: New staff alerts for admins and developers (#106) by jumalley
+
+server/web/push.lua: New staff alerts for admins and developers (#106) by jumalley
+
+shared/alert_kinds.lua: New staff alerts for admins and developers (#106) by jumalley
+
+shared/settings_schema.lua: New staff alerts for admins and developers (#106) by jumalley
+
+tests/admins.lua: New staff alerts for admins and developers (#106) by jumalley
+
+tests/alert_sources.lua: New staff alerts for admins and developers (#106) by jumalley
+
+tests/alerts.lua: New staff alerts for admins and developers (#106) by jumalley
+
+tests/config_menu.lua: New staff alerts for admins and developers (#106) by jumalley
+
+tests/discord_grades.lua: New staff alerts for admins and developers (#106) by jumalley
+
+tests/lib/webmock.lua: New staff alerts for admins and developers (#106) by jumalley
+
+tests/live_console.lua: New staff alerts for admins and developers (#106) by jumalley
+
+tests/sanctions.lua: New staff alerts for admins and developers (#106) by jumalley
+
+tests/settings.lua: New staff alerts for admins and developers (#106) by jumalley
+
+tests/store.lua: New staff alerts for admins and developers (#106) by jumalley
+
+tests/web_connector.lua: New staff alerts for admins and developers (#106) by jumalley
+
+web/app.js: New staff alerts for admins and developers (#106) by jumalley
+
+web/i18n.js: New staff alerts for admins and developers (#106) by jumalley
+
+web/lang-de.js: New staff alerts for admins and developers (#106) by jumalley
+
+web/lang-es.js: New staff alerts for admins and developers (#106) by jumalley
+
+web/lang-pt.js: New staff alerts for admins and developers (#106) by jumalley
 
 
 
