@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.450-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.451-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -11480,6 +11480,109 @@ web/lang-de.js: Security audit, and what’s new in the menu (#103) by jumalley
 web/lang-es.js: Security audit, and what’s new in the menu (#103) by jumalley
 
 web/lang-pt.js: Security audit, and what’s new in the menu (#103) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.451</strong> – 2026-12-27 19:58</summary>
+
+## Changelog for v1.2.451
+
+changelog.json: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+client/functions_11_actions.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+client/modules/announce.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+client/modules/option_names.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+client/modules/options.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+client/utils.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+config/options.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+config/perms.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/assets/data/changelog.json: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/assets/js/app.js: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/assets/js/docs.js: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/assets/js/fr.generated.js: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/assets/js/fr.manual.js: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/assets/js/media.js: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/assets/js/menus-core.js: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/assets/js/menus-player.js: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/assets/js/menus-settings.js: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/assets/js/menus-world.js: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/assets/js/site-data.js: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/index.html: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/source/locales/en.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/source/locales/es.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/source/locales/fr.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/source/locales/pt.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+demo/public/source/manifest.json: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+locales/de.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+locales/en.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+locales/es.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+locales/fr.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+locales/pt.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+server/modules/announce.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+server/modules/callbacks/07_world_tools.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+server/modules/save_players.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+tests/announce_save.lua: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
+
+tests/server/demo_menus.js: The site shows the real menu; announcement tool; saving on every framework (#104) by jumalley
 
 
 
