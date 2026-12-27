@@ -1,569 +1,609 @@
 {
-  "version": "1.2.441",
+  "version": "1.2.442",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
   ],
   "file_changes": [
     {
+      "file": "client/modules/onlineplayers.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 51662,
+      "previous_size": 51554,
+      "size_diff": 108
+    },
+    {
+      "file": "client/modules/showdata/main.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 13610,
+      "previous_size": 13537,
+      "size_diff": 73
+    },
+    {
+      "file": "client/modules/tracking/main.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 4425,
+      "previous_size": 4217,
+      "size_diff": 208
+    },
+    {
+      "file": "client/modules/tracking/watch.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 3542,
+      "previous_size": 0,
+      "size_diff": 3542
+    },
+    {
       "file": "config/config.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
-      "current_size": 33484,
-      "previous_size": 32228,
-      "size_diff": 1256
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "current_size": 33528,
+      "previous_size": 33484,
+      "size_diff": 44
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
-      "current_size": 31501,
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "current_size": 31706,
       "previous_size": 31501,
-      "size_diff": 0
+      "size_diff": 205
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
-      "current_size": 33484,
-      "previous_size": 32228,
-      "size_diff": 1256
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "current_size": 33528,
+      "previous_size": 33484,
+      "size_diff": 44
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
-      "current_size": 31501,
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
+      "current_size": 31706,
       "previous_size": 31501,
-      "size_diff": 0
+      "size_diff": 205
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "ad93ae72 - 🔖 Automatically increment version to v1.2.441",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ad93ae72",
+      "commit_info": "e7f4c4f4 - 🔖 Automatically increment version to v1.2.442",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e7f4c4f4",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 89779,
-      "previous_size": 85072,
-      "size_diff": 4707
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 91329,
+      "previous_size": 89779,
+      "size_diff": 1550
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "372a5fd9 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/372a5fd9",
-      "current_size": 165154,
-      "previous_size": 164021,
-      "size_diff": 1133
+      "commit_info": "0812286e - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/0812286e",
+      "current_size": 165594,
+      "previous_size": 165154,
+      "size_diff": 440
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 109349,
-      "previous_size": 106614,
-      "size_diff": 2735
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 111245,
+      "previous_size": 109349,
+      "size_diff": 1896
+    },
+    {
+      "file": "demo/public/assets/js/docs.js",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 91811,
+      "previous_size": 91110,
+      "size_diff": 701
+    },
+    {
+      "file": "demo/public/assets/js/media.js",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 7723,
+      "previous_size": 7673,
+      "size_diff": 50
+    },
+    {
+      "file": "demo/public/assets/js/menus-core.js",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 38292,
+      "previous_size": 38248,
+      "size_diff": 44
+    },
+    {
+      "file": "demo/public/assets/js/menus-player.js",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 59757,
+      "previous_size": 59726,
+      "size_diff": 31
+    },
+    {
+      "file": "demo/public/assets/js/menus-tracking.js",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 26430,
+      "previous_size": 24354,
+      "size_diff": 2076
+    },
+    {
+      "file": "demo/public/assets/js/perms-data.js",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 23265,
+      "previous_size": 23081,
+      "size_diff": 184
     },
     {
       "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 54188,
-      "previous_size": 52828,
-      "size_diff": 1360
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 54949,
+      "previous_size": 54188,
+      "size_diff": 761
+    },
+    {
+      "file": "demo/public/assets/js/tracking-strings.js",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 17606,
+      "previous_size": 15935,
+      "size_diff": 1671
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
       "current_size": 22122,
       "previous_size": 22122,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 32871,
-      "previous_size": 31626,
-      "size_diff": 1245
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 32915,
+      "previous_size": 32871,
+      "size_diff": 44
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
+      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
+      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
+      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
+      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
+      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
+      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
       "current_size": 19344,
       "previous_size": 19344,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
+      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
-      "current_size": 31501,
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 31706,
       "previous_size": 31501,
-      "size_diff": 0
+      "size_diff": 205
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
+      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "c9b32156 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c9b32156",
+      "commit_info": "dd356c29 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/dd356c29",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 402811,
-      "previous_size": 402489,
-      "size_diff": 322
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 403872,
+      "previous_size": 402811,
+      "size_diff": 1061
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 439211,
-      "previous_size": 438815,
-      "size_diff": 396
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 440401,
+      "previous_size": 439211,
+      "size_diff": 1190
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
       "current_size": 1435,
       "previous_size": 1435,
       "size_diff": 0
     },
     {
-      "file": "demo/server.js",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 18165,
-      "previous_size": 17884,
-      "size_diff": 281
-    },
-    {
-      "file": "demo/tools/build_sql.py",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 16362,
-      "previous_size": 16068,
-      "size_diff": 294
-    },
-    {
-      "file": "locales/en.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 409652,
-      "previous_size": 409324,
-      "size_diff": 328
-    },
-    {
-      "file": "locales/fr.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 446050,
-      "previous_size": 445648,
-      "size_diff": 402
-    },
-    {
-      "file": "server/modules/alerts.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 5787,
-      "previous_size": 5656,
-      "size_diff": 131
-    },
-    {
-      "file": "server/modules/appeals.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 10656,
-      "previous_size": 0,
-      "size_diff": 10656
-    },
-    {
-      "file": "server/modules/menu_tables.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 24290,
-      "previous_size": 23224,
-      "size_diff": 1066
-    },
-    {
-      "file": "server/modules/overview.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 3388,
-      "previous_size": 3218,
-      "size_diff": 170
-    },
-    {
-      "file": "server/modules/queue.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 8920,
-      "previous_size": 8393,
-      "size_diff": 527
-    },
-    {
-      "file": "server/modules/sanctions.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 23792,
-      "previous_size": 23742,
-      "size_diff": 50
-    },
-    {
-      "file": "server/security/policy.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 47796,
-      "previous_size": 47520,
-      "size_diff": 276
-    },
-    {
-      "file": "server/web/api.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 15428,
-      "previous_size": 15400,
+      "file": "demo/tools/build_i18n.py",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 4583,
+      "previous_size": 4555,
       "size_diff": 28
     },
     {
-      "file": "server/web/appeals.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 2341,
+      "file": "demo/tools/build_sql.py",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 16507,
+      "previous_size": 16362,
+      "size_diff": 145
+    },
+    {
+      "file": "locales/en.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 410736,
+      "previous_size": 409652,
+      "size_diff": 1084
+    },
+    {
+      "file": "locales/fr.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 447263,
+      "previous_size": 446050,
+      "size_diff": 1213
+    },
+    {
+      "file": "server/modules/alerts.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 5973,
+      "previous_size": 5787,
+      "size_diff": 186
+    },
+    {
+      "file": "server/modules/callbacks/04_player_lists.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 13829,
+      "previous_size": 13585,
+      "size_diff": 244
+    },
+    {
+      "file": "server/modules/menu_tables.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 24847,
+      "previous_size": 24290,
+      "size_diff": 557
+    },
+    {
+      "file": "server/modules/watchlist.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 6517,
       "previous_size": 0,
-      "size_diff": 2341
+      "size_diff": 6517
     },
     {
-      "file": "server/web/http.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 10046,
-      "previous_size": 9908,
-      "size_diff": 138
+      "file": "server/security/policy.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 48048,
+      "previous_size": 47796,
+      "size_diff": 252
     },
     {
-      "file": "shared/settings_schema.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 16930,
-      "previous_size": 16607,
-      "size_diff": 323
+      "file": "server/web/api.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 15611,
+      "previous_size": 15428,
+      "size_diff": 183
     },
     {
-      "file": "sql/adminmenu.sql",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 32197,
-      "previous_size": 31367,
-      "size_diff": 830
+      "file": "server/web/players.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 29283,
+      "previous_size": 29180,
+      "size_diff": 103
     },
     {
-      "file": "tests/appeals.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 2974,
-      "previous_size": 0,
-      "size_diff": 2974
-    },
-    {
-      "file": "tests/lib/webmock.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 20417,
-      "previous_size": 20367,
-      "size_diff": 50
-    },
-    {
-      "file": "tests/sanctions.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 12785,
-      "previous_size": 12714,
+      "file": "server/web/roles.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 7593,
+      "previous_size": 7522,
       "size_diff": 71
     },
     {
-      "file": "tests/server/e2e.js",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 22263,
-      "previous_size": 21722,
-      "size_diff": 541
+      "file": "server/web/tracking.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 7963,
+      "previous_size": 7324,
+      "size_diff": 639
+    },
+    {
+      "file": "shared/settings_schema.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 17249,
+      "previous_size": 16930,
+      "size_diff": 319
+    },
+    {
+      "file": "sql/adminmenu.sql",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 32624,
+      "previous_size": 32197,
+      "size_diff": 427
+    },
+    {
+      "file": "tests/lib/webmock.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 20505,
+      "previous_size": 20417,
+      "size_diff": 88
     },
     {
       "file": "tests/sql/tracking.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 30704,
-      "previous_size": 26034,
-      "size_diff": 4670
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 32539,
+      "previous_size": 30704,
+      "size_diff": 1835
     },
     {
-      "file": "tests/staff_tools.lua",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 20334,
-      "previous_size": 20282,
-      "size_diff": 52
+      "file": "tests/tracking_menu.lua",
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 11316,
+      "previous_size": 10352,
+      "size_diff": 964
     },
     {
       "file": "testserver/checklist.html",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 12325,
-      "previous_size": 11327,
-      "size_diff": 998
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 12711,
+      "previous_size": 12325,
+      "size_diff": 386
     },
     {
       "file": "web/app.css",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 43180,
-      "previous_size": 42297,
-      "size_diff": 883
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 43310,
+      "previous_size": 43180,
+      "size_diff": 130
     },
     {
       "file": "web/app.js",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 171685,
-      "previous_size": 166180,
-      "size_diff": 5505
-    },
-    {
-      "file": "web/appeal.html",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 549,
-      "previous_size": 0,
-      "size_diff": 549
-    },
-    {
-      "file": "web/appeal.js",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 4672,
-      "previous_size": 0,
-      "size_diff": 4672
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 174517,
+      "previous_size": 171685,
+      "size_diff": 2832
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 59744,
-      "previous_size": 57414,
-      "size_diff": 2330
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 60571,
+      "previous_size": 59744,
+      "size_diff": 827
     },
     {
       "file": "web/index.html",
-      "commit_info": "472b7a8b - Ban appeals: a page for the player, answers from the panel (#91)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/472b7a8b",
-      "current_size": 18619,
-      "previous_size": 18315,
-      "size_diff": 304
+      "commit_info": "52b253de - Watched players: the staff is told when they connect (#92)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/52b253de",
+      "current_size": 18690,
+      "previous_size": 18619,
+      "size_diff": 71
     }
   ]
 }

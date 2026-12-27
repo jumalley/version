@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.441-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.442-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -10441,6 +10441,125 @@ web/appeal.js: Ban appeals: a page for the player, answers from the panel (#91) 
 web/i18n.js: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
 
 web/index.html: Ban appeals: a page for the player, answers from the panel (#91) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.442</strong> – 2026-12-27 15:01</summary>
+
+## Changelog for v1.2.442
+
+client/modules/onlineplayers.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+client/modules/showdata/main.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+client/modules/tracking/main.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+client/modules/tracking/watch.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+config/config.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+config/perms.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/assets/js/docs.js: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/assets/js/media.js: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/assets/js/menus-core.js: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/assets/js/menus-player.js: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/assets/js/perms-data.js: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/assets/js/sql-data.js: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/index.html: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/source/config/config.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/source/locales/fr.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/public/source/manifest.json: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/tools/build_i18n.py: Watched players: the staff is told when they connect (#92) by jumalley
+
+demo/tools/build_sql.py: Watched players: the staff is told when they connect (#92) by jumalley
+
+locales/en.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+locales/fr.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+server/modules/alerts.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+server/modules/callbacks/04_player_lists.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+server/modules/menu_tables.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+server/modules/watchlist.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+server/security/policy.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+server/web/api.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+server/web/players.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+server/web/roles.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+server/web/tracking.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+shared/settings_schema.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+sql/adminmenu.sql: Watched players: the staff is told when they connect (#92) by jumalley
+
+tests/lib/webmock.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+tests/sql/tracking.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+tests/tracking_menu.lua: Watched players: the staff is told when they connect (#92) by jumalley
+
+testserver/checklist.html: Watched players: the staff is told when they connect (#92) by jumalley
+
+web/app.css: Watched players: the staff is told when they connect (#92) by jumalley
+
+web/app.js: Watched players: the staff is told when they connect (#92) by jumalley
+
+web/i18n.js: Watched players: the staff is told when they connect (#92) by jumalley
+
+web/index.html: Watched players: the staff is told when they connect (#92) by jumalley
 
 
 
