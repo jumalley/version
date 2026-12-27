@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.458-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.459-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -12400,6 +12400,219 @@ demo/public/source/config/webhooks.lua: Demo: update changelog, version and site
 demo/tools/site_lang.tsv: Site: help of every option in Spanish, German and Portuguese (#111) by jumalley
 
 tests/server/site_languages.js: Site: help of every option in Spanish, German and Portuguese (#111) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.459</strong> – 2026-12-27 23:48</summary>
+
+## Changelog for v1.2.459
+
+changelog.json: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+client/modules/offline_profile.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+client/modules/offlineplayers.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+client/modules/settings/main.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+client/modules/settings/setup.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+client/modules/settings/tags.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+client/modules/showdata/billing.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+client/modules/showdata/licenses.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+client/modules/showdata/logs.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+client/modules/showdata/notes.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+client/modules/showdata/permissions.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+client/modules/showdata/sanctions.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+client/modules/showdata/tags.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+client/modules/society.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+config/config.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+config/perms.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/Dockerfile: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/docs.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/fr.manual.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/fxconsole.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/lang/de.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/lang/es.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/lang/pt.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/menus-appeals.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/menus-core.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/menus-player.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/menus-scale.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/menus-settings.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/mock.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/people.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/perms-data.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/site-data.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/index.html: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/source/config/config.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/source/locales/en.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/source/locales/es.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/source/locales/fr.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/source/locales/pt.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/public/source/manifest.json: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/server.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/tools/build_i18n.py: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/tools/site_lang.tsv: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+demo/watch.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+locales/de.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+locales/en.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+locales/es.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+locales/fr.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+locales/pt.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/custom/framework/esx.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/custom/framework/qb.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/custom/licenses/esx_license.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/custom/licenses/qb_metadata.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/modules/billing.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/modules/housing.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/modules/inventory_backups.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/modules/licenses.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/modules/player_records.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/modules/restart.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/modules/setup_check.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/modules/society.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/modules/tags.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/push/send.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/security/guard.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/security/policy.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/security/targets.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/web/players.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/web/push.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/web/roles.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/web/tracking.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+server/web/watch.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+tests/lib/webmock.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+tests/push.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+tests/security.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+tests/server/crash_alert.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+tests/server/demo_people.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+tests/server/load_order.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+tests/server/push.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+tests/setup_check.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+tests/sql/tracking.lua: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+web/app.css: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+web/app.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+web/i18n.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+web/index.html: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+web/lang-de.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+web/lang-es.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+web/lang-pt.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
 
 
 
