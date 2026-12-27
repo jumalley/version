@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.444-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.445-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -10756,6 +10756,123 @@ web/index.html: Notifications on phones and computers, web panel closed (#94) by
 web/manifest.webmanifest: Notifications on phones and computers, web panel closed (#94) by jumalley
 
 web/sw.js: Notifications on phones and computers, web panel closed (#94) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.445</strong> – 2026-12-27 15:20</summary>
+
+## Changelog for v1.2.445
+
+client/modules/tracking/health.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+client/modules/tracking/main.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+config/config.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+config/perms.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/public/assets/js/docs.js: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/public/assets/js/media.js: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/public/assets/js/perms-data.js: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/public/assets/js/sql-data.js: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/public/index.html: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/public/source/config/config.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/en.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/public/source/locales/fr.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/public/source/manifest.json: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/tools/build_i18n.py: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+demo/tools/build_sql.py: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+launcher/recipe.go: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+launcher/recipe_test.go: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+launcher/testserver.go: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+locales/en.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+locales/fr.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+server/health/process.js: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+server/modules/alerts.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+server/modules/health.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+server/modules/menu_tables.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+server/security/policy.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+server/web/push.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+server/web/roles.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+server/web/tracking.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+shared/settings_schema.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+sql/adminmenu.sql: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+tests/lib/webmock.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+tests/server/e2e.js: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+tests/sql/tracking.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+tests/tracking_menu.lua: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+testserver/checklist.html: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+web/app.css: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+web/app.js: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+web/i18n.js: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
+
+web/index.html: Server health: slowdowns, memory and players, next to what changed (#95) by jumalley
 
 
 
