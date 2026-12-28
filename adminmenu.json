@@ -1,5 +1,5 @@
 {
-  "version": "1.2.459",
+  "version": "1.2.460",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,979 +7,787 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
-      "current_size": 22369,
-      "previous_size": 20314,
-      "size_diff": 2055
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
+      "current_size": 24259,
+      "previous_size": 22369,
+      "size_diff": 1890
     },
     {
       "file": "client/modules/offline_profile.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 10210,
-      "previous_size": 0,
-      "size_diff": 10210
-    },
-    {
-      "file": "client/modules/offlineplayers.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 11615,
-      "previous_size": 11573,
-      "size_diff": 42
-    },
-    {
-      "file": "client/modules/settings/main.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 13743,
-      "previous_size": 13479,
-      "size_diff": 264
-    },
-    {
-      "file": "client/modules/settings/setup.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 3313,
-      "previous_size": 1389,
-      "size_diff": 1924
-    },
-    {
-      "file": "client/modules/settings/tags.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 2570,
-      "previous_size": 0,
-      "size_diff": 2570
-    },
-    {
-      "file": "client/modules/showdata/billing.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 5903,
-      "previous_size": 5847,
-      "size_diff": 56
-    },
-    {
-      "file": "client/modules/showdata/licenses.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 5667,
-      "previous_size": 5564,
-      "size_diff": 103
-    },
-    {
-      "file": "client/modules/showdata/logs.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 4849,
-      "previous_size": 4839,
-      "size_diff": 10
-    },
-    {
-      "file": "client/modules/showdata/notes.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 3994,
-      "previous_size": 3910,
-      "size_diff": 84
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 10414,
+      "previous_size": 10210,
+      "size_diff": 204
     },
     {
       "file": "client/modules/showdata/permissions.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 17659,
-      "previous_size": 17552,
-      "size_diff": 107
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 17897,
+      "previous_size": 17659,
+      "size_diff": 238
     },
     {
-      "file": "client/modules/showdata/sanctions.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 8977,
-      "previous_size": 8905,
-      "size_diff": 72
+      "file": "client/modules/showdata/vehicles.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 24049,
+      "previous_size": 23940,
+      "size_diff": 109
     },
     {
-      "file": "client/modules/showdata/tags.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 1856,
-      "previous_size": 1742,
-      "size_diff": 114
+      "file": "client/modules/tracking/main.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 5786,
+      "previous_size": 5555,
+      "size_diff": 231
     },
     {
-      "file": "client/modules/society.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 8483,
-      "previous_size": 8469,
-      "size_diff": 14
+      "file": "client/modules/tracking/server_data.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 16584,
+      "previous_size": 0,
+      "size_diff": 16584
     },
     {
       "file": "config/config.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 44887,
-      "previous_size": 44299,
-      "size_diff": 588
+      "previous_size": 44887,
+      "size_diff": 0
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
-      "current_size": 33421,
-      "previous_size": 33325,
-      "size_diff": 96
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
+      "current_size": 33669,
+      "previous_size": 33421,
+      "size_diff": 248
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 44887,
-      "previous_size": 44299,
-      "size_diff": 588
+      "previous_size": 44887,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
-      "current_size": 33421,
-      "previous_size": 33325,
-      "size_diff": 96
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
+      "current_size": 33669,
+      "previous_size": 33421,
+      "size_diff": 248
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "8dce6327 - 🔖 Automatically increment version to v1.2.459",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8dce6327",
+      "commit_info": "33da3480 - 🔖 Automatically increment version to v1.2.460",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/33da3480",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
-      "file": "demo/Dockerfile",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 2155,
-      "previous_size": 2141,
-      "size_diff": 14
-    },
-    {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 124788,
-      "previous_size": 118141,
-      "size_diff": 6647
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 135302,
+      "previous_size": 124788,
+      "size_diff": 10514
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "bb69fd6b - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/bb69fd6b",
-      "current_size": 188383,
-      "previous_size": 187251,
-      "size_diff": 1132
+      "commit_info": "cf85c03a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/cf85c03a",
+      "current_size": 192458,
+      "previous_size": 188383,
+      "size_diff": 4075
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 148499,
-      "previous_size": 146257,
-      "size_diff": 2242
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 151983,
+      "previous_size": 148499,
+      "size_diff": 3484
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 101770,
-      "previous_size": 100386,
-      "size_diff": 1384
-    },
-    {
-      "file": "demo/public/assets/js/fr.manual.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 27151,
-      "previous_size": 26156,
-      "size_diff": 995
-    },
-    {
-      "file": "demo/public/assets/js/fxconsole.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 21731,
-      "previous_size": 21773,
-      "size_diff": -42
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 102620,
+      "previous_size": 101770,
+      "size_diff": 850
     },
     {
       "file": "demo/public/assets/js/lang/de.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 286039,
-      "previous_size": 275951,
-      "size_diff": 10088
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 289648,
+      "previous_size": 286039,
+      "size_diff": 3609
     },
     {
       "file": "demo/public/assets/js/lang/es.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 287612,
-      "previous_size": 277519,
-      "size_diff": 10093
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 291188,
+      "previous_size": 287612,
+      "size_diff": 3576
     },
     {
       "file": "demo/public/assets/js/lang/pt.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 284919,
-      "previous_size": 275018,
-      "size_diff": 9901
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 288411,
+      "previous_size": 284919,
+      "size_diff": 3492
     },
     {
-      "file": "demo/public/assets/js/menus-appeals.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 7565,
-      "previous_size": 7557,
-      "size_diff": 8
-    },
-    {
-      "file": "demo/public/assets/js/menus-core.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 41689,
-      "previous_size": 41787,
-      "size_diff": -98
+      "file": "demo/public/assets/js/media.js",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 8159,
+      "previous_size": 8106,
+      "size_diff": 53
     },
     {
       "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 60700,
-      "previous_size": 55174,
-      "size_diff": 5526
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 60523,
+      "previous_size": 60700,
+      "size_diff": -177
     },
     {
-      "file": "demo/public/assets/js/menus-scale.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 6669,
-      "previous_size": 6621,
-      "size_diff": 48
-    },
-    {
-      "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 65289,
-      "previous_size": 62436,
-      "size_diff": 2853
+      "file": "demo/public/assets/js/menus-serverdata.js",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 12424,
+      "previous_size": 0,
+      "size_diff": 12424
     },
     {
       "file": "demo/public/assets/js/menus-tracking.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 38098,
-      "previous_size": 35779,
-      "size_diff": 2319
-    },
-    {
-      "file": "demo/public/assets/js/mock.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 12711,
-      "previous_size": 16039,
-      "size_diff": -3328
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 38155,
+      "previous_size": 38098,
+      "size_diff": 57
     },
     {
       "file": "demo/public/assets/js/people.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 10798,
-      "previous_size": 0,
-      "size_diff": 10798
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 14410,
+      "previous_size": 10798,
+      "size_diff": 3612
     },
     {
       "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 24071,
-      "previous_size": 23985,
-      "size_diff": 86
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 24246,
+      "previous_size": 24071,
+      "size_diff": 175
     },
     {
       "file": "demo/public/assets/js/site-data.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 52067,
-      "previous_size": 51857,
-      "size_diff": 210
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 52305,
+      "previous_size": 52067,
+      "size_diff": 238
     },
     {
       "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 53758,
-      "previous_size": 42316,
-      "size_diff": 11442
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 58849,
+      "previous_size": 53758,
+      "size_diff": 5091
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 22755,
-      "previous_size": 22704,
-      "size_diff": 51
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 22816,
+      "previous_size": 22755,
+      "size_diff": 61
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
+      "commit_info": "cf85c03a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/cf85c03a",
       "current_size": 44167,
-      "previous_size": 43582,
-      "size_diff": 585
+      "previous_size": 44167,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "a3014d88 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a3014d88",
+      "commit_info": "cf85c03a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/cf85c03a",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "a3014d88 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a3014d88",
+      "commit_info": "cf85c03a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/cf85c03a",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "a3014d88 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a3014d88",
+      "commit_info": "cf85c03a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/cf85c03a",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "a3014d88 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a3014d88",
+      "commit_info": "cf85c03a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/cf85c03a",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "a3014d88 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a3014d88",
+      "commit_info": "cf85c03a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/cf85c03a",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "a3014d88 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a3014d88",
+      "commit_info": "cf85c03a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/cf85c03a",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "a3014d88 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a3014d88",
+      "commit_info": "cf85c03a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/cf85c03a",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 33421,
-      "previous_size": 33325,
-      "size_diff": 96
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 33669,
+      "previous_size": 33421,
+      "size_diff": 248
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "a3014d88 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a3014d88",
+      "commit_info": "cf85c03a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/cf85c03a",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "a3014d88 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a3014d88",
+      "commit_info": "cf85c03a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/cf85c03a",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 416854,
-      "previous_size": 409553,
-      "size_diff": 7301
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 420143,
+      "previous_size": 416854,
+      "size_diff": 3289
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 434960,
-      "previous_size": 427990,
-      "size_diff": 6970
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 438117,
+      "previous_size": 434960,
+      "size_diff": 3157
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 417585,
-      "previous_size": 410212,
-      "size_diff": 7373
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 420868,
+      "previous_size": 417585,
+      "size_diff": 3283
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 474131,
-      "previous_size": 466507,
-      "size_diff": 7624
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 477559,
+      "previous_size": 474131,
+      "size_diff": 3428
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 413635,
-      "previous_size": 406436,
-      "size_diff": 7199
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 416859,
+      "previous_size": 413635,
+      "size_diff": 3224
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
       "current_size": 1723,
       "previous_size": 1723,
       "size_diff": 0
     },
     {
-      "file": "demo/server.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 18505,
-      "previous_size": 18269,
-      "size_diff": 236
-    },
-    {
       "file": "demo/tools/build_i18n.py",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 6967,
-      "previous_size": 6871,
-      "size_diff": 96
-    },
-    {
-      "file": "demo/tools/site_lang.tsv",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 360675,
-      "previous_size": 354868,
-      "size_diff": 5807
-    },
-    {
-      "file": "demo/watch.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 6769,
-      "previous_size": 0,
-      "size_diff": 6769
-    },
-    {
-      "file": "locales/de.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 423872,
-      "previous_size": 416442,
-      "size_diff": 7430
-    },
-    {
-      "file": "locales/en.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 442353,
-      "previous_size": 435254,
-      "size_diff": 7099
-    },
-    {
-      "file": "locales/es.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 424603,
-      "previous_size": 417101,
-      "size_diff": 7502
-    },
-    {
-      "file": "locales/fr.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 481522,
-      "previous_size": 473769,
-      "size_diff": 7753
-    },
-    {
-      "file": "locales/pt.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 420653,
-      "previous_size": 413325,
-      "size_diff": 7328
-    },
-    {
-      "file": "server/custom/framework/esx.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 8376,
-      "previous_size": 8234,
-      "size_diff": 142
-    },
-    {
-      "file": "server/custom/framework/qb.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 8272,
-      "previous_size": 8136,
-      "size_diff": 136
-    },
-    {
-      "file": "server/custom/licenses/esx_license.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 3555,
-      "previous_size": 2970,
-      "size_diff": 585
-    },
-    {
-      "file": "server/custom/licenses/qb_metadata.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 3551,
-      "previous_size": 2546,
-      "size_diff": 1005
-    },
-    {
-      "file": "server/modules/billing.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 6474,
-      "previous_size": 6208,
-      "size_diff": 266
-    },
-    {
-      "file": "server/modules/housing.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 7105,
-      "previous_size": 7012,
-      "size_diff": 93
-    },
-    {
-      "file": "server/modules/inventory_backups.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 6610,
-      "previous_size": 6598,
-      "size_diff": 12
-    },
-    {
-      "file": "server/modules/licenses.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 5096,
-      "previous_size": 4401,
-      "size_diff": 695
-    },
-    {
-      "file": "server/modules/player_records.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 26649,
-      "previous_size": 25984,
-      "size_diff": 665
-    },
-    {
-      "file": "server/modules/restart.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 3506,
-      "previous_size": 3500,
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 6973,
+      "previous_size": 6967,
       "size_diff": 6
     },
     {
-      "file": "server/modules/setup_check.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 13899,
-      "previous_size": 9584,
-      "size_diff": 4315
+      "file": "demo/tools/site_lang.tsv",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 362378,
+      "previous_size": 360675,
+      "size_diff": 1703
     },
     {
-      "file": "server/modules/society.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 7497,
-      "previous_size": 7514,
-      "size_diff": -17
+      "file": "locales/de.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 427229,
+      "previous_size": 423872,
+      "size_diff": 3357
     },
     {
-      "file": "server/modules/tags.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 7035,
-      "previous_size": 3981,
-      "size_diff": 3054
+      "file": "locales/en.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 445578,
+      "previous_size": 442353,
+      "size_diff": 3225
     },
     {
-      "file": "server/push/send.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 6070,
-      "previous_size": 5255,
-      "size_diff": 815
+      "file": "locales/es.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 427954,
+      "previous_size": 424603,
+      "size_diff": 3351
     },
     {
-      "file": "server/security/guard.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 9085,
-      "previous_size": 8617,
-      "size_diff": 468
+      "file": "locales/fr.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 485018,
+      "previous_size": 481522,
+      "size_diff": 3496
+    },
+    {
+      "file": "locales/pt.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 423945,
+      "previous_size": 420653,
+      "size_diff": 3292
+    },
+    {
+      "file": "server/custom/housing/ak47_housing.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 1880,
+      "previous_size": 1827,
+      "size_diff": 53
+    },
+    {
+      "file": "server/custom/housing/bcs_housing.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 1924,
+      "previous_size": 1841,
+      "size_diff": 83
+    },
+    {
+      "file": "server/custom/housing/esx_property.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 3103,
+      "previous_size": 3070,
+      "size_diff": 33
+    },
+    {
+      "file": "server/custom/housing/loaf_housing.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 1684,
+      "previous_size": 1629,
+      "size_diff": 55
+    },
+    {
+      "file": "server/custom/housing/nolag_properties.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 4056,
+      "previous_size": 3952,
+      "size_diff": 104
+    },
+    {
+      "file": "server/custom/housing/ps-housing.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 3366,
+      "previous_size": 3268,
+      "size_diff": 98
+    },
+    {
+      "file": "server/custom/housing/qb-apartments.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 2788,
+      "previous_size": 2759,
+      "size_diff": 29
+    },
+    {
+      "file": "server/custom/housing/qb-houses.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 4034,
+      "previous_size": 3751,
+      "size_diff": 283
+    },
+    {
+      "file": "server/custom/housing/qbx_properties.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 3507,
+      "previous_size": 3409,
+      "size_diff": 98
+    },
+    {
+      "file": "server/custom/housing/rtx_housing.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 3787,
+      "previous_size": 3660,
+      "size_diff": 127
+    },
+    {
+      "file": "server/custom/housing/vms_housing.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 4715,
+      "previous_size": 4685,
+      "size_diff": 30
+    },
+    {
+      "file": "server/modules/housing.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 7825,
+      "previous_size": 7105,
+      "size_diff": 720
+    },
+    {
+      "file": "server/modules/player_records.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 28033,
+      "previous_size": 26649,
+      "size_diff": 1384
+    },
+    {
+      "file": "server/modules/server_data.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 17008,
+      "previous_size": 0,
+      "size_diff": 17008
+    },
+    {
+      "file": "server/modules/storages.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 22937,
+      "previous_size": 0,
+      "size_diff": 22937
+    },
+    {
+      "file": "server/modules/vehiclemodifications.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 10333,
+      "previous_size": 10327,
+      "size_diff": 6
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 50421,
-      "previous_size": 50242,
-      "size_diff": 179
-    },
-    {
-      "file": "server/security/targets.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 7051,
-      "previous_size": 6438,
-      "size_diff": 613
-    },
-    {
-      "file": "server/web/players.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 30815,
-      "previous_size": 30899,
-      "size_diff": -84
-    },
-    {
-      "file": "server/web/push.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 13142,
-      "previous_size": 12088,
-      "size_diff": 1054
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 51263,
+      "previous_size": 50421,
+      "size_diff": 842
     },
     {
       "file": "server/web/roles.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 7892,
-      "previous_size": 7865,
-      "size_diff": 27
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 7966,
+      "previous_size": 7892,
+      "size_diff": 74
     },
     {
       "file": "server/web/tracking.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 13317,
-      "previous_size": 12883,
-      "size_diff": 434
-    },
-    {
-      "file": "server/web/watch.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 6193,
-      "previous_size": 0,
-      "size_diff": 6193
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 17065,
+      "previous_size": 13317,
+      "size_diff": 3748
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 22390,
-      "previous_size": 22353,
-      "size_diff": 37
-    },
-    {
-      "file": "tests/push.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 10881,
-      "previous_size": 7422,
-      "size_diff": 3459
-    },
-    {
-      "file": "tests/security.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 11742,
-      "previous_size": 10537,
-      "size_diff": 1205
-    },
-    {
-      "file": "tests/server/crash_alert.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 4434,
-      "previous_size": 0,
-      "size_diff": 4434
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 22481,
+      "previous_size": 22390,
+      "size_diff": 91
     },
     {
       "file": "tests/server/demo_people.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 7989,
-      "previous_size": 0,
-      "size_diff": 7989
-    },
-    {
-      "file": "tests/server/load_order.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 2158,
-      "previous_size": 0,
-      "size_diff": 2158
-    },
-    {
-      "file": "tests/server/push.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 5218,
-      "previous_size": 4207,
-      "size_diff": 1011
-    },
-    {
-      "file": "tests/setup_check.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 7054,
-      "previous_size": 5451,
-      "size_diff": 1603
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 9256,
+      "previous_size": 7989,
+      "size_diff": 1267
     },
     {
       "file": "tests/sql/tracking.lua",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 46095,
-      "previous_size": 39985,
-      "size_diff": 6110
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 54056,
+      "previous_size": 46095,
+      "size_diff": 7961
+    },
+    {
+      "file": "tests/tracking_menu.lua",
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 17670,
+      "previous_size": 13974,
+      "size_diff": 3696
     },
     {
       "file": "web/app.css",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 50501,
-      "previous_size": 49459,
-      "size_diff": 1042
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 51106,
+      "previous_size": 50501,
+      "size_diff": 605
     },
     {
       "file": "web/app.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 221379,
-      "previous_size": 216864,
-      "size_diff": 4515
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 238985,
+      "previous_size": 221379,
+      "size_diff": 17606
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 82239,
-      "previous_size": 79956,
-      "size_diff": 2283
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 87798,
+      "previous_size": 82239,
+      "size_diff": 5559
     },
     {
       "file": "web/index.html",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 21653,
-      "previous_size": 21525,
-      "size_diff": 128
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 22089,
+      "previous_size": 21653,
+      "size_diff": 436
     },
     {
       "file": "web/lang-de.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 50666,
-      "previous_size": 49281,
-      "size_diff": 1385
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 54034,
+      "previous_size": 50666,
+      "size_diff": 3368
     },
     {
       "file": "web/lang-es.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 50501,
-      "previous_size": 49124,
-      "size_diff": 1377
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 53950,
+      "previous_size": 50501,
+      "size_diff": 3449
     },
     {
       "file": "web/lang-pt.js",
-      "commit_info": "90cdb445 - Players who are not connected, your own tags, details of the scripts (#112)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/90cdb445",
-      "current_size": 49772,
-      "previous_size": 48413,
-      "size_diff": 1359
+      "commit_info": "af66b7cc - Server data: every vehicle, house, trunk, glovebox and stash (#113)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/af66b7cc",
+      "current_size": 53103,
+      "previous_size": 49772,
+      "size_diff": 3331
     }
   ]
 }

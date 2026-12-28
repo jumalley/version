@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.459-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.460-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -12613,6 +12613,169 @@ web/lang-de.js: Players who are not connected, your own tags, details of the scr
 web/lang-es.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
 
 web/lang-pt.js: Players who are not connected, your own tags, details of the scripts (#112) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.460</strong> – 2026-12-28 00:37</summary>
+
+## Changelog for v1.2.460
+
+changelog.json: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+client/modules/offline_profile.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+client/modules/showdata/permissions.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+client/modules/showdata/vehicles.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+client/modules/tracking/main.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+client/modules/tracking/server_data.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+config/perms.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/assets/js/docs.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/assets/js/lang/de.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/assets/js/lang/es.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/assets/js/lang/pt.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/assets/js/media.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/assets/js/menus-player.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/assets/js/menus-serverdata.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/assets/js/people.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/assets/js/perms-data.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/assets/js/site-data.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/index.html: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/source/locales/en.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/source/locales/es.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/source/locales/fr.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/source/locales/pt.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/public/source/manifest.json: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/tools/build_i18n.py: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+demo/tools/site_lang.tsv: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+locales/de.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+locales/en.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+locales/es.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+locales/fr.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+locales/pt.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/custom/housing/ak47_housing.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/custom/housing/bcs_housing.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/custom/housing/esx_property.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/custom/housing/loaf_housing.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/custom/housing/nolag_properties.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/custom/housing/ps-housing.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/custom/housing/qb-apartments.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/custom/housing/qb-houses.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/custom/housing/qbx_properties.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/custom/housing/rtx_housing.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/custom/housing/vms_housing.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/modules/housing.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/modules/player_records.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/modules/server_data.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/modules/storages.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/modules/vehiclemodifications.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/security/policy.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/web/roles.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+server/web/tracking.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+tests/lib/webmock.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+tests/server/demo_people.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+tests/sql/tracking.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+tests/tracking_menu.lua: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+web/app.css: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+web/app.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+web/i18n.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+web/index.html: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+web/lang-de.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+web/lang-es.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+web/lang-pt.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
 
 
 
