@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.466-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.467-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -13662,6 +13662,165 @@ web/lang-de.js: Rulebook in game, and the rule on each sanction (#119) by jumall
 web/lang-es.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
 
 web/lang-pt.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.467</strong> – 2026-12-28 02:09</summary>
+
+## Changelog for v1.2.467
+
+changelog.json: Bans shared between the servers of one owner (#120) by jumalley
+
+client/modules/settings/main.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+client/modules/shared_bans.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+client/modules/showdata/sanctions.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+config/cfg/server.cfg.example: Bans shared between the servers of one owner (#120) by jumalley
+
+config/config.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/data/changelog.json: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/js/docs-pages.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/js/docs.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/js/fr.generated.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/js/fr.manual.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/js/lang/de.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/js/lang/es.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/js/lang/pt.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/js/menus-player.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/js/menus-settings.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/js/menus-shared.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/js/people.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/js/sql-data.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/index.html: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/source/config/cfg/server.cfg.example: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/source/config/config.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/source/locales/en.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/source/locales/es.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/source/locales/fr.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/source/locales/pt.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/public/source/manifest.json: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/tools/build_i18n.py: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/tools/build_sql.py: Bans shared between the servers of one owner (#120) by jumalley
+
+demo/tools/site_lang.tsv: Bans shared between the servers of one owner (#120) by jumalley
+
+locales/de.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+locales/en.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+locales/es.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+locales/fr.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+locales/pt.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+server/modules/menu_tables.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+server/modules/queue.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+server/modules/sanctions.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+server/modules/shared_bans.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+server/security/policy.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+server/share/seal.js: Bans shared between the servers of one owner (#120) by jumalley
+
+server/web/shared_bans.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+server/web/tracking.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+shared/settings_schema.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+sql/adminmenu.sql: Bans shared between the servers of one owner (#120) by jumalley
+
+tests/lib/minisql.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+tests/lib/webmock.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+tests/sanction_scale.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+tests/sanctions.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+tests/server/demo_people.js: Bans shared between the servers of one owner (#120) by jumalley
+
+tests/server/e2e.js: Bans shared between the servers of one owner (#120) by jumalley
+
+tests/server/shared_bans.js: Bans shared between the servers of one owner (#120) by jumalley
+
+tests/shared_bans.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+tests/sql/run.sh: Bans shared between the servers of one owner (#120) by jumalley
+
+tests/sql/shared_bans.lua: Bans shared between the servers of one owner (#120) by jumalley
+
+web/app.css: Bans shared between the servers of one owner (#120) by jumalley
+
+web/app.js: Bans shared between the servers of one owner (#120) by jumalley
+
+web/i18n.js: Bans shared between the servers of one owner (#120) by jumalley
+
+web/index.html: Bans shared between the servers of one owner (#120) by jumalley
+
+web/lang-de.js: Bans shared between the servers of one owner (#120) by jumalley
+
+web/lang-es.js: Bans shared between the servers of one owner (#120) by jumalley
+
+web/lang-pt.js: Bans shared between the servers of one owner (#120) by jumalley
 
 
 

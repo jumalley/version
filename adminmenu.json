@@ -1,5 +1,5 @@
 {
-  "version": "1.2.466",
+  "version": "1.2.467",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,827 +7,771 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
-      "current_size": 32218,
-      "previous_size": 30682,
-      "size_diff": 1536
-    },
-    {
-      "file": "client/modules/jail.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 16515,
-      "previous_size": 16439,
-      "size_diff": 76
-    },
-    {
-      "file": "client/modules/prison.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 3708,
-      "previous_size": 3646,
-      "size_diff": 62
-    },
-    {
-      "file": "client/modules/rulebook.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 9808,
-      "previous_size": 0,
-      "size_diff": 9808
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "current_size": 33656,
+      "previous_size": 32218,
+      "size_diff": 1438
     },
     {
       "file": "client/modules/settings/main.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 14468,
-      "previous_size": 14092,
-      "size_diff": 376
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 14770,
+      "previous_size": 14468,
+      "size_diff": 302
     },
     {
-      "file": "client/modules/showdata/manage.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 25565,
-      "previous_size": 25444,
-      "size_diff": 121
-    },
-    {
-      "file": "client/modules/showdata/permissions.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 18682,
-      "previous_size": 18546,
-      "size_diff": 136
+      "file": "client/modules/shared_bans.lua",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 5065,
+      "previous_size": 0,
+      "size_diff": 5065
     },
     {
       "file": "client/modules/showdata/sanctions.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 9075,
-      "previous_size": 8977,
-      "size_diff": 98
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 9893,
+      "previous_size": 9075,
+      "size_diff": 818
     },
     {
-      "file": "client/modules/showdata/scale.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 7542,
-      "previous_size": 6897,
-      "size_diff": 645
+      "file": "config/cfg/server.cfg.example",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 4428,
+      "previous_size": 4286,
+      "size_diff": 142
     },
     {
       "file": "config/config.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
-      "current_size": 62677,
-      "previous_size": 51123,
-      "size_diff": 11554
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "current_size": 64202,
+      "previous_size": 62677,
+      "size_diff": 1525
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 34587,
-      "previous_size": 34506,
-      "size_diff": 81
+      "previous_size": 34587,
+      "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
-      "current_size": 62677,
-      "previous_size": 51123,
-      "size_diff": 11554
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "current_size": 64202,
+      "previous_size": 62677,
+      "size_diff": 1525
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 34587,
-      "previous_size": 34506,
-      "size_diff": 81
+      "previous_size": 34587,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 160883,
-      "previous_size": 157815,
-      "size_diff": 3068
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 163082,
+      "previous_size": 160883,
+      "size_diff": 2199
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "ab16826a - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab16826a",
-      "current_size": 208837,
-      "previous_size": 207079,
-      "size_diff": 1758
-    },
-    {
-      "file": "demo/public/assets/js/app.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 91708,
-      "previous_size": 91663,
-      "size_diff": 45
-    },
-    {
-      "file": "demo/public/assets/js/catalogue-data.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 150110,
-      "previous_size": 142071,
-      "size_diff": 8039
-    },
-    {
-      "file": "demo/public/assets/js/commands-data.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 15018,
-      "previous_size": 14738,
-      "size_diff": 280
+      "commit_info": "7d07bd17 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/7d07bd17",
+      "current_size": 211860,
+      "previous_size": 208837,
+      "size_diff": 3023
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 166293,
-      "previous_size": 163272,
-      "size_diff": 3021
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 170100,
+      "previous_size": 166293,
+      "size_diff": 3807
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 105735,
-      "previous_size": 104951,
-      "size_diff": 784
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 106354,
+      "previous_size": 105735,
+      "size_diff": 619
+    },
+    {
+      "file": "demo/public/assets/js/fr.generated.js",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 56747,
+      "previous_size": 56670,
+      "size_diff": 77
+    },
+    {
+      "file": "demo/public/assets/js/fr.manual.js",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 27224,
+      "previous_size": 27151,
+      "size_diff": 73
     },
     {
       "file": "demo/public/assets/js/lang/de.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 313275,
-      "previous_size": 310954,
-      "size_diff": 2321
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 316885,
+      "previous_size": 313275,
+      "size_diff": 3610
     },
     {
       "file": "demo/public/assets/js/lang/es.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 314537,
-      "previous_size": 312276,
-      "size_diff": 2261
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 318154,
+      "previous_size": 314537,
+      "size_diff": 3617
     },
     {
       "file": "demo/public/assets/js/lang/pt.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 311447,
-      "previous_size": 309210,
-      "size_diff": 2237
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 314952,
+      "previous_size": 311447,
+      "size_diff": 3505
     },
     {
       "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 60929,
-      "previous_size": 60760,
-      "size_diff": 169
-    },
-    {
-      "file": "demo/public/assets/js/menus-rules.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 7484,
-      "previous_size": 0,
-      "size_diff": 7484
-    },
-    {
-      "file": "demo/public/assets/js/menus-scale.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 6807,
-      "previous_size": 6669,
-      "size_diff": 138
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 61274,
+      "previous_size": 60929,
+      "size_diff": 345
     },
     {
       "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 63220,
-      "previous_size": 63009,
-      "size_diff": 211
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 63427,
+      "previous_size": 63220,
+      "size_diff": 207
     },
     {
-      "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 24942,
-      "previous_size": 24855,
-      "size_diff": 87
+      "file": "demo/public/assets/js/menus-shared.js",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 4610,
+      "previous_size": 0,
+      "size_diff": 4610
     },
     {
-      "file": "demo/public/assets/js/site-data.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 53192,
-      "previous_size": 53124,
-      "size_diff": 68
+      "file": "demo/public/assets/js/people.js",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 14522,
+      "previous_size": 14426,
+      "size_diff": 96
     },
     {
       "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 65037,
-      "previous_size": 65027,
-      "size_diff": 10
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 66429,
+      "previous_size": 65037,
+      "size_diff": 1392
     },
     {
       "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 84046,
-      "previous_size": 81411,
-      "size_diff": 2635
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 88264,
+      "previous_size": 84046,
+      "size_diff": 4218
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 23044,
-      "previous_size": 22988,
-      "size_diff": 56
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 23101,
+      "previous_size": 23044,
+      "size_diff": 57
+    },
+    {
+      "file": "demo/public/source/config/cfg/server.cfg.example",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 4367,
+      "previous_size": 4225,
+      "size_diff": 142
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 61762,
-      "previous_size": 50328,
-      "size_diff": 11434
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 63264,
+      "previous_size": 61762,
+      "size_diff": 1502
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "071574a6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
+      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "071574a6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
+      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "071574a6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
+      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "071574a6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
+      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "071574a6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
+      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "071574a6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
+      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "071574a6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
+      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
       "current_size": 34587,
-      "previous_size": 34506,
-      "size_diff": 81
+      "previous_size": 34587,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "071574a6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
+      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "071574a6 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
+      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 438077,
-      "previous_size": 435813,
-      "size_diff": 2264
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 441046,
+      "previous_size": 438077,
+      "size_diff": 2969
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 455332,
-      "previous_size": 453172,
-      "size_diff": 2160
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 458167,
+      "previous_size": 455332,
+      "size_diff": 2835
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 438634,
-      "previous_size": 436397,
-      "size_diff": 2237
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 441657,
+      "previous_size": 438634,
+      "size_diff": 3023
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 495893,
-      "previous_size": 493630,
-      "size_diff": 2263
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 498936,
+      "previous_size": 495893,
+      "size_diff": 3043
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 434401,
-      "previous_size": 432164,
-      "size_diff": 2237
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 437322,
+      "previous_size": 434401,
+      "size_diff": 2921
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 1723,
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 1722,
       "previous_size": 1723,
-      "size_diff": 0
-    },
-    {
-      "file": "demo/tools/build_catalogue.py",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 8905,
-      "previous_size": 8015,
-      "size_diff": 890
+      "size_diff": -1
     },
     {
       "file": "demo/tools/build_i18n.py",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 7043,
-      "previous_size": 7036,
-      "size_diff": 7
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 7095,
+      "previous_size": 7043,
+      "size_diff": 52
     },
     {
       "file": "demo/tools/build_sql.py",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 19078,
-      "previous_size": 19068,
-      "size_diff": 10
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 19414,
+      "previous_size": 19078,
+      "size_diff": 336
     },
     {
       "file": "demo/tools/site_lang.tsv",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 373310,
-      "previous_size": 371791,
-      "size_diff": 1519
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 374473,
+      "previous_size": 373310,
+      "size_diff": 1163
     },
     {
       "file": "locales/de.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 445465,
-      "previous_size": 443160,
-      "size_diff": 2305
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 448476,
+      "previous_size": 445465,
+      "size_diff": 3011
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 463095,
-      "previous_size": 460894,
-      "size_diff": 2201
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 465972,
+      "previous_size": 463095,
+      "size_diff": 2877
     },
     {
       "file": "locales/es.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 446022,
-      "previous_size": 443744,
-      "size_diff": 2278
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 449087,
+      "previous_size": 446022,
+      "size_diff": 3065
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 503654,
-      "previous_size": 501350,
-      "size_diff": 2304
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 506739,
+      "previous_size": 503654,
+      "size_diff": 3085
     },
     {
       "file": "locales/pt.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 441789,
-      "previous_size": 439511,
-      "size_diff": 2278
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 444752,
+      "previous_size": 441789,
+      "size_diff": 2963
     },
     {
-      "file": "server/command_registry.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 8284,
-      "previous_size": 8250,
-      "size_diff": 34
-    },
-    {
-      "file": "server/modules/jail.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 17259,
-      "previous_size": 17205,
-      "size_diff": 54
-    },
-    {
-      "file": "server/modules/player_records.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 34319,
-      "previous_size": 34288,
-      "size_diff": 31
-    },
-    {
-      "file": "server/modules/prison.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 4051,
-      "previous_size": 3990,
-      "size_diff": 61
+      "file": "server/modules/menu_tables.lua",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 32988,
+      "previous_size": 32079,
+      "size_diff": 909
     },
     {
       "file": "server/modules/queue.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 13211,
-      "previous_size": 12741,
-      "size_diff": 470
-    },
-    {
-      "file": "server/modules/rulebook.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 12959,
-      "previous_size": 0,
-      "size_diff": 12959
-    },
-    {
-      "file": "server/modules/sanction_scale.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 13800,
-      "previous_size": 13226,
-      "size_diff": 574
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 13576,
+      "previous_size": 13211,
+      "size_diff": 365
     },
     {
       "file": "server/modules/sanctions.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 25628,
-      "previous_size": 25366,
-      "size_diff": 262
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 26218,
+      "previous_size": 25628,
+      "size_diff": 590
+    },
+    {
+      "file": "server/modules/shared_bans.lua",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 18441,
+      "previous_size": 0,
+      "size_diff": 18441
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 53585,
-      "previous_size": 53142,
-      "size_diff": 443
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 53943,
+      "previous_size": 53585,
+      "size_diff": 358
     },
     {
-      "file": "server/web/api.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 14098,
-      "previous_size": 13826,
-      "size_diff": 272
+      "file": "server/share/seal.js",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 2592,
+      "previous_size": 0,
+      "size_diff": 2592
     },
     {
-      "file": "server/web/players.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 35670,
-      "previous_size": 35576,
-      "size_diff": 94
-    },
-    {
-      "file": "server/web/roles.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 8345,
-      "previous_size": 8317,
-      "size_diff": 28
+      "file": "server/web/shared_bans.lua",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 1024,
+      "previous_size": 0,
+      "size_diff": 1024
     },
     {
       "file": "server/web/tracking.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 20988,
-      "previous_size": 19052,
-      "size_diff": 1936
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 22203,
+      "previous_size": 20988,
+      "size_diff": 1215
     },
     {
       "file": "shared/settings_schema.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 18799,
-      "previous_size": 18549,
-      "size_diff": 250
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 19085,
+      "previous_size": 18799,
+      "size_diff": 286
     },
     {
       "file": "sql/adminmenu.sql",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 38384,
-      "previous_size": 38374,
-      "size_diff": 10
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 39162,
+      "previous_size": 38384,
+      "size_diff": 778
+    },
+    {
+      "file": "tests/lib/minisql.lua",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 8784,
+      "previous_size": 8733,
+      "size_diff": 51
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 23882,
-      "previous_size": 23635,
-      "size_diff": 247
-    },
-    {
-      "file": "tests/rulebook.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 9300,
-      "previous_size": 0,
-      "size_diff": 9300
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 23940,
+      "previous_size": 23882,
+      "size_diff": 58
     },
     {
       "file": "tests/sanction_scale.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 11170,
-      "previous_size": 9440,
-      "size_diff": 1730
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 11233,
+      "previous_size": 11170,
+      "size_diff": 63
     },
     {
       "file": "tests/sanctions.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 13836,
-      "previous_size": 13708,
-      "size_diff": 128
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 13924,
+      "previous_size": 13836,
+      "size_diff": 88
     },
     {
-      "file": "tests/web_connector.lua",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 33783,
-      "previous_size": 31795,
-      "size_diff": 1988
+      "file": "tests/server/demo_people.js",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 9673,
+      "previous_size": 9256,
+      "size_diff": 417
+    },
+    {
+      "file": "tests/server/e2e.js",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 25700,
+      "previous_size": 23900,
+      "size_diff": 1800
+    },
+    {
+      "file": "tests/server/shared_bans.js",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 2181,
+      "previous_size": 0,
+      "size_diff": 2181
+    },
+    {
+      "file": "tests/shared_bans.lua",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 13606,
+      "previous_size": 0,
+      "size_diff": 13606
+    },
+    {
+      "file": "tests/sql/run.sh",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 700,
+      "previous_size": 676,
+      "size_diff": 24
+    },
+    {
+      "file": "tests/sql/shared_bans.lua",
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 5459,
+      "previous_size": 0,
+      "size_diff": 5459
     },
     {
       "file": "web/app.css",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 54777,
-      "previous_size": 54089,
-      "size_diff": 688
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 55283,
+      "previous_size": 54777,
+      "size_diff": 506
     },
     {
       "file": "web/app.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 277334,
-      "previous_size": 272015,
-      "size_diff": 5319
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 281044,
+      "previous_size": 277334,
+      "size_diff": 3710
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 105110,
-      "previous_size": 103548,
-      "size_diff": 1562
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 108136,
+      "previous_size": 105110,
+      "size_diff": 3026
     },
     {
       "file": "web/index.html",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 22805,
-      "previous_size": 22706,
-      "size_diff": 99
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 22909,
+      "previous_size": 22805,
+      "size_diff": 104
     },
     {
       "file": "web/lang-de.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 64300,
-      "previous_size": 63360,
-      "size_diff": 940
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 65986,
+      "previous_size": 64300,
+      "size_diff": 1686
     },
     {
       "file": "web/lang-es.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 63941,
-      "previous_size": 63049,
-      "size_diff": 892
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 65685,
+      "previous_size": 63941,
+      "size_diff": 1744
     },
     {
       "file": "web/lang-pt.js",
-      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
-      "current_size": 62984,
-      "previous_size": 62099,
-      "size_diff": 885
+      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "current_size": 64674,
+      "previous_size": 62984,
+      "size_diff": 1690
     }
   ]
 }
