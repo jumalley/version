@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.468-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.469-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -13986,6 +13986,159 @@ web/lang-de.js: Refunds: give back what was lost, and keep a trace (#121) by jum
 web/lang-es.js: Refunds: give back what was lost, and keep a trace (#121) by jumalley
 
 web/lang-pt.js: Refunds: give back what was lost, and keep a trace (#121) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.469</strong> – 2026-12-28 02:39</summary>
+
+## Changelog for v1.2.469
+
+changelog.json: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+client/modules/mass_unban.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+client/modules/offline_profile.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+client/modules/report_bans.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+client/modules/reports.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+client/modules/settings/main.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+client/modules/showdata/manage.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+client/modules/showdata/permissions.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+config/perms.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/assets/data/changelog.json: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/assets/js/docs-pages.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/assets/js/docs.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/assets/js/lang/de.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/assets/js/lang/es.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/assets/js/lang/pt.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/assets/js/menus-massunban.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/assets/js/menus-player.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/assets/js/menus-settings.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/assets/js/perms-data.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/assets/js/site-data.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/assets/js/sql-data.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/index.html: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/source/locales/en.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/source/locales/es.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/source/locales/fr.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/source/locales/pt.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/public/source/manifest.json: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/tools/build_i18n.py: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/tools/build_sql.py: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+demo/tools/site_lang.tsv: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+locales/de.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+locales/en.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+locales/es.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+locales/fr.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+locales/pt.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+server/modules/mass_unban.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+server/modules/menu_tables.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+server/modules/report_bans.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+server/modules/reports.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+server/security/policy.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+server/web/players.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+server/web/roles.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+server/web/tracking.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+sql/adminmenu.sql: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+tests/lib/realsql.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+tests/lib/webmock.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+tests/server/demo_people.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+tests/sql/mass_unban.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+tests/sql/run.sh: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+tests/staff_tools.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+tests/web_connector.lua: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+web/app.css: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+web/app.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+web/i18n.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+web/index.html: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+web/lang-de.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+web/lang-es.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+web/lang-pt.js: Lift several bans together, and block the reports of a player (#122) by jumalley
 
 
 
