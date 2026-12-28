@@ -1,5 +1,5 @@
 {
-  "version": "1.2.471",
+  "version": "1.2.472",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,731 +7,435 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
-      "current_size": 40089,
-      "previous_size": 38705,
-      "size_diff": 1384
-    },
-    {
-      "file": "client/modules/alerts.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 1907,
-      "previous_size": 1851,
-      "size_diff": 56
-    },
-    {
-      "file": "client/modules/main.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 5369,
-      "previous_size": 5259,
-      "size_diff": 110
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
+      "current_size": 40599,
+      "previous_size": 40089,
+      "size_diff": 510
     },
     {
       "file": "client/modules/showdata/permissions.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 19856,
-      "previous_size": 19650,
-      "size_diff": 206
-    },
-    {
-      "file": "client/modules/staff_chat.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 5807,
-      "previous_size": 0,
-      "size_diff": 5807
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 19968,
+      "previous_size": 19856,
+      "size_diff": 112
     },
     {
       "file": "config/config.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
-      "current_size": 65645,
-      "previous_size": 64914,
-      "size_diff": 731
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
+      "current_size": 65914,
+      "previous_size": 65645,
+      "size_diff": 269
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 20881,
       "previous_size": 20881,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 35744,
-      "previous_size": 35524,
-      "size_diff": 220
+      "previous_size": 35744,
+      "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
-      "current_size": 65645,
-      "previous_size": 64914,
-      "size_diff": 731
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
+      "current_size": 65914,
+      "previous_size": 65645,
+      "size_diff": 269
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 20881,
       "previous_size": 20881,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 35744,
-      "previous_size": 35524,
-      "size_diff": 220
+      "previous_size": 35744,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "c5e92d44 - 🔖 Automatically increment version to v1.2.471",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c5e92d44",
+      "commit_info": "421e2d02 - 🔖 Automatically increment version to v1.2.472",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/421e2d02",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 179748,
-      "previous_size": 176596,
-      "size_diff": 3152
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 179789,
+      "previous_size": 179748,
+      "size_diff": 41
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 244115,
-      "previous_size": 241150,
-      "size_diff": 2965
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 247547,
+      "previous_size": 244115,
+      "size_diff": 3432
     },
     {
-      "file": "demo/public/assets/js/app.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 91796,
-      "previous_size": 91708,
-      "size_diff": 88
+      "file": "demo/public/assets/js/catalogue-data.js",
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 150186,
+      "previous_size": 150110,
+      "size_diff": 76
     },
     {
       "file": "demo/public/assets/js/commands-data.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 15384,
-      "previous_size": 15018,
-      "size_diff": 366
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 15394,
+      "previous_size": 15384,
+      "size_diff": 10
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 179305,
-      "previous_size": 176861,
-      "size_diff": 2444
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 180400,
+      "previous_size": 179305,
+      "size_diff": 1095
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 111381,
-      "previous_size": 110468,
-      "size_diff": 913
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 111744,
+      "previous_size": 111381,
+      "size_diff": 363
     },
     {
       "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 57153,
-      "previous_size": 57156,
-      "size_diff": -3
-    },
-    {
-      "file": "demo/public/assets/js/lang/de.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 331193,
-      "previous_size": 329261,
-      "size_diff": 1932
-    },
-    {
-      "file": "demo/public/assets/js/lang/es.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 332199,
-      "previous_size": 330266,
-      "size_diff": 1933
-    },
-    {
-      "file": "demo/public/assets/js/lang/pt.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 328808,
-      "previous_size": 326927,
-      "size_diff": 1881
-    },
-    {
-      "file": "demo/public/assets/js/menus-core.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 42022,
-      "previous_size": 41998,
-      "size_diff": 24
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 57206,
+      "previous_size": 57153,
+      "size_diff": 53
     },
     {
       "file": "demo/public/assets/js/menus-massunban.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 13540,
-      "previous_size": 9201,
-      "size_diff": 4339
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 13568,
+      "previous_size": 13540,
+      "size_diff": 28
     },
     {
-      "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 25866,
-      "previous_size": 25675,
-      "size_diff": 191
+      "file": "demo/public/assets/js/menus-society.js",
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 14805,
+      "previous_size": 14792,
+      "size_diff": 13
+    },
+    {
+      "file": "demo/public/assets/js/reports-strings.js",
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 10291,
+      "previous_size": 10224,
+      "size_diff": 67
     },
     {
       "file": "demo/public/assets/js/site-data.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 54239,
-      "previous_size": 54005,
-      "size_diff": 234
-    },
-    {
-      "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 71115,
-      "previous_size": 69762,
-      "size_diff": 1353
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 54275,
+      "previous_size": 54239,
+      "size_diff": 36
     },
     {
       "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 102730,
-      "previous_size": 101087,
-      "size_diff": 1643
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 103934,
+      "previous_size": 102730,
+      "size_diff": 1204
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
       "current_size": 23219,
       "previous_size": 23219,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 64686,
-      "previous_size": 63966,
-      "size_diff": 720
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 64955,
+      "previous_size": 64686,
+      "size_diff": 269
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "e3addbe9 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e3addbe9",
+      "commit_info": "ef4ecbd3 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ef4ecbd3",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "e3addbe9 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e3addbe9",
+      "commit_info": "ef4ecbd3 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ef4ecbd3",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "e3addbe9 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e3addbe9",
+      "commit_info": "ef4ecbd3 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ef4ecbd3",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "e3addbe9 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e3addbe9",
+      "commit_info": "ef4ecbd3 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ef4ecbd3",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "e3addbe9 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e3addbe9",
+      "commit_info": "ef4ecbd3 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ef4ecbd3",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "e3addbe9 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e3addbe9",
+      "commit_info": "ef4ecbd3 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ef4ecbd3",
       "current_size": 20881,
       "previous_size": 20881,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "e3addbe9 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e3addbe9",
+      "commit_info": "ef4ecbd3 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ef4ecbd3",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
+      "commit_info": "ef4ecbd3 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ef4ecbd3",
       "current_size": 35744,
-      "previous_size": 35524,
-      "size_diff": 220
+      "previous_size": 35744,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "e3addbe9 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e3addbe9",
+      "commit_info": "ef4ecbd3 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ef4ecbd3",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "e3addbe9 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e3addbe9",
+      "commit_info": "ef4ecbd3 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ef4ecbd3",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
-      "file": "demo/public/source/locales/de.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 451436,
-      "previous_size": 450055,
-      "size_diff": 1381
-    },
-    {
-      "file": "demo/public/source/locales/en.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 467845,
-      "previous_size": 466538,
-      "size_diff": 1307
-    },
-    {
-      "file": "demo/public/source/locales/es.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 451809,
-      "previous_size": 450457,
-      "size_diff": 1352
-    },
-    {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 509270,
-      "previous_size": 507870,
-      "size_diff": 1400
-    },
-    {
-      "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 447388,
-      "previous_size": 446053,
-      "size_diff": 1335
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 511002,
+      "previous_size": 509270,
+      "size_diff": 1732
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
       "current_size": 1722,
       "previous_size": 1722,
       "size_diff": 0
     },
     {
-      "file": "demo/tools/build_i18n.py",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 7234,
-      "previous_size": 7175,
-      "size_diff": 59
-    },
-    {
-      "file": "demo/tools/build_sql.py",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 20375,
-      "previous_size": 20086,
-      "size_diff": 289
-    },
-    {
-      "file": "demo/tools/site_lang.tsv",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 384154,
-      "previous_size": 382134,
-      "size_diff": 2020
-    },
-    {
-      "file": "html/ui.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 40767,
-      "previous_size": 40704,
-      "size_diff": 63
-    },
-    {
-      "file": "locales/de.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 459039,
-      "previous_size": 457633,
-      "size_diff": 1406
-    },
-    {
-      "file": "locales/en.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 475823,
-      "previous_size": 474491,
-      "size_diff": 1332
-    },
-    {
-      "file": "locales/es.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 459412,
-      "previous_size": 458035,
-      "size_diff": 1377
-    },
-    {
       "file": "locales/fr.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 517246,
-      "previous_size": 515834,
-      "size_diff": 1412
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 518978,
+      "previous_size": 517246,
+      "size_diff": 1732
     },
     {
-      "file": "locales/pt.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 454991,
-      "previous_size": 453631,
-      "size_diff": 1360
-    },
-    {
-      "file": "server/modules/menu_tables.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 36444,
-      "previous_size": 35365,
-      "size_diff": 1079
-    },
-    {
-      "file": "server/modules/staff_chat.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 11864,
-      "previous_size": 0,
-      "size_diff": 11864
-    },
-    {
-      "file": "server/security/policy.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 56014,
-      "previous_size": 55571,
-      "size_diff": 443
-    },
-    {
-      "file": "server/web/players.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 39803,
-      "previous_size": 38988,
-      "size_diff": 815
-    },
-    {
-      "file": "server/web/push.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 13230,
-      "previous_size": 13142,
-      "size_diff": 88
-    },
-    {
-      "file": "server/web/roles.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 8648,
-      "previous_size": 8587,
-      "size_diff": 61
-    },
-    {
-      "file": "shared/alert_kinds.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 4392,
-      "previous_size": 4207,
-      "size_diff": 185
-    },
-    {
-      "file": "shared/settings_schema.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 19503,
-      "previous_size": 19265,
-      "size_diff": 238
-    },
-    {
-      "file": "sql/adminmenu.sql",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 41906,
-      "previous_size": 41081,
-      "size_diff": 825
-    },
-    {
-      "file": "tests/lib/webmock.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 27528,
-      "previous_size": 26857,
-      "size_diff": 671
-    },
-    {
-      "file": "tests/sql/run.sh",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 778,
-      "previous_size": 756,
-      "size_diff": 22
-    },
-    {
-      "file": "tests/sql/staff_chat.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 7103,
-      "previous_size": 0,
-      "size_diff": 7103
-    },
-    {
-      "file": "tests/web_connector.lua",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 37311,
-      "previous_size": 36824,
-      "size_diff": 487
+      "file": "tests/server/shared_bans.js",
+      "commit_info": "04855833 - Shared bans test: no failure by chance (#125)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/04855833",
+      "current_size": 2183,
+      "previous_size": 2181,
+      "size_diff": 2
     },
     {
       "file": "testserver/checklist.html",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 17768,
-      "previous_size": 15594,
-      "size_diff": 2174
-    },
-    {
-      "file": "web/app.css",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 57464,
-      "previous_size": 56700,
-      "size_diff": 764
-    },
-    {
-      "file": "web/app.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 302623,
-      "previous_size": 297416,
-      "size_diff": 5207
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 17865,
+      "previous_size": 17768,
+      "size_diff": 97
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 113849,
-      "previous_size": 113036,
-      "size_diff": 813
-    },
-    {
-      "file": "web/index.html",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 24428,
-      "previous_size": 23707,
-      "size_diff": 721
-    },
-    {
-      "file": "web/lang-de.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 69511,
-      "previous_size": 69028,
-      "size_diff": 483
-    },
-    {
-      "file": "web/lang-es.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 69172,
-      "previous_size": 68683,
-      "size_diff": 489
-    },
-    {
-      "file": "web/lang-pt.js",
-      "commit_info": "301c13c4 - Staff chat in the menu and the web panel (#124)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/301c13c4",
-      "current_size": 68116,
-      "previous_size": 67644,
-      "size_diff": 472
+      "commit_info": "521f6340 - French texts reviewed: menu, web panel, site and documentation (#126)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/521f6340",
+      "current_size": 114654,
+      "previous_size": 113849,
+      "size_diff": 805
     }
   ]
 }

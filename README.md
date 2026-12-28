@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.471-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.472-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -14445,6 +14445,81 @@ web/lang-de.js: Staff chat in the menu and the web panel (#124) by jumalley
 web/lang-es.js: Staff chat in the menu and the web panel (#124) by jumalley
 
 web/lang-pt.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.472</strong> – 2026-12-28 07:00</summary>
+
+## Changelog for v1.2.472
+
+changelog.json: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+client/modules/showdata/permissions.lua: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+config/config.lua: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/admin/paneldemo/demo-api.js: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/assets/data/changelog.json: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/assets/js/catalogue-data.js: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/assets/js/commands-data.js: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/assets/js/docs-pages.js: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/assets/js/docs.js: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/assets/js/fr.generated.js: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/assets/js/menus-massunban.js: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/assets/js/menus-society.js: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/assets/js/reports-strings.js: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/assets/js/site-data.js: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/assets/js/tracking-strings.js: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/index.html: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/source/config/config.lua: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/fr.lua: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+demo/public/source/manifest.json: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+locales/fr.lua: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+tests/server/shared_bans.js: Shared bans test: no failure by chance (#125) by jumalley
+
+testserver/checklist.html: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+web/i18n.js: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
 
 
 
