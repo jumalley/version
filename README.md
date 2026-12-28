@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.460-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.461-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -12776,6 +12776,151 @@ web/lang-de.js: Server data: every vehicle, house, trunk, glovebox and stash (#1
 web/lang-es.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
 
 web/lang-pt.js: Server data: every vehicle, house, trunk, glovebox and stash (#113) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.461</strong> – 2026-12-28 00:50</summary>
+
+## Changelog for v1.2.461
+
+changelog.json: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+client/modules/settings/server.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+client/modules/society.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+client/modules/society_employees.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+client/modules/tracking/server_data.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+config/perms.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/assets/data/changelog.json: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/assets/js/docs-pages.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/assets/js/docs.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/assets/js/fr.generated.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/assets/js/lang/de.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/assets/js/lang/es.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/assets/js/lang/pt.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/assets/js/menus-settings.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/assets/js/menus-society.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/assets/js/perms-data.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/assets/js/site-data.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/assets/js/sql-data.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/index.html: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/source/locales/en.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/source/locales/es.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/source/locales/fr.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/source/locales/pt.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/public/source/manifest.json: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/tools/build_i18n.py: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/tools/build_sql.py: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+demo/tools/site_lang.tsv: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+locales/de.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+locales/en.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+locales/es.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+locales/fr.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+locales/pt.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+server/modules/menu_tables.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+server/modules/society.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+server/modules/society_employees.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+server/modules/society_record.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+server/modules/storages.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+server/security/policy.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+server/web/players.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+server/web/roles.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+sql/adminmenu.sql: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+tests/lib/realsql.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+tests/sql/run.sh: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+tests/sql/tracking.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+tests/tracking_menu.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+tests/web_connector.lua: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+web/app.css: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+web/app.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+web/i18n.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+web/index.html: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+web/lang-de.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+web/lang-es.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+web/lang-pt.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
 
 
 
