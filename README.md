@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.473-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.474-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -14671,6 +14671,151 @@ web/lang-de.js: Weekly summary: the week in figures, on Discord, in the menu and
 web/lang-es.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
 
 web/lang-pt.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.474</strong> – 2026-12-28 13:06</summary>
+
+## Changelog for v1.2.474
+
+changelog.json: Reports translated for the player and the staff (#129) by jumalley
+
+client/modules/reports.lua: Reports translated for the player and the staff (#129) by jumalley
+
+client/ui/reports.lua: Reports translated for the player and the staff (#129) by jumalley
+
+config/cfg/server.cfg.example: Reports translated for the player and the staff (#129) by jumalley
+
+config/config.lua: Reports translated for the player and the staff (#129) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/assets/data/changelog.json: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/assets/js/docs-pages.js: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/assets/js/docs.js: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/assets/js/guides.js: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/assets/js/lang/de.js: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/assets/js/lang/es.js: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/assets/js/lang/pt.js: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/assets/js/menus-reports.js: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/assets/js/mock.js: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/assets/js/reports-strings.js: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/assets/js/sql-data.js: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/index.html: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/source/config/cfg/server.cfg.example: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/source/config/config.lua: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/source/locales/en.lua: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/source/locales/es.lua: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/source/locales/fr.lua: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/source/locales/pt.lua: Reports translated for the player and the staff (#129) by jumalley
+
+demo/public/source/manifest.json: Reports translated for the player and the staff (#129) by jumalley
+
+demo/tools/build_i18n.py: Reports translated for the player and the staff (#129) by jumalley
+
+demo/tools/build_sql.py: Reports translated for the player and the staff (#129) by jumalley
+
+demo/tools/site_lang.tsv: Reports translated for the player and the staff (#129) by jumalley
+
+html/reports.css: Reports translated for the player and the staff (#129) by jumalley
+
+html/reports.js: Reports translated for the player and the staff (#129) by jumalley
+
+locales/de.lua: Reports translated for the player and the staff (#129) by jumalley
+
+locales/en.lua: Reports translated for the player and the staff (#129) by jumalley
+
+locales/es.lua: Reports translated for the player and the staff (#129) by jumalley
+
+locales/fr.lua: Reports translated for the player and the staff (#129) by jumalley
+
+locales/pt.lua: Reports translated for the player and the staff (#129) by jumalley
+
+server/modules/diagnostics.lua: Reports translated for the player and the staff (#129) by jumalley
+
+server/modules/menu_tables.lua: Reports translated for the player and the staff (#129) by jumalley
+
+server/modules/report_translate.lua: Reports translated for the player and the staff (#129) by jumalley
+
+server/modules/reports.lua: Reports translated for the player and the staff (#129) by jumalley
+
+server/security/policy.lua: Reports translated for the player and the staff (#129) by jumalley
+
+server/web/players.lua: Reports translated for the player and the staff (#129) by jumalley
+
+shared/settings_schema.lua: Reports translated for the player and the staff (#129) by jumalley
+
+sql/adminmenu.sql: Reports translated for the player and the staff (#129) by jumalley
+
+tests/diag.lua: Reports translated for the player and the staff (#129) by jumalley
+
+tests/lib/webmock.lua: Reports translated for the player and the staff (#129) by jumalley
+
+tests/reports_menu.lua: Reports translated for the player and the staff (#129) by jumalley
+
+tests/sql/report_translate.lua: Reports translated for the player and the staff (#129) by jumalley
+
+tests/sql/run.sh: Reports translated for the player and the staff (#129) by jumalley
+
+tests/staff_tools.lua: Reports translated for the player and the staff (#129) by jumalley
+
+testserver/checklist.html: Reports translated for the player and the staff (#129) by jumalley
+
+web/app.css: Reports translated for the player and the staff (#129) by jumalley
+
+web/app.js: Reports translated for the player and the staff (#129) by jumalley
+
+web/i18n.js: Reports translated for the player and the staff (#129) by jumalley
+
+web/lang-de.js: Reports translated for the player and the staff (#129) by jumalley
+
+web/lang-es.js: Reports translated for the player and the staff (#129) by jumalley
+
+web/lang-pt.js: Reports translated for the player and the staff (#129) by jumalley
 
 
 

@@ -1,5 +1,5 @@
 {
-  "version": "1.2.473",
+  "version": "1.2.474",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,723 +7,715 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
-      "current_size": 42164,
-      "previous_size": 40599,
-      "size_diff": 1565
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "current_size": 43638,
+      "previous_size": 42164,
+      "size_diff": 1474
     },
     {
-      "file": "client/modules/showdata/permissions.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 20185,
-      "previous_size": 19968,
-      "size_diff": 217
+      "file": "client/modules/reports.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 44317,
+      "previous_size": 43348,
+      "size_diff": 969
     },
     {
-      "file": "client/modules/tracking/main.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 6548,
-      "previous_size": 6292,
-      "size_diff": 256
+      "file": "client/ui/reports.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 16203,
+      "previous_size": 16039,
+      "size_diff": 164
     },
     {
-      "file": "client/modules/tracking/weekly.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 5576,
-      "previous_size": 0,
-      "size_diff": 5576
+      "file": "config/cfg/server.cfg.example",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 4814,
+      "previous_size": 4428,
+      "size_diff": 386
     },
     {
       "file": "config/config.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
-      "current_size": 67095,
-      "previous_size": 65914,
-      "size_diff": 1181
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "current_size": 67887,
+      "previous_size": 67095,
+      "size_diff": 792
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 20881,
       "previous_size": 20881,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 35993,
-      "previous_size": 35744,
-      "size_diff": 249
+      "previous_size": 35993,
+      "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 4772,
-      "previous_size": 4657,
-      "size_diff": 115
+      "previous_size": 4772,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
-      "current_size": 67095,
-      "previous_size": 65914,
-      "size_diff": 1181
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "current_size": 67887,
+      "previous_size": 67095,
+      "size_diff": 792
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 20881,
       "previous_size": 20881,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 35993,
-      "previous_size": 35744,
-      "size_diff": 249
+      "previous_size": 35993,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "c56096bd - 🔖 Automatically increment version to v1.2.473",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/c56096bd",
+      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
       "current_size": 4772,
-      "previous_size": 4657,
-      "size_diff": 115
+      "previous_size": 4772,
+      "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 183340,
-      "previous_size": 179789,
-      "size_diff": 3551
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 183972,
+      "previous_size": 183340,
+      "size_diff": 632
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 248449,
-      "previous_size": 247547,
-      "size_diff": 902
+      "commit_info": "6b38f843 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6b38f843",
+      "current_size": 231271,
+      "previous_size": 248449,
+      "size_diff": -17178
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 182834,
-      "previous_size": 180400,
-      "size_diff": 2434
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 186280,
+      "previous_size": 182834,
+      "size_diff": 3446
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 112492,
-      "previous_size": 111744,
-      "size_diff": 748
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 112740,
+      "previous_size": 112492,
+      "size_diff": 248
     },
     {
       "file": "demo/public/assets/js/guides.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 56336,
-      "previous_size": 56252,
-      "size_diff": 84
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 56435,
+      "previous_size": 56336,
+      "size_diff": 99
     },
     {
       "file": "demo/public/assets/js/lang/de.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 333487,
-      "previous_size": 331193,
-      "size_diff": 2294
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 334050,
+      "previous_size": 333487,
+      "size_diff": 563
     },
     {
       "file": "demo/public/assets/js/lang/es.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 334531,
-      "previous_size": 332199,
-      "size_diff": 2332
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 335056,
+      "previous_size": 334531,
+      "size_diff": 525
     },
     {
       "file": "demo/public/assets/js/lang/pt.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 331165,
-      "previous_size": 328808,
-      "size_diff": 2357
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 331695,
+      "previous_size": 331165,
+      "size_diff": 530
     },
     {
-      "file": "demo/public/assets/js/media.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 8258,
-      "previous_size": 8209,
-      "size_diff": 49
+      "file": "demo/public/assets/js/menus-reports.js",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 38515,
+      "previous_size": 37771,
+      "size_diff": 744
     },
     {
-      "file": "demo/public/assets/js/menus-tracking.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 41675,
-      "previous_size": 38472,
-      "size_diff": 3203
+      "file": "demo/public/assets/js/mock.js",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 13149,
+      "previous_size": 12711,
+      "size_diff": 438
     },
     {
-      "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 26033,
-      "previous_size": 25866,
-      "size_diff": 167
-    },
-    {
-      "file": "demo/public/assets/js/site-data.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 54452,
-      "previous_size": 54275,
-      "size_diff": 177
+      "file": "demo/public/assets/js/reports-strings.js",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 10416,
+      "previous_size": 10291,
+      "size_diff": 125
     },
     {
       "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 71606,
-      "previous_size": 71115,
-      "size_diff": 491
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 72396,
+      "previous_size": 71606,
+      "size_diff": 790
     },
     {
       "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 106924,
-      "previous_size": 103934,
-      "size_diff": 2990
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 107324,
+      "previous_size": 106924,
+      "size_diff": 400
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
       "current_size": 23219,
       "previous_size": 23219,
       "size_diff": 0
     },
     {
+      "file": "demo/public/source/config/cfg/server.cfg.example",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 4742,
+      "previous_size": 4367,
+      "size_diff": 375
+    },
+    {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 66113,
-      "previous_size": 64955,
-      "size_diff": 1158
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 66898,
+      "previous_size": 66113,
+      "size_diff": 785
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "e2ca8237 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e2ca8237",
+      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "e2ca8237 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e2ca8237",
+      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "e2ca8237 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e2ca8237",
+      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "e2ca8237 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e2ca8237",
+      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "e2ca8237 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e2ca8237",
+      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "e2ca8237 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e2ca8237",
+      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
       "current_size": 20881,
       "previous_size": 20881,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "e2ca8237 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e2ca8237",
+      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
+      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
       "current_size": 35993,
-      "previous_size": 35744,
-      "size_diff": 249
+      "previous_size": 35993,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "e2ca8237 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e2ca8237",
+      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
+      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
       "current_size": 4727,
-      "previous_size": 4621,
-      "size_diff": 106
+      "previous_size": 4727,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 453760,
-      "previous_size": 451436,
-      "size_diff": 2324
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 454252,
+      "previous_size": 453760,
+      "size_diff": 492
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 470114,
-      "previous_size": 467845,
-      "size_diff": 2269
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 470554,
+      "previous_size": 470114,
+      "size_diff": 440
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 454193,
-      "previous_size": 451809,
-      "size_diff": 2384
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 454639,
+      "previous_size": 454193,
+      "size_diff": 446
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 513424,
-      "previous_size": 511002,
-      "size_diff": 2422
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 513878,
+      "previous_size": 513424,
+      "size_diff": 454
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 449762,
-      "previous_size": 447388,
-      "size_diff": 2374
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 450214,
+      "previous_size": 449762,
+      "size_diff": 452
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
       "current_size": 1722,
       "previous_size": 1722,
       "size_diff": 0
     },
     {
       "file": "demo/tools/build_i18n.py",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 7242,
-      "previous_size": 7234,
-      "size_diff": 8
-    },
-    {
-      "file": "demo/tools/build_sql.py",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 20516,
-      "previous_size": 20375,
-      "size_diff": 141
-    },
-    {
-      "file": "demo/tools/site_lang.tsv",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 385596,
-      "previous_size": 384154,
-      "size_diff": 1442
-    },
-    {
-      "file": "html/ui.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 40795,
-      "previous_size": 40767,
-      "size_diff": 28
-    },
-    {
-      "file": "locales/de.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 461409,
-      "previous_size": 459039,
-      "size_diff": 2370
-    },
-    {
-      "file": "locales/en.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 478138,
-      "previous_size": 475823,
-      "size_diff": 2315
-    },
-    {
-      "file": "locales/es.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 461842,
-      "previous_size": 459412,
-      "size_diff": 2430
-    },
-    {
-      "file": "locales/fr.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 521446,
-      "previous_size": 518978,
-      "size_diff": 2468
-    },
-    {
-      "file": "locales/pt.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 457411,
-      "previous_size": 454991,
-      "size_diff": 2420
-    },
-    {
-      "file": "server/modules/logs/webhooks.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 6842,
-      "previous_size": 6669,
-      "size_diff": 173
-    },
-    {
-      "file": "server/modules/menu_tables.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 36817,
-      "previous_size": 36444,
-      "size_diff": 373
-    },
-    {
-      "file": "server/modules/setup_check.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 13909,
-      "previous_size": 13899,
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 7252,
+      "previous_size": 7242,
       "size_diff": 10
     },
     {
-      "file": "server/modules/weekly.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 16192,
+      "file": "demo/tools/build_sql.py",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 20759,
+      "previous_size": 20516,
+      "size_diff": 243
+    },
+    {
+      "file": "demo/tools/site_lang.tsv",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 386076,
+      "previous_size": 385596,
+      "size_diff": 480
+    },
+    {
+      "file": "html/reports.css",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 17973,
+      "previous_size": 17857,
+      "size_diff": 116
+    },
+    {
+      "file": "html/reports.js",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 36219,
+      "previous_size": 35577,
+      "size_diff": 642
+    },
+    {
+      "file": "locales/de.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 461907,
+      "previous_size": 461409,
+      "size_diff": 498
+    },
+    {
+      "file": "locales/en.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 478584,
+      "previous_size": 478138,
+      "size_diff": 446
+    },
+    {
+      "file": "locales/es.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 462294,
+      "previous_size": 461842,
+      "size_diff": 452
+    },
+    {
+      "file": "locales/fr.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 521906,
+      "previous_size": 521446,
+      "size_diff": 460
+    },
+    {
+      "file": "locales/pt.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 457869,
+      "previous_size": 457411,
+      "size_diff": 458
+    },
+    {
+      "file": "server/modules/diagnostics.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 5481,
+      "previous_size": 5325,
+      "size_diff": 156
+    },
+    {
+      "file": "server/modules/menu_tables.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 37380,
+      "previous_size": 36817,
+      "size_diff": 563
+    },
+    {
+      "file": "server/modules/report_translate.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 12079,
       "previous_size": 0,
-      "size_diff": 16192
+      "size_diff": 12079
+    },
+    {
+      "file": "server/modules/reports.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 58991,
+      "previous_size": 56199,
+      "size_diff": 2792
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 56181,
-      "previous_size": 56014,
-      "size_diff": 167
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 56296,
+      "previous_size": 56181,
+      "size_diff": 115
     },
     {
-      "file": "server/web/roles.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 8714,
-      "previous_size": 8648,
-      "size_diff": 66
-    },
-    {
-      "file": "server/web/tracking.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 24177,
-      "previous_size": 23826,
-      "size_diff": 351
-    },
-    {
-      "file": "shared/alert_kinds.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 4583,
-      "previous_size": 4392,
-      "size_diff": 191
+      "file": "server/web/players.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 40129,
+      "previous_size": 39803,
+      "size_diff": 326
     },
     {
       "file": "shared/settings_schema.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 19782,
-      "previous_size": 19503,
-      "size_diff": 279
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 19855,
+      "previous_size": 19782,
+      "size_diff": 73
     },
     {
       "file": "sql/adminmenu.sql",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 42207,
-      "previous_size": 41906,
-      "size_diff": 301
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 42690,
+      "previous_size": 42207,
+      "size_diff": 483
+    },
+    {
+      "file": "tests/diag.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 2263,
+      "previous_size": 2176,
+      "size_diff": 87
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 27923,
-      "previous_size": 27528,
-      "size_diff": 395
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 27975,
+      "previous_size": 27923,
+      "size_diff": 52
+    },
+    {
+      "file": "tests/reports_menu.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 16925,
+      "previous_size": 16098,
+      "size_diff": 827
+    },
+    {
+      "file": "tests/sql/report_translate.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 9903,
+      "previous_size": 0,
+      "size_diff": 9903
     },
     {
       "file": "tests/sql/run.sh",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 792,
-      "previous_size": 778,
-      "size_diff": 14
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 826,
+      "previous_size": 792,
+      "size_diff": 34
     },
     {
-      "file": "tests/sql/weekly.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 8814,
-      "previous_size": 0,
-      "size_diff": 8814
-    },
-    {
-      "file": "tests/tracking_menu.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 25850,
-      "previous_size": 24480,
-      "size_diff": 1370
-    },
-    {
-      "file": "tests/web_connector.lua",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 37710,
-      "previous_size": 37311,
-      "size_diff": 399
+      "file": "tests/staff_tools.lua",
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 32378,
+      "previous_size": 32208,
+      "size_diff": 170
     },
     {
       "file": "testserver/checklist.html",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 18307,
-      "previous_size": 17865,
-      "size_diff": 442
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 18910,
+      "previous_size": 18307,
+      "size_diff": 603
     },
     {
       "file": "web/app.css",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 58246,
-      "previous_size": 57464,
-      "size_diff": 782
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 58319,
+      "previous_size": 58246,
+      "size_diff": 73
     },
     {
       "file": "web/app.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 307547,
-      "previous_size": 302623,
-      "size_diff": 4924
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 308135,
+      "previous_size": 307547,
+      "size_diff": 588
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 116865,
-      "previous_size": 114654,
-      "size_diff": 2211
-    },
-    {
-      "file": "web/index.html",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 24855,
-      "previous_size": 24428,
-      "size_diff": 427
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 117036,
+      "previous_size": 116865,
+      "size_diff": 171
     },
     {
       "file": "web/lang-de.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 70835,
-      "previous_size": 69511,
-      "size_diff": 1324
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 70952,
+      "previous_size": 70835,
+      "size_diff": 117
     },
     {
       "file": "web/lang-es.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 70507,
-      "previous_size": 69172,
-      "size_diff": 1335
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 70614,
+      "previous_size": 70507,
+      "size_diff": 107
     },
     {
       "file": "web/lang-pt.js",
-      "commit_info": "22ce65f2 - Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/22ce65f2",
-      "current_size": 69465,
-      "previous_size": 68116,
-      "size_diff": 1349
+      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
+      "current_size": 69575,
+      "previous_size": 69465,
+      "size_diff": 110
     }
   ]
 }
