@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.472-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.473-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -14520,6 +14520,157 @@ tests/server/shared_bans.js: Shared bans test: no failure by chance (#125) by ju
 testserver/checklist.html: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
 
 web/i18n.js: French texts reviewed: menu, web panel, site and documentation (#126) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.473</strong> – 2026-12-28 12:56</summary>
+
+## Changelog for v1.2.473
+
+changelog.json: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+client/modules/showdata/permissions.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+client/modules/tracking/main.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+client/modules/tracking/weekly.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+config/config.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+config/perms.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+config/webhooks.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/assets/data/changelog.json: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/assets/js/docs-pages.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/assets/js/docs.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/assets/js/guides.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/assets/js/lang/de.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/assets/js/lang/es.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/assets/js/lang/pt.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/assets/js/media.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/assets/js/perms-data.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/assets/js/site-data.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/assets/js/sql-data.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/index.html: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/source/config/config.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/source/locales/de.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/source/locales/en.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/source/locales/es.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/source/locales/fr.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/source/locales/pt.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/public/source/manifest.json: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/tools/build_i18n.py: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/tools/build_sql.py: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+demo/tools/site_lang.tsv: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+html/ui.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+locales/de.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+locales/en.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+locales/es.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+locales/fr.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+locales/pt.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+server/modules/logs/webhooks.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+server/modules/menu_tables.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+server/modules/setup_check.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+server/modules/weekly.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+server/security/policy.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+server/web/roles.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+server/web/tracking.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+shared/alert_kinds.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+shared/settings_schema.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+sql/adminmenu.sql: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+tests/lib/webmock.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+tests/sql/run.sh: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+tests/sql/weekly.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+tests/tracking_menu.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+tests/web_connector.lua: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+testserver/checklist.html: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+web/app.css: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+web/app.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+web/i18n.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+web/index.html: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+web/lang-de.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+web/lang-es.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
+
+web/lang-pt.js: Weekly summary: the week in figures, on Discord, in the menu and in the panel (#128) by jumalley
 
 
 
