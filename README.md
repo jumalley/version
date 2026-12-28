@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.465-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.466-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -13487,6 +13487,181 @@ web/lang-de.js: Ready-made replies in the language of the player (#118) by jumal
 web/lang-es.js: Ready-made replies in the language of the player (#118) by jumalley
 
 web/lang-pt.js: Ready-made replies in the language of the player (#118) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.466</strong> – 2026-12-28 01:57</summary>
+
+## Changelog for v1.2.466
+
+changelog.json: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+client/modules/jail.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+client/modules/prison.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+client/modules/rulebook.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+client/modules/settings/main.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+client/modules/showdata/manage.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+client/modules/showdata/permissions.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+client/modules/showdata/sanctions.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+client/modules/showdata/scale.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+config/config.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+config/perms.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/data/changelog.json: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/app.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/catalogue-data.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/commands-data.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/docs-pages.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/docs.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/lang/de.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/lang/es.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/lang/pt.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/menus-player.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/menus-rules.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/menus-scale.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/menus-settings.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/perms-data.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/site-data.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/sql-data.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/index.html: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/source/config/config.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/source/locales/en.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/source/locales/es.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/source/locales/fr.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/source/locales/pt.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/public/source/manifest.json: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/tools/build_catalogue.py: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/tools/build_i18n.py: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/tools/build_sql.py: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+demo/tools/site_lang.tsv: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+locales/de.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+locales/en.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+locales/es.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+locales/fr.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+locales/pt.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+server/command_registry.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+server/modules/jail.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+server/modules/player_records.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+server/modules/prison.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+server/modules/queue.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+server/modules/rulebook.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+server/modules/sanction_scale.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+server/modules/sanctions.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+server/security/policy.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+server/web/api.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+server/web/players.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+server/web/roles.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+server/web/tracking.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+shared/settings_schema.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+sql/adminmenu.sql: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+tests/lib/webmock.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+tests/rulebook.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+tests/sanction_scale.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+tests/sanctions.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+tests/web_connector.lua: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+web/app.css: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+web/app.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+web/i18n.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+web/index.html: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+web/lang-de.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+web/lang-es.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
+
+web/lang-pt.js: Rulebook in game, and the rule on each sanction (#119) by jumalley
 
 
 

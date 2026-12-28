@@ -1,5 +1,5 @@
 {
-  "version": "1.2.465",
+  "version": "1.2.466",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,707 +7,827 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
-      "current_size": 30682,
-      "previous_size": 29737,
-      "size_diff": 945
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "current_size": 32218,
+      "previous_size": 30682,
+      "size_diff": 1536
     },
     {
-      "file": "client/modules/report_replies.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 5528,
+      "file": "client/modules/jail.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 16515,
+      "previous_size": 16439,
+      "size_diff": 76
+    },
+    {
+      "file": "client/modules/prison.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 3708,
+      "previous_size": 3646,
+      "size_diff": 62
+    },
+    {
+      "file": "client/modules/rulebook.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 9808,
       "previous_size": 0,
-      "size_diff": 5528
-    },
-    {
-      "file": "client/modules/reports.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 42462,
-      "previous_size": 42085,
-      "size_diff": 377
+      "size_diff": 9808
     },
     {
       "file": "client/modules/settings/main.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 14092,
-      "previous_size": 13743,
-      "size_diff": 349
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 14468,
+      "previous_size": 14092,
+      "size_diff": 376
+    },
+    {
+      "file": "client/modules/showdata/manage.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 25565,
+      "previous_size": 25444,
+      "size_diff": 121
     },
     {
       "file": "client/modules/showdata/permissions.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 18546,
-      "previous_size": 18415,
-      "size_diff": 131
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 18682,
+      "previous_size": 18546,
+      "size_diff": 136
     },
     {
-      "file": "client/ui/reports.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 15532,
-      "previous_size": 15144,
-      "size_diff": 388
+      "file": "client/modules/showdata/sanctions.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 9075,
+      "previous_size": 8977,
+      "size_diff": 98
+    },
+    {
+      "file": "client/modules/showdata/scale.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 7542,
+      "previous_size": 6897,
+      "size_diff": 645
     },
     {
       "file": "config/config.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
-      "current_size": 51123,
-      "previous_size": 45804,
-      "size_diff": 5319
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "current_size": 62677,
+      "previous_size": 51123,
+      "size_diff": 11554
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
-      "current_size": 34506,
-      "previous_size": 34409,
-      "size_diff": 97
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "current_size": 34587,
+      "previous_size": 34506,
+      "size_diff": 81
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
-      "current_size": 51123,
-      "previous_size": 45804,
-      "size_diff": 5319
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "current_size": 62677,
+      "previous_size": 51123,
+      "size_diff": 11554
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
-      "current_size": 34506,
-      "previous_size": 34409,
-      "size_diff": 97
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
+      "current_size": 34587,
+      "previous_size": 34506,
+      "size_diff": 81
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "commit_info": "1d3382ef - 🔖 Automatically increment version to v1.2.466",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/1d3382ef",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 157815,
-      "previous_size": 155722,
-      "size_diff": 2093
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 160883,
+      "previous_size": 157815,
+      "size_diff": 3068
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "ee99653c - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ee99653c",
-      "current_size": 207079,
-      "previous_size": 204616,
-      "size_diff": 2463
+      "commit_info": "ab16826a - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ab16826a",
+      "current_size": 208837,
+      "previous_size": 207079,
+      "size_diff": 1758
+    },
+    {
+      "file": "demo/public/assets/js/app.js",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 91708,
+      "previous_size": 91663,
+      "size_diff": 45
     },
     {
       "file": "demo/public/assets/js/catalogue-data.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 142071,
-      "previous_size": 138261,
-      "size_diff": 3810
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 150110,
+      "previous_size": 142071,
+      "size_diff": 8039
+    },
+    {
+      "file": "demo/public/assets/js/commands-data.js",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 15018,
+      "previous_size": 14738,
+      "size_diff": 280
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 163272,
-      "previous_size": 161841,
-      "size_diff": 1431
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 166293,
+      "previous_size": 163272,
+      "size_diff": 3021
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 104951,
-      "previous_size": 104611,
-      "size_diff": 340
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 105735,
+      "previous_size": 104951,
+      "size_diff": 784
     },
     {
       "file": "demo/public/assets/js/lang/de.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 310954,
-      "previous_size": 309209,
-      "size_diff": 1745
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 313275,
+      "previous_size": 310954,
+      "size_diff": 2321
     },
     {
       "file": "demo/public/assets/js/lang/es.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 312276,
-      "previous_size": 310572,
-      "size_diff": 1704
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 314537,
+      "previous_size": 312276,
+      "size_diff": 2261
     },
     {
       "file": "demo/public/assets/js/lang/pt.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 309210,
-      "previous_size": 307510,
-      "size_diff": 1700
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 311447,
+      "previous_size": 309210,
+      "size_diff": 2237
     },
     {
-      "file": "demo/public/assets/js/menus-reports.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 36745,
-      "previous_size": 31692,
-      "size_diff": 5053
+      "file": "demo/public/assets/js/menus-player.js",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 60929,
+      "previous_size": 60760,
+      "size_diff": 169
+    },
+    {
+      "file": "demo/public/assets/js/menus-rules.js",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 7484,
+      "previous_size": 0,
+      "size_diff": 7484
+    },
+    {
+      "file": "demo/public/assets/js/menus-scale.js",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 6807,
+      "previous_size": 6669,
+      "size_diff": 138
     },
     {
       "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 63009,
-      "previous_size": 62782,
-      "size_diff": 227
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 63220,
+      "previous_size": 63009,
+      "size_diff": 211
     },
     {
       "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 24855,
-      "previous_size": 24766,
-      "size_diff": 89
-    },
-    {
-      "file": "demo/public/assets/js/reports-strings.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 10151,
-      "previous_size": 9650,
-      "size_diff": 501
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 24942,
+      "previous_size": 24855,
+      "size_diff": 87
     },
     {
       "file": "demo/public/assets/js/site-data.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 53124,
-      "previous_size": 53026,
-      "size_diff": 98
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 53192,
+      "previous_size": 53124,
+      "size_diff": 68
+    },
+    {
+      "file": "demo/public/assets/js/sql-data.js",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 65037,
+      "previous_size": 65027,
+      "size_diff": 10
     },
     {
       "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 81411,
-      "previous_size": 79331,
-      "size_diff": 2080
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 84046,
+      "previous_size": 81411,
+      "size_diff": 2635
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 22988,
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 23044,
       "previous_size": 22988,
-      "size_diff": 0
+      "size_diff": 56
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 50328,
-      "previous_size": 45074,
-      "size_diff": 5254
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 61762,
+      "previous_size": 50328,
+      "size_diff": 11434
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
+      "commit_info": "071574a6 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
+      "commit_info": "071574a6 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
+      "commit_info": "071574a6 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
+      "commit_info": "071574a6 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
+      "commit_info": "071574a6 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
+      "commit_info": "071574a6 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
+      "commit_info": "071574a6 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 34506,
-      "previous_size": 34409,
-      "size_diff": 97
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 34587,
+      "previous_size": 34506,
+      "size_diff": 81
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
+      "commit_info": "071574a6 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
+      "commit_info": "071574a6 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/071574a6",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 435813,
-      "previous_size": 434317,
-      "size_diff": 1496
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 438077,
+      "previous_size": 435813,
+      "size_diff": 2264
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 453172,
-      "previous_size": 451729,
-      "size_diff": 1443
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 455332,
+      "previous_size": 453172,
+      "size_diff": 2160
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 436397,
-      "previous_size": 434933,
-      "size_diff": 1464
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 438634,
+      "previous_size": 436397,
+      "size_diff": 2237
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 493630,
-      "previous_size": 492118,
-      "size_diff": 1512
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 495893,
+      "previous_size": 493630,
+      "size_diff": 2263
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 432164,
-      "previous_size": 430710,
-      "size_diff": 1454
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 434401,
+      "previous_size": 432164,
+      "size_diff": 2237
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
       "current_size": 1723,
       "previous_size": 1723,
       "size_diff": 0
     },
     {
       "file": "demo/tools/build_catalogue.py",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 8015,
-      "previous_size": 6934,
-      "size_diff": 1081
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 8905,
+      "previous_size": 8015,
+      "size_diff": 890
     },
     {
       "file": "demo/tools/build_i18n.py",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 7036,
-      "previous_size": 7027,
-      "size_diff": 9
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 7043,
+      "previous_size": 7036,
+      "size_diff": 7
+    },
+    {
+      "file": "demo/tools/build_sql.py",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 19078,
+      "previous_size": 19068,
+      "size_diff": 10
     },
     {
       "file": "demo/tools/site_lang.tsv",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 371791,
-      "previous_size": 371068,
-      "size_diff": 723
-    },
-    {
-      "file": "html/reports.css",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 17857,
-      "previous_size": 16801,
-      "size_diff": 1056
-    },
-    {
-      "file": "html/reports.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 35577,
-      "previous_size": 33700,
-      "size_diff": 1877
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 373310,
+      "previous_size": 371791,
+      "size_diff": 1519
     },
     {
       "file": "locales/de.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 443160,
-      "previous_size": 441640,
-      "size_diff": 1520
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 445465,
+      "previous_size": 443160,
+      "size_diff": 2305
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 460894,
-      "previous_size": 459427,
-      "size_diff": 1467
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 463095,
+      "previous_size": 460894,
+      "size_diff": 2201
     },
     {
       "file": "locales/es.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 443744,
-      "previous_size": 442256,
-      "size_diff": 1488
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 446022,
+      "previous_size": 443744,
+      "size_diff": 2278
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 501350,
-      "previous_size": 499814,
-      "size_diff": 1536
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 503654,
+      "previous_size": 501350,
+      "size_diff": 2304
     },
     {
       "file": "locales/pt.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 439511,
-      "previous_size": 438033,
-      "size_diff": 1478
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 441789,
+      "previous_size": 439511,
+      "size_diff": 2278
     },
     {
-      "file": "server/modules/report_replies.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 7530,
+      "file": "server/command_registry.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 8284,
+      "previous_size": 8250,
+      "size_diff": 34
+    },
+    {
+      "file": "server/modules/jail.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 17259,
+      "previous_size": 17205,
+      "size_diff": 54
+    },
+    {
+      "file": "server/modules/player_records.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 34319,
+      "previous_size": 34288,
+      "size_diff": 31
+    },
+    {
+      "file": "server/modules/prison.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 4051,
+      "previous_size": 3990,
+      "size_diff": 61
+    },
+    {
+      "file": "server/modules/queue.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 13211,
+      "previous_size": 12741,
+      "size_diff": 470
+    },
+    {
+      "file": "server/modules/rulebook.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 12959,
       "previous_size": 0,
-      "size_diff": 7530
+      "size_diff": 12959
     },
     {
-      "file": "server/modules/reports.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 56027,
-      "previous_size": 55567,
-      "size_diff": 460
+      "file": "server/modules/sanction_scale.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 13800,
+      "previous_size": 13226,
+      "size_diff": 574
+    },
+    {
+      "file": "server/modules/sanctions.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 25628,
+      "previous_size": 25366,
+      "size_diff": 262
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 53142,
-      "previous_size": 52805,
-      "size_diff": 337
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 53585,
+      "previous_size": 53142,
+      "size_diff": 443
+    },
+    {
+      "file": "server/web/api.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 14098,
+      "previous_size": 13826,
+      "size_diff": 272
     },
     {
       "file": "server/web/players.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 35576,
-      "previous_size": 34659,
-      "size_diff": 917
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 35670,
+      "previous_size": 35576,
+      "size_diff": 94
     },
     {
       "file": "server/web/roles.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 8317,
-      "previous_size": 8284,
-      "size_diff": 33
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 8345,
+      "previous_size": 8317,
+      "size_diff": 28
     },
     {
-      "file": "shared/reports.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 1600,
-      "previous_size": 888,
-      "size_diff": 712
+      "file": "server/web/tracking.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 20988,
+      "previous_size": 19052,
+      "size_diff": 1936
     },
     {
       "file": "shared/settings_schema.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 18549,
-      "previous_size": 18436,
-      "size_diff": 113
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 18799,
+      "previous_size": 18549,
+      "size_diff": 250
+    },
+    {
+      "file": "sql/adminmenu.sql",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 38384,
+      "previous_size": 38374,
+      "size_diff": 10
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 23635,
-      "previous_size": 23508,
-      "size_diff": 127
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 23882,
+      "previous_size": 23635,
+      "size_diff": 247
     },
     {
-      "file": "tests/reports_menu.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 15450,
-      "previous_size": 13307,
-      "size_diff": 2143
+      "file": "tests/rulebook.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 9300,
+      "previous_size": 0,
+      "size_diff": 9300
     },
     {
-      "file": "tests/staff_tools.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 31794,
-      "previous_size": 29677,
-      "size_diff": 2117
+      "file": "tests/sanction_scale.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 11170,
+      "previous_size": 9440,
+      "size_diff": 1730
+    },
+    {
+      "file": "tests/sanctions.lua",
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 13836,
+      "previous_size": 13708,
+      "size_diff": 128
     },
     {
       "file": "tests/web_connector.lua",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 31795,
-      "previous_size": 31082,
-      "size_diff": 713
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 33783,
+      "previous_size": 31795,
+      "size_diff": 1988
     },
     {
       "file": "web/app.css",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 54089,
-      "previous_size": 53404,
-      "size_diff": 685
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 54777,
+      "previous_size": 54089,
+      "size_diff": 688
     },
     {
       "file": "web/app.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 272015,
-      "previous_size": 268356,
-      "size_diff": 3659
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 277334,
+      "previous_size": 272015,
+      "size_diff": 5319
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 103548,
-      "previous_size": 102224,
-      "size_diff": 1324
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 105110,
+      "previous_size": 103548,
+      "size_diff": 1562
     },
     {
       "file": "web/index.html",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 22706,
-      "previous_size": 22391,
-      "size_diff": 315
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 22805,
+      "previous_size": 22706,
+      "size_diff": 99
     },
     {
       "file": "web/lang-de.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 63360,
-      "previous_size": 62621,
-      "size_diff": 739
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 64300,
+      "previous_size": 63360,
+      "size_diff": 940
     },
     {
       "file": "web/lang-es.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 63049,
-      "previous_size": 62311,
-      "size_diff": 738
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 63941,
+      "previous_size": 63049,
+      "size_diff": 892
     },
     {
       "file": "web/lang-pt.js",
-      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
-      "current_size": 62099,
-      "previous_size": 61378,
-      "size_diff": 721
+      "commit_info": "12244006 - Rulebook in game, and the rule on each sanction (#119)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/12244006",
+      "current_size": 62984,
+      "previous_size": 62099,
+      "size_diff": 885
     }
   ]
 }
