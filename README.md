@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.475-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.476-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -14981,6 +14981,177 @@ web/lang-de.js: Applications: whitelist and staff forms, votes, answers (#130) b
 web/lang-es.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
 
 web/lang-pt.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.476</strong> – 2026-12-28 13:38</summary>
+
+## Changelog for v1.2.476
+
+changelog.json: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+client/modules/character_saves.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+client/modules/events.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+client/modules/events_staff.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+client/modules/option_names.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+config/config.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+config/options.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+config/perms.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/data/changelog.json: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/commands-data.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/docs-pages.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/docs.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/events-data.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/fr.generated.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/lang/de.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/lang/es.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/lang/pt.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/media.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/menus-core.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/menus-events.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/perms-data.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/site-data.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/sql-data.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/index.html: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/source/config/config.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/source/locales/en.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/source/locales/es.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/source/locales/fr.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/source/locales/pt.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/public/source/manifest.json: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/server.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/tools/build_i18n.py: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/tools/build_sql.py: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+demo/tools/site_lang.tsv: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+locales/de.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+locales/en.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+locales/es.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+locales/fr.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+locales/pt.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+server/command_registry.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+server/modules/applications.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+server/modules/character_saves.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+server/modules/events.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+server/modules/menu_tables.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+server/modules/refunds.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+server/modules/save_players.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+server/modules/staff_inventory.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+server/security/policy.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+server/web/events.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+server/web/roles.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+shared/texts.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+sql/adminmenu.sql: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+tests/events_menu.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+tests/lib/webmock.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+tests/server/demo_people.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+tests/server/e2e.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+tests/sql/applications.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+tests/sql/events.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+tests/sql/run.sh: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+tests/web_connector.lua: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+testserver/checklist.html: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+web/app.css: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+web/app.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+web/i18n.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+web/index.html: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+web/lang-de.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+web/lang-es.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+web/lang-pt.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
 
 
 

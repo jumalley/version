@@ -1,5 +1,5 @@
 {
-  "version": "1.2.475",
+  "version": "1.2.476",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,787 +7,803 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
-      "current_size": 45210,
-      "previous_size": 43638,
-      "size_diff": 1572
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "current_size": 46590,
+      "previous_size": 45210,
+      "size_diff": 1380
     },
     {
-      "file": "client/modules/applications.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 2754,
+      "file": "client/modules/character_saves.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 8737,
+      "previous_size": 8696,
+      "size_diff": 41
+    },
+    {
+      "file": "client/modules/events.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 7496,
       "previous_size": 0,
-      "size_diff": 2754
+      "size_diff": 7496
     },
     {
-      "file": "client/modules/tracking/applications.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 12497,
+      "file": "client/modules/events_staff.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 11487,
       "previous_size": 0,
-      "size_diff": 12497
+      "size_diff": 11487
     },
     {
-      "file": "client/modules/tracking/main.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 6864,
-      "previous_size": 6548,
-      "size_diff": 316
+      "file": "client/modules/option_names.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 8970,
+      "previous_size": 8843,
+      "size_diff": 127
     },
     {
       "file": "config/config.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
-      "current_size": 75778,
-      "previous_size": 67887,
-      "size_diff": 7891
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "current_size": 78737,
+      "previous_size": 75778,
+      "size_diff": 2959
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
-      "current_size": 20881,
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "current_size": 21271,
       "previous_size": 20881,
-      "size_diff": 0
+      "size_diff": 390
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
-      "current_size": 36304,
-      "previous_size": 35993,
-      "size_diff": 311
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "current_size": 36514,
+      "previous_size": 36304,
+      "size_diff": 210
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 4772,
       "previous_size": 4772,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
-      "current_size": 75778,
-      "previous_size": 67887,
-      "size_diff": 7891
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "current_size": 78737,
+      "previous_size": 75778,
+      "size_diff": 2959
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
-      "current_size": 20881,
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "current_size": 21271,
       "previous_size": 20881,
-      "size_diff": 0
+      "size_diff": 390
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
-      "current_size": 36304,
-      "previous_size": 35993,
-      "size_diff": 311
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "current_size": 36514,
+      "previous_size": 36304,
+      "size_diff": 210
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
       "current_size": 4772,
       "previous_size": 4772,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 192651,
-      "previous_size": 183972,
-      "size_diff": 8679
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 197135,
+      "previous_size": 192651,
+      "size_diff": 4484
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "a6eb68d0 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/a6eb68d0",
-      "current_size": 234161,
-      "previous_size": 231271,
-      "size_diff": 2890
-    },
-    {
-      "file": "demo/public/assets/js/apply-data.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 11003,
-      "previous_size": 0,
-      "size_diff": 11003
+      "commit_info": "bf027dce - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/bf027dce",
+      "current_size": 237281,
+      "previous_size": 234161,
+      "size_diff": 3120
     },
     {
       "file": "demo/public/assets/js/commands-data.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 15736,
-      "previous_size": 15394,
-      "size_diff": 342
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 16031,
+      "previous_size": 15736,
+      "size_diff": 295
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 190749,
-      "previous_size": 186280,
-      "size_diff": 4469
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 195391,
+      "previous_size": 190749,
+      "size_diff": 4642
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 113603,
-      "previous_size": 112740,
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 114466,
+      "previous_size": 113603,
       "size_diff": 863
     },
     {
+      "file": "demo/public/assets/js/events-data.js",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 2078,
+      "previous_size": 0,
+      "size_diff": 2078
+    },
+    {
+      "file": "demo/public/assets/js/fr.generated.js",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 57403,
+      "previous_size": 57206,
+      "size_diff": 197
+    },
+    {
       "file": "demo/public/assets/js/lang/de.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 339579,
-      "previous_size": 334050,
-      "size_diff": 5529
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 347863,
+      "previous_size": 339579,
+      "size_diff": 8284
     },
     {
       "file": "demo/public/assets/js/lang/es.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 340636,
-      "previous_size": 335056,
-      "size_diff": 5580
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 348778,
+      "previous_size": 340636,
+      "size_diff": 8142
     },
     {
       "file": "demo/public/assets/js/lang/pt.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 337211,
-      "previous_size": 331695,
-      "size_diff": 5516
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 345399,
+      "previous_size": 337211,
+      "size_diff": 8188
     },
     {
       "file": "demo/public/assets/js/media.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 8313,
-      "previous_size": 8258,
-      "size_diff": 55
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 8353,
+      "previous_size": 8313,
+      "size_diff": 40
     },
     {
-      "file": "demo/public/assets/js/menus-applications.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 10272,
+      "file": "demo/public/assets/js/menus-core.js",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 42200,
+      "previous_size": 42022,
+      "size_diff": 178
+    },
+    {
+      "file": "demo/public/assets/js/menus-events.js",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 12727,
       "previous_size": 0,
-      "size_diff": 10272
-    },
-    {
-      "file": "demo/public/assets/js/menus-tracking.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 41764,
-      "previous_size": 41675,
-      "size_diff": 89
+      "size_diff": 12727
     },
     {
       "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 26322,
-      "previous_size": 26033,
-      "size_diff": 289
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 26497,
+      "previous_size": 26322,
+      "size_diff": 175
     },
     {
       "file": "demo/public/assets/js/site-data.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 54770,
-      "previous_size": 54452,
-      "size_diff": 318
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 55034,
+      "previous_size": 54770,
+      "size_diff": 264
     },
     {
       "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 74703,
-      "previous_size": 72396,
-      "size_diff": 2307
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 76056,
+      "previous_size": 74703,
+      "size_diff": 1353
     },
     {
       "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 114363,
-      "previous_size": 107324,
-      "size_diff": 7039
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 124903,
+      "previous_size": 114363,
+      "size_diff": 10540
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 23337,
-      "previous_size": 23219,
-      "size_diff": 118
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 23450,
+      "previous_size": 23337,
+      "size_diff": 113
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 74724,
-      "previous_size": 66898,
-      "size_diff": 7826
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 77655,
+      "previous_size": 74724,
+      "size_diff": 2931
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
+      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
+      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
+      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
+      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
+      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
-      "current_size": 20881,
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 21271,
       "previous_size": 20881,
-      "size_diff": 0
+      "size_diff": 390
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
+      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 36304,
-      "previous_size": 35993,
-      "size_diff": 311
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 36514,
+      "previous_size": 36304,
+      "size_diff": 210
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
+      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
+      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
       "current_size": 4727,
       "previous_size": 4727,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 458979,
-      "previous_size": 454252,
-      "size_diff": 4727
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 465766,
+      "previous_size": 458979,
+      "size_diff": 6787
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 475039,
-      "previous_size": 470554,
-      "size_diff": 4485
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 481444,
+      "previous_size": 475039,
+      "size_diff": 6405
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 459426,
-      "previous_size": 454639,
-      "size_diff": 4787
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 466121,
+      "previous_size": 459426,
+      "size_diff": 6695
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 518825,
-      "previous_size": 513878,
-      "size_diff": 4947
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 525841,
+      "previous_size": 518825,
+      "size_diff": 7016
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 454941,
-      "previous_size": 450214,
-      "size_diff": 4727
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 461674,
+      "previous_size": 454941,
+      "size_diff": 6733
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
       "current_size": 1723,
-      "previous_size": 1722,
-      "size_diff": 1
+      "previous_size": 1723,
+      "size_diff": 0
     },
     {
       "file": "demo/server.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 18607,
-      "previous_size": 18505,
-      "size_diff": 102
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 18713,
+      "previous_size": 18607,
+      "size_diff": 106
     },
     {
       "file": "demo/tools/build_i18n.py",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 7265,
-      "previous_size": 7252,
-      "size_diff": 13
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 7283,
+      "previous_size": 7265,
+      "size_diff": 18
     },
     {
       "file": "demo/tools/build_sql.py",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 21104,
-      "previous_size": 20759,
-      "size_diff": 345
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 21381,
+      "previous_size": 21104,
+      "size_diff": 277
     },
     {
       "file": "demo/tools/site_lang.tsv",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 388491,
-      "previous_size": 386076,
-      "size_diff": 2415
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 390772,
+      "previous_size": 388491,
+      "size_diff": 2281
     },
     {
       "file": "locales/de.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 466724,
-      "previous_size": 461907,
-      "size_diff": 4817
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 473623,
+      "previous_size": 466724,
+      "size_diff": 6899
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 483159,
-      "previous_size": 478584,
-      "size_diff": 4575
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 489676,
+      "previous_size": 483159,
+      "size_diff": 6517
     },
     {
       "file": "locales/es.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 467171,
-      "previous_size": 462294,
-      "size_diff": 4877
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 473978,
+      "previous_size": 467171,
+      "size_diff": 6807
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 526943,
-      "previous_size": 521906,
-      "size_diff": 5037
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 534071,
+      "previous_size": 526943,
+      "size_diff": 7128
     },
     {
       "file": "locales/pt.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 462686,
-      "previous_size": 457869,
-      "size_diff": 4817
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 469531,
+      "previous_size": 462686,
+      "size_diff": 6845
+    },
+    {
+      "file": "server/command_registry.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 8352,
+      "previous_size": 8284,
+      "size_diff": 68
     },
     {
       "file": "server/modules/applications.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 25612,
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 24471,
+      "previous_size": 25612,
+      "size_diff": -1141
+    },
+    {
+      "file": "server/modules/character_saves.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 26646,
+      "previous_size": 26521,
+      "size_diff": 125
+    },
+    {
+      "file": "server/modules/events.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 34831,
       "previous_size": 0,
-      "size_diff": 25612
+      "size_diff": 34831
     },
     {
       "file": "server/modules/menu_tables.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 39094,
-      "previous_size": 37380,
-      "size_diff": 1714
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 40017,
+      "previous_size": 39094,
+      "size_diff": 923
     },
     {
-      "file": "server/modules/overview.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 3576,
-      "previous_size": 3388,
-      "size_diff": 188
+      "file": "server/modules/refunds.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 16724,
+      "previous_size": 16382,
+      "size_diff": 342
     },
     {
-      "file": "server/modules/whitelist.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 8755,
-      "previous_size": 8453,
-      "size_diff": 302
+      "file": "server/modules/save_players.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 2214,
+      "previous_size": 1818,
+      "size_diff": 396
+    },
+    {
+      "file": "server/modules/staff_inventory.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 48262,
+      "previous_size": 47883,
+      "size_diff": 379
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 57136,
-      "previous_size": 56296,
-      "size_diff": 840
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 57802,
+      "previous_size": 57136,
+      "size_diff": 666
     },
     {
-      "file": "server/web/applications.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 3408,
+      "file": "server/web/events.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 2439,
       "previous_size": 0,
-      "size_diff": 3408
+      "size_diff": 2439
     },
     {
       "file": "server/web/roles.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 8830,
-      "previous_size": 8714,
-      "size_diff": 116
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 8883,
+      "previous_size": 8830,
+      "size_diff": 53
     },
     {
-      "file": "shared/alert_kinds.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 4765,
-      "previous_size": 4583,
-      "size_diff": 182
+      "file": "shared/texts.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 1892,
+      "previous_size": 0,
+      "size_diff": 1892
     },
     {
       "file": "sql/adminmenu.sql",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 43993,
-      "previous_size": 42690,
-      "size_diff": 1303
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 44723,
+      "previous_size": 43993,
+      "size_diff": 730
     },
     {
-      "file": "tests/applications_page.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 2031,
+      "file": "tests/events_menu.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 8781,
       "previous_size": 0,
-      "size_diff": 2031
-    },
-    {
-      "file": "tests/apply_menu.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 2586,
-      "previous_size": 0,
-      "size_diff": 2586
+      "size_diff": 8781
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 28900,
-      "previous_size": 27975,
-      "size_diff": 925
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 29284,
+      "previous_size": 28900,
+      "size_diff": 384
     },
     {
-      "file": "tests/server/docs.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 3002,
-      "previous_size": 2723,
-      "size_diff": 279
+      "file": "tests/server/demo_people.js",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 9745,
+      "previous_size": 9705,
+      "size_diff": 40
     },
     {
       "file": "tests/server/e2e.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 26440,
-      "previous_size": 25700,
-      "size_diff": 740
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 26928,
+      "previous_size": 26440,
+      "size_diff": 488
     },
     {
       "file": "tests/sql/applications.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 11912,
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 11948,
+      "previous_size": 11912,
+      "size_diff": 36
+    },
+    {
+      "file": "tests/sql/events.lua",
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 17623,
       "previous_size": 0,
-      "size_diff": 11912
+      "size_diff": 17623
     },
     {
       "file": "tests/sql/run.sh",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 852,
-      "previous_size": 826,
-      "size_diff": 26
-    },
-    {
-      "file": "tests/staff_tools.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 32401,
-      "previous_size": 32378,
-      "size_diff": 23
-    },
-    {
-      "file": "tests/tracking_menu.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 28514,
-      "previous_size": 25850,
-      "size_diff": 2664
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 866,
+      "previous_size": 852,
+      "size_diff": 14
     },
     {
       "file": "tests/web_connector.lua",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 38748,
-      "previous_size": 37710,
-      "size_diff": 1038
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 39939,
+      "previous_size": 38748,
+      "size_diff": 1191
     },
     {
       "file": "testserver/checklist.html",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 19574,
-      "previous_size": 18910,
-      "size_diff": 664
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 20501,
+      "previous_size": 19574,
+      "size_diff": 927
     },
     {
       "file": "web/app.css",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 60852,
-      "previous_size": 58319,
-      "size_diff": 2533
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 61486,
+      "previous_size": 60852,
+      "size_diff": 634
     },
     {
       "file": "web/app.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 320788,
-      "previous_size": 308135,
-      "size_diff": 12653
-    },
-    {
-      "file": "web/apply.html",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 548,
-      "previous_size": 0,
-      "size_diff": 548
-    },
-    {
-      "file": "web/apply.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 9110,
-      "previous_size": 0,
-      "size_diff": 9110
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 330839,
+      "previous_size": 320788,
+      "size_diff": 10051
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 124323,
-      "previous_size": 117036,
-      "size_diff": 7287
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 129889,
+      "previous_size": 124323,
+      "size_diff": 5566
     },
     {
       "file": "web/index.html",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 25543,
-      "previous_size": 24855,
-      "size_diff": 688
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 26035,
+      "previous_size": 25543,
+      "size_diff": 492
     },
     {
       "file": "web/lang-de.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 75309,
-      "previous_size": 70952,
-      "size_diff": 4357
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 78603,
+      "previous_size": 75309,
+      "size_diff": 3294
     },
     {
       "file": "web/lang-es.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 75051,
-      "previous_size": 70614,
-      "size_diff": 4437
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 78287,
+      "previous_size": 75051,
+      "size_diff": 3236
     },
     {
       "file": "web/lang-pt.js",
-      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
-      "current_size": 73977,
-      "previous_size": 69575,
-      "size_diff": 4402
+      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "current_size": 77259,
+      "previous_size": 73977,
+      "size_diff": 3282
     }
   ]
 }
