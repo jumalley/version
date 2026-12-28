@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.469-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.470-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -14139,6 +14139,161 @@ web/lang-de.js: Lift several bans together, and block the reports of a player (#
 web/lang-es.js: Lift several bans together, and block the reports of a player (#122) by jumalley
 
 web/lang-pt.js: Lift several bans together, and block the reports of a player (#122) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.470</strong> – 2026-12-28 02:50</summary>
+
+## Changelog for v1.2.470
+
+changelog.json: Give to several players, clean an area, staff absences (#123) by jumalley
+
+client/modules/absences.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+client/modules/clean_area.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+client/modules/give_many.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+client/modules/option_names.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+client/modules/settings/main.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+client/modules/settings/staff_stats.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+client/modules/showdata/permissions.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+config/options.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+config/perms.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/data/changelog.json: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/docs-pages.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/docs.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/fr.generated.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/lang/de.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/lang/es.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/lang/pt.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/menus-core.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/menus-massunban.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/menus-settings.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/menus-world.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/perms-data.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/site-data.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/sql-data.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/index.html: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/source/locales/en.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/source/locales/es.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/source/locales/fr.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/source/locales/pt.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/public/source/manifest.json: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/tools/build_i18n.py: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/tools/build_sql.py: Give to several players, clean an area, staff absences (#123) by jumalley
+
+demo/tools/site_lang.tsv: Give to several players, clean an area, staff absences (#123) by jumalley
+
+locales/de.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+locales/en.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+locales/es.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+locales/fr.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+locales/pt.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+server/modules/absences.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+server/modules/clean_area.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+server/modules/give_many.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+server/modules/menu_tables.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+server/modules/staff_stats.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+server/security/policy.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+server/web/players.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+server/web/roles.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+sql/adminmenu.sql: Give to several players, clean an area, staff absences (#123) by jumalley
+
+tests/give_clean.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+tests/lib/webmock.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+tests/sql/absences.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+tests/sql/run.sh: Give to several players, clean an area, staff absences (#123) by jumalley
+
+tests/web_connector.lua: Give to several players, clean an area, staff absences (#123) by jumalley
+
+web/app.css: Give to several players, clean an area, staff absences (#123) by jumalley
+
+web/app.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+web/i18n.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+web/index.html: Give to several players, clean an area, staff absences (#123) by jumalley
+
+web/lang-de.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+web/lang-es.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+web/lang-pt.js: Give to several players, clean an area, staff absences (#123) by jumalley
 
 
 
