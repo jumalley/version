@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.470-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.471-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -14294,6 +14294,157 @@ web/lang-de.js: Give to several players, clean an area, staff absences (#123) by
 web/lang-es.js: Give to several players, clean an area, staff absences (#123) by jumalley
 
 web/lang-pt.js: Give to several players, clean an area, staff absences (#123) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.471</strong> – 2026-12-28 03:00</summary>
+
+## Changelog for v1.2.471
+
+changelog.json: Staff chat in the menu and the web panel (#124) by jumalley
+
+client/modules/alerts.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+client/modules/main.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+client/modules/showdata/permissions.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+client/modules/staff_chat.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+config/config.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+config/perms.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/data/changelog.json: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/app.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/commands-data.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/docs-pages.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/docs.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/fr.generated.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/lang/de.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/lang/es.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/lang/pt.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/menus-core.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/menus-massunban.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/perms-data.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/site-data.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/sql-data.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/index.html: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/source/config/config.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/source/locales/en.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/source/locales/es.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/source/locales/fr.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/source/locales/pt.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/public/source/manifest.json: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/tools/build_i18n.py: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/tools/build_sql.py: Staff chat in the menu and the web panel (#124) by jumalley
+
+demo/tools/site_lang.tsv: Staff chat in the menu and the web panel (#124) by jumalley
+
+html/ui.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+locales/de.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+locales/en.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+locales/es.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+locales/fr.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+locales/pt.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+server/modules/menu_tables.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+server/modules/staff_chat.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+server/security/policy.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+server/web/players.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+server/web/push.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+server/web/roles.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+shared/alert_kinds.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+shared/settings_schema.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+sql/adminmenu.sql: Staff chat in the menu and the web panel (#124) by jumalley
+
+tests/lib/webmock.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+tests/sql/run.sh: Staff chat in the menu and the web panel (#124) by jumalley
+
+tests/sql/staff_chat.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+tests/web_connector.lua: Staff chat in the menu and the web panel (#124) by jumalley
+
+testserver/checklist.html: Staff chat in the menu and the web panel (#124) by jumalley
+
+web/app.css: Staff chat in the menu and the web panel (#124) by jumalley
+
+web/app.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+web/i18n.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+web/index.html: Staff chat in the menu and the web panel (#124) by jumalley
+
+web/lang-de.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+web/lang-es.js: Staff chat in the menu and the web panel (#124) by jumalley
+
+web/lang-pt.js: Staff chat in the menu and the web panel (#124) by jumalley
 
 
 
