@@ -1,5 +1,5 @@
 {
-  "version": "1.2.464",
+  "version": "1.2.465",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,707 +7,707 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
-      "current_size": 29737,
-      "previous_size": 28504,
-      "size_diff": 1233
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "current_size": 30682,
+      "previous_size": 29737,
+      "size_diff": 945
     },
     {
-      "file": "client/modules/character_saves.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 8696,
+      "file": "client/modules/report_replies.lua",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 5528,
       "previous_size": 0,
-      "size_diff": 8696
+      "size_diff": 5528
     },
     {
-      "file": "client/modules/offline_profile.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 10454,
-      "previous_size": 10414,
-      "size_diff": 40
+      "file": "client/modules/reports.lua",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 42462,
+      "previous_size": 42085,
+      "size_diff": 377
     },
     {
-      "file": "client/modules/showdata/main.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 13836,
-      "previous_size": 13762,
-      "size_diff": 74
+      "file": "client/modules/settings/main.lua",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 14092,
+      "previous_size": 13743,
+      "size_diff": 349
     },
     {
       "file": "client/modules/showdata/permissions.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 18415,
-      "previous_size": 18166,
-      "size_diff": 249
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 18546,
+      "previous_size": 18415,
+      "size_diff": 131
+    },
+    {
+      "file": "client/ui/reports.lua",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 15532,
+      "previous_size": 15144,
+      "size_diff": 388
     },
     {
       "file": "config/config.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
-      "current_size": 45804,
-      "previous_size": 45152,
-      "size_diff": 652
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "current_size": 51123,
+      "previous_size": 45804,
+      "size_diff": 5319
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
-      "current_size": 34409,
-      "previous_size": 34179,
-      "size_diff": 230
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "current_size": 34506,
+      "previous_size": 34409,
+      "size_diff": 97
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
-      "current_size": 45804,
-      "previous_size": 45152,
-      "size_diff": 652
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "current_size": 51123,
+      "previous_size": 45804,
+      "size_diff": 5319
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
-      "current_size": 34409,
-      "previous_size": 34179,
-      "size_diff": 230
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
+      "current_size": 34506,
+      "previous_size": 34409,
+      "size_diff": 97
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "fbc67ac0 - 🔖 Automatically increment version to v1.2.464",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fbc67ac0",
+      "commit_info": "e05de442 - 🔖 Automatically increment version to v1.2.465",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/e05de442",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 155722,
-      "previous_size": 150947,
-      "size_diff": 4775
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 157815,
+      "previous_size": 155722,
+      "size_diff": 2093
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "f7326450 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/f7326450",
-      "current_size": 204616,
-      "previous_size": 221050,
-      "size_diff": -16434
+      "commit_info": "ee99653c - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/ee99653c",
+      "current_size": 207079,
+      "previous_size": 204616,
+      "size_diff": 2463
+    },
+    {
+      "file": "demo/public/assets/js/catalogue-data.js",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 142071,
+      "previous_size": 138261,
+      "size_diff": 3810
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 161841,
-      "previous_size": 158492,
-      "size_diff": 3349
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 163272,
+      "previous_size": 161841,
+      "size_diff": 1431
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 104611,
-      "previous_size": 103891,
-      "size_diff": 720
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 104951,
+      "previous_size": 104611,
+      "size_diff": 340
     },
     {
       "file": "demo/public/assets/js/lang/de.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 309209,
-      "previous_size": 304642,
-      "size_diff": 4567
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 310954,
+      "previous_size": 309209,
+      "size_diff": 1745
     },
     {
       "file": "demo/public/assets/js/lang/es.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 310572,
-      "previous_size": 306150,
-      "size_diff": 4422
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 312276,
+      "previous_size": 310572,
+      "size_diff": 1704
     },
     {
       "file": "demo/public/assets/js/lang/pt.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 307510,
-      "previous_size": 303151,
-      "size_diff": 4359
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 309210,
+      "previous_size": 307510,
+      "size_diff": 1700
     },
     {
-      "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 60760,
-      "previous_size": 60698,
-      "size_diff": 62
+      "file": "demo/public/assets/js/menus-reports.js",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 36745,
+      "previous_size": 31692,
+      "size_diff": 5053
     },
     {
-      "file": "demo/public/assets/js/menus-saves.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 8435,
-      "previous_size": 0,
-      "size_diff": 8435
+      "file": "demo/public/assets/js/menus-settings.js",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 63009,
+      "previous_size": 62782,
+      "size_diff": 227
     },
     {
       "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 24766,
-      "previous_size": 24594,
-      "size_diff": 172
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 24855,
+      "previous_size": 24766,
+      "size_diff": 89
+    },
+    {
+      "file": "demo/public/assets/js/reports-strings.js",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 10151,
+      "previous_size": 9650,
+      "size_diff": 501
     },
     {
       "file": "demo/public/assets/js/site-data.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 53026,
-      "previous_size": 52692,
-      "size_diff": 334
-    },
-    {
-      "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 65027,
-      "previous_size": 63940,
-      "size_diff": 1087
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 53124,
+      "previous_size": 53026,
+      "size_diff": 98
     },
     {
       "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 79331,
-      "previous_size": 73556,
-      "size_diff": 5775
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 81411,
+      "previous_size": 79331,
+      "size_diff": 2080
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
       "current_size": 22988,
-      "previous_size": 22932,
-      "size_diff": 56
+      "previous_size": 22988,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 45074,
-      "previous_size": 44431,
-      "size_diff": 643
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 50328,
+      "previous_size": 45074,
+      "size_diff": 5254
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "3f06a9b1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3f06a9b1",
+      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "3f06a9b1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3f06a9b1",
+      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "3f06a9b1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3f06a9b1",
+      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "3f06a9b1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3f06a9b1",
+      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "3f06a9b1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3f06a9b1",
+      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "3f06a9b1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3f06a9b1",
+      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "3f06a9b1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3f06a9b1",
+      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 34409,
-      "previous_size": 34179,
-      "size_diff": 230
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 34506,
+      "previous_size": 34409,
+      "size_diff": 97
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "3f06a9b1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3f06a9b1",
+      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "3f06a9b1 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3f06a9b1",
+      "commit_info": "b5c8170f - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b5c8170f",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 434317,
-      "previous_size": 430043,
-      "size_diff": 4274
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 435813,
+      "previous_size": 434317,
+      "size_diff": 1496
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 451729,
-      "previous_size": 447700,
-      "size_diff": 4029
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 453172,
+      "previous_size": 451729,
+      "size_diff": 1443
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 434933,
-      "previous_size": 430766,
-      "size_diff": 4167
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 436397,
+      "previous_size": 434933,
+      "size_diff": 1464
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 492118,
-      "previous_size": 487726,
-      "size_diff": 4392
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 493630,
+      "previous_size": 492118,
+      "size_diff": 1512
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 430710,
-      "previous_size": 426590,
-      "size_diff": 4120
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 432164,
+      "previous_size": 430710,
+      "size_diff": 1454
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
       "current_size": 1723,
       "previous_size": 1723,
       "size_diff": 0
     },
     {
-      "file": "demo/tools/build_i18n.py",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 7027,
-      "previous_size": 7020,
-      "size_diff": 7
+      "file": "demo/tools/build_catalogue.py",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 8015,
+      "previous_size": 6934,
+      "size_diff": 1081
     },
     {
-      "file": "demo/tools/build_sql.py",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 19068,
-      "previous_size": 18798,
-      "size_diff": 270
+      "file": "demo/tools/build_i18n.py",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 7036,
+      "previous_size": 7027,
+      "size_diff": 9
     },
     {
       "file": "demo/tools/site_lang.tsv",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 371068,
-      "previous_size": 369306,
-      "size_diff": 1762
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 371791,
+      "previous_size": 371068,
+      "size_diff": 723
+    },
+    {
+      "file": "html/reports.css",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 17857,
+      "previous_size": 16801,
+      "size_diff": 1056
+    },
+    {
+      "file": "html/reports.js",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 35577,
+      "previous_size": 33700,
+      "size_diff": 1877
     },
     {
       "file": "locales/de.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 441640,
-      "previous_size": 437299,
-      "size_diff": 4341
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 443160,
+      "previous_size": 441640,
+      "size_diff": 1520
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 459427,
-      "previous_size": 455331,
-      "size_diff": 4096
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 460894,
+      "previous_size": 459427,
+      "size_diff": 1467
     },
     {
       "file": "locales/es.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 442256,
-      "previous_size": 438022,
-      "size_diff": 4234
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 443744,
+      "previous_size": 442256,
+      "size_diff": 1488
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 499814,
-      "previous_size": 495355,
-      "size_diff": 4459
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 501350,
+      "previous_size": 499814,
+      "size_diff": 1536
     },
     {
       "file": "locales/pt.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 438033,
-      "previous_size": 433846,
-      "size_diff": 4187
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 439511,
+      "previous_size": 438033,
+      "size_diff": 1478
     },
     {
-      "file": "server/modules/character_saves.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 26521,
+      "file": "server/modules/report_replies.lua",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 7530,
       "previous_size": 0,
-      "size_diff": 26521
+      "size_diff": 7530
     },
     {
-      "file": "server/modules/inventory.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 20995,
-      "previous_size": 20931,
-      "size_diff": 64
-    },
-    {
-      "file": "server/modules/menu_tables.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 32079,
-      "previous_size": 31338,
-      "size_diff": 741
-    },
-    {
-      "file": "server/modules/player_records.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 34288,
-      "previous_size": 28033,
-      "size_diff": 6255
-    },
-    {
-      "file": "server/modules/staff_inventory.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 47883,
-      "previous_size": 47100,
-      "size_diff": 783
+      "file": "server/modules/reports.lua",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 56027,
+      "previous_size": 55567,
+      "size_diff": 460
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 52805,
-      "previous_size": 52461,
-      "size_diff": 344
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 53142,
+      "previous_size": 52805,
+      "size_diff": 337
     },
     {
       "file": "server/web/players.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 34659,
-      "previous_size": 33032,
-      "size_diff": 1627
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 35576,
+      "previous_size": 34659,
+      "size_diff": 917
     },
     {
       "file": "server/web/roles.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 8284,
-      "previous_size": 8209,
-      "size_diff": 75
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 8317,
+      "previous_size": 8284,
+      "size_diff": 33
+    },
+    {
+      "file": "shared/reports.lua",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 1600,
+      "previous_size": 888,
+      "size_diff": 712
     },
     {
       "file": "shared/settings_schema.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 18436,
-      "previous_size": 18002,
-      "size_diff": 434
-    },
-    {
-      "file": "sql/adminmenu.sql",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 38374,
-      "previous_size": 37759,
-      "size_diff": 615
-    },
-    {
-      "file": "tests/booleans.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 2057,
-      "previous_size": 0,
-      "size_diff": 2057
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 18549,
+      "previous_size": 18436,
+      "size_diff": 113
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 23508,
-      "previous_size": 22676,
-      "size_diff": 832
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 23635,
+      "previous_size": 23508,
+      "size_diff": 127
     },
     {
-      "file": "tests/saves_menu.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 5802,
-      "previous_size": 0,
-      "size_diff": 5802
+      "file": "tests/reports_menu.lua",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 15450,
+      "previous_size": 13307,
+      "size_diff": 2143
     },
     {
-      "file": "tests/sql/character_saves.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 22863,
-      "previous_size": 0,
-      "size_diff": 22863
-    },
-    {
-      "file": "tests/sql/run.sh",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 676,
-      "previous_size": 599,
-      "size_diff": 77
+      "file": "tests/staff_tools.lua",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 31794,
+      "previous_size": 29677,
+      "size_diff": 2117
     },
     {
       "file": "tests/web_connector.lua",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 31082,
-      "previous_size": 30094,
-      "size_diff": 988
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 31795,
+      "previous_size": 31082,
+      "size_diff": 713
     },
     {
       "file": "web/app.css",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 53404,
-      "previous_size": 52793,
-      "size_diff": 611
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 54089,
+      "previous_size": 53404,
+      "size_diff": 685
     },
     {
       "file": "web/app.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 268356,
-      "previous_size": 263728,
-      "size_diff": 4628
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 272015,
+      "previous_size": 268356,
+      "size_diff": 3659
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 102224,
-      "previous_size": 99069,
-      "size_diff": 3155
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 103548,
+      "previous_size": 102224,
+      "size_diff": 1324
+    },
+    {
+      "file": "web/index.html",
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 22706,
+      "previous_size": 22391,
+      "size_diff": 315
     },
     {
       "file": "web/lang-de.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 62621,
-      "previous_size": 60826,
-      "size_diff": 1795
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 63360,
+      "previous_size": 62621,
+      "size_diff": 739
     },
     {
       "file": "web/lang-es.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 62311,
-      "previous_size": 60600,
-      "size_diff": 1711
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 63049,
+      "previous_size": 62311,
+      "size_diff": 738
     },
     {
       "file": "web/lang-pt.js",
-      "commit_info": "daf91bd2 - Go back in time: a character put back to a chosen date (#117)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/daf91bd2",
-      "current_size": 61378,
-      "previous_size": 59665,
-      "size_diff": 1713
+      "commit_info": "8a5c9042 - Ready-made replies in the language of the player (#118)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8a5c9042",
+      "current_size": 62099,
+      "previous_size": 61378,
+      "size_diff": 721
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.464-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.465-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -13342,6 +13342,151 @@ web/lang-de.js: Go back in time: a character put back to a chosen date (#117) by
 web/lang-es.js: Go back in time: a character put back to a chosen date (#117) by jumalley
 
 web/lang-pt.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.465</strong> – 2026-12-28 01:46</summary>
+
+## Changelog for v1.2.465
+
+changelog.json: Ready-made replies in the language of the player (#118) by jumalley
+
+client/modules/report_replies.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+client/modules/reports.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+client/modules/settings/main.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+client/modules/showdata/permissions.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+client/ui/reports.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+config/config.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+config/perms.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/assets/data/changelog.json: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/assets/js/catalogue-data.js: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/assets/js/docs-pages.js: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/assets/js/docs.js: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/assets/js/lang/de.js: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/assets/js/lang/es.js: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/assets/js/lang/pt.js: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/assets/js/menus-reports.js: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/assets/js/menus-settings.js: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/assets/js/perms-data.js: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/assets/js/reports-strings.js: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/assets/js/site-data.js: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/index.html: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/source/config/config.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/source/locales/en.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/source/locales/es.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/source/locales/fr.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/source/locales/pt.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/public/source/manifest.json: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/tools/build_catalogue.py: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/tools/build_i18n.py: Ready-made replies in the language of the player (#118) by jumalley
+
+demo/tools/site_lang.tsv: Ready-made replies in the language of the player (#118) by jumalley
+
+html/reports.css: Ready-made replies in the language of the player (#118) by jumalley
+
+html/reports.js: Ready-made replies in the language of the player (#118) by jumalley
+
+locales/de.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+locales/en.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+locales/es.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+locales/fr.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+locales/pt.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+server/modules/report_replies.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+server/modules/reports.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+server/security/policy.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+server/web/players.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+server/web/roles.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+shared/reports.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+shared/settings_schema.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+tests/lib/webmock.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+tests/reports_menu.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+tests/staff_tools.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+tests/web_connector.lua: Ready-made replies in the language of the player (#118) by jumalley
+
+web/app.css: Ready-made replies in the language of the player (#118) by jumalley
+
+web/app.js: Ready-made replies in the language of the player (#118) by jumalley
+
+web/i18n.js: Ready-made replies in the language of the player (#118) by jumalley
+
+web/index.html: Ready-made replies in the language of the player (#118) by jumalley
+
+web/lang-de.js: Ready-made replies in the language of the player (#118) by jumalley
+
+web/lang-es.js: Ready-made replies in the language of the player (#118) by jumalley
+
+web/lang-pt.js: Ready-made replies in the language of the player (#118) by jumalley
 
 
 
