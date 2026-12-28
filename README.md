@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.463-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.464-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -13197,6 +13197,151 @@ web/lang-de.js: Instances: who is where, bring them back (#116) by jumalley
 web/lang-es.js: Instances: who is where, bring them back (#116) by jumalley
 
 web/lang-pt.js: Instances: who is where, bring them back (#116) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.464</strong> – 2026-12-28 01:37</summary>
+
+## Changelog for v1.2.464
+
+changelog.json: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+client/modules/character_saves.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+client/modules/offline_profile.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+client/modules/showdata/main.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+client/modules/showdata/permissions.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+config/config.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+config/perms.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/assets/data/changelog.json: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/assets/js/docs-pages.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/assets/js/docs.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/assets/js/lang/de.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/assets/js/lang/es.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/assets/js/lang/pt.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/assets/js/menus-player.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/assets/js/menus-saves.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/assets/js/perms-data.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/assets/js/site-data.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/assets/js/sql-data.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/index.html: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/source/config/config.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/source/locales/en.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/source/locales/es.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/source/locales/fr.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/source/locales/pt.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/public/source/manifest.json: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/tools/build_i18n.py: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/tools/build_sql.py: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+demo/tools/site_lang.tsv: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+locales/de.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+locales/en.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+locales/es.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+locales/fr.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+locales/pt.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+server/modules/character_saves.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+server/modules/inventory.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+server/modules/menu_tables.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+server/modules/player_records.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+server/modules/staff_inventory.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+server/security/policy.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+server/web/players.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+server/web/roles.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+shared/settings_schema.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+sql/adminmenu.sql: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+tests/booleans.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+tests/lib/webmock.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+tests/saves_menu.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+tests/sql/character_saves.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+tests/sql/run.sh: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+tests/web_connector.lua: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+web/app.css: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+web/app.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+web/i18n.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+web/lang-de.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+web/lang-es.js: Go back in time: a character put back to a chosen date (#117) by jumalley
+
+web/lang-pt.js: Go back in time: a character put back to a chosen date (#117) by jumalley
 
 
 
