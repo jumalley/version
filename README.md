@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.461-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.462-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -12921,6 +12921,135 @@ web/lang-de.js: Societies: the whole record of each one, with its members, warni
 web/lang-es.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
 
 web/lang-pt.js: Societies: the whole record of each one, with its members, warnings and history (#114) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.462</strong> – 2026-12-28 01:09</summary>
+
+## Changelog for v1.2.462
+
+changelog.json: Catalogue: the page of each entry (#115) by jumalley
+
+client/modules/catalogue.lua: Catalogue: the page of each entry (#115) by jumalley
+
+client/modules/showdata/permissions.lua: Catalogue: the page of each entry (#115) by jumalley
+
+client/modules/tracking/server_data.lua: Catalogue: the page of each entry (#115) by jumalley
+
+config/perms.lua: Catalogue: the page of each entry (#115) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/assets/data/changelog.json: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/assets/js/catalogue-data.js: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/assets/js/docs-pages.js: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/assets/js/docs.js: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/assets/js/lang/de.js: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/assets/js/lang/es.js: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/assets/js/lang/pt.js: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/assets/js/menus-catalogue.js: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/assets/js/people.js: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/assets/js/perms-data.js: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/index.html: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/source/locales/en.lua: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/source/locales/es.lua: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/source/locales/fr.lua: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/source/locales/pt.lua: Catalogue: the page of each entry (#115) by jumalley
+
+demo/public/source/manifest.json: Catalogue: the page of each entry (#115) by jumalley
+
+demo/tools/build_catalogue.py: Catalogue: the page of each entry (#115) by jumalley
+
+demo/tools/site_lang.tsv: Catalogue: the page of each entry (#115) by jumalley
+
+html/ui.css: Catalogue: the page of each entry (#115) by jumalley
+
+locales/de.lua: Catalogue: the page of each entry (#115) by jumalley
+
+locales/en.lua: Catalogue: the page of each entry (#115) by jumalley
+
+locales/es.lua: Catalogue: the page of each entry (#115) by jumalley
+
+locales/fr.lua: Catalogue: the page of each entry (#115) by jumalley
+
+locales/pt.lua: Catalogue: the page of each entry (#115) by jumalley
+
+server/modules/catalogue.lua: Catalogue: the page of each entry (#115) by jumalley
+
+server/modules/catalogue_record.lua: Catalogue: the page of each entry (#115) by jumalley
+
+server/modules/owned_vehicle_give.lua: Catalogue: the page of each entry (#115) by jumalley
+
+server/modules/server_data.lua: Catalogue: the page of each entry (#115) by jumalley
+
+server/modules/storages.lua: Catalogue: the page of each entry (#115) by jumalley
+
+server/modules/vehicle_history.lua: Catalogue: the page of each entry (#115) by jumalley
+
+server/security/policy.lua: Catalogue: the page of each entry (#115) by jumalley
+
+server/web/catalogue.lua: Catalogue: the page of each entry (#115) by jumalley
+
+server/web/roles.lua: Catalogue: the page of each entry (#115) by jumalley
+
+tests/catalogue_menu.lua: Catalogue: the page of each entry (#115) by jumalley
+
+tests/lib/webmock.lua: Catalogue: the page of each entry (#115) by jumalley
+
+tests/sql/tracking.lua: Catalogue: the page of each entry (#115) by jumalley
+
+web/app.css: Catalogue: the page of each entry (#115) by jumalley
+
+web/app.js: Catalogue: the page of each entry (#115) by jumalley
+
+web/i18n.js: Catalogue: the page of each entry (#115) by jumalley
+
+web/lang-de.js: Catalogue: the page of each entry (#115) by jumalley
+
+web/lang-es.js: Catalogue: the page of each entry (#115) by jumalley
+
+web/lang-pt.js: Catalogue: the page of each entry (#115) by jumalley
 
 
 

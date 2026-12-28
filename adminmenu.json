@@ -1,5 +1,5 @@
 {
-  "version": "1.2.461",
+  "version": "1.2.462",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,715 +7,651 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
-      "current_size": 25382,
-      "previous_size": 24259,
-      "size_diff": 1123
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
+      "current_size": 26919,
+      "previous_size": 25382,
+      "size_diff": 1537
     },
     {
-      "file": "client/modules/settings/server.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 25542,
-      "previous_size": 25598,
-      "size_diff": -56
+      "file": "client/modules/catalogue.lua",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 32002,
+      "previous_size": 21946,
+      "size_diff": 10056
     },
     {
-      "file": "client/modules/society.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 16104,
-      "previous_size": 8483,
-      "size_diff": 7621
-    },
-    {
-      "file": "client/modules/society_employees.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 8201,
-      "previous_size": 5816,
-      "size_diff": 2385
+      "file": "client/modules/showdata/permissions.lua",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 17897,
+      "previous_size": 17897,
+      "size_diff": 0
     },
     {
       "file": "client/modules/tracking/server_data.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 16675,
-      "previous_size": 16584,
-      "size_diff": 91
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 16860,
+      "previous_size": 16675,
+      "size_diff": 185
     },
     {
       "file": "config/config.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 44887,
       "previous_size": 44887,
       "size_diff": 0
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
-      "current_size": 33792,
-      "previous_size": 33669,
-      "size_diff": 123
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
+      "current_size": 33930,
+      "previous_size": 33792,
+      "size_diff": 138
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 44887,
       "previous_size": 44887,
       "size_diff": 0
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
-      "current_size": 33792,
-      "previous_size": 33669,
-      "size_diff": 123
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
+      "current_size": 33930,
+      "previous_size": 33792,
+      "size_diff": 138
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "6a91b6b5 - 🔖 Automatically increment version to v1.2.461",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6a91b6b5",
+      "commit_info": "4637ead5 - 🔖 Automatically increment version to v1.2.462",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/4637ead5",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 142293,
-      "previous_size": 135302,
-      "size_diff": 6991
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 147763,
+      "previous_size": 142293,
+      "size_diff": 5470
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "ff181983 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ff181983",
-      "current_size": 196212,
-      "previous_size": 192458,
-      "size_diff": 3754
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 217965,
+      "previous_size": 196212,
+      "size_diff": 21753
+    },
+    {
+      "file": "demo/public/assets/js/catalogue-data.js",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 138261,
+      "previous_size": 132556,
+      "size_diff": 5705
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 152175,
-      "previous_size": 151983,
-      "size_diff": 192
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 153372,
+      "previous_size": 152175,
+      "size_diff": 1197
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 102810,
-      "previous_size": 102620,
-      "size_diff": 190
-    },
-    {
-      "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 56670,
-      "previous_size": 57104,
-      "size_diff": -434
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 103111,
+      "previous_size": 102810,
+      "size_diff": 301
     },
     {
       "file": "demo/public/assets/js/lang/de.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 295057,
-      "previous_size": 289648,
-      "size_diff": 5409
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 299333,
+      "previous_size": 295057,
+      "size_diff": 4276
     },
     {
       "file": "demo/public/assets/js/lang/es.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 296625,
-      "previous_size": 291188,
-      "size_diff": 5437
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 300912,
+      "previous_size": 296625,
+      "size_diff": 4287
     },
     {
       "file": "demo/public/assets/js/lang/pt.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 293772,
-      "previous_size": 288411,
-      "size_diff": 5361
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 297955,
+      "previous_size": 293772,
+      "size_diff": 4183
     },
     {
-      "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 62782,
-      "previous_size": 65289,
-      "size_diff": -2507
+      "file": "demo/public/assets/js/menus-catalogue.js",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 16611,
+      "previous_size": 7503,
+      "size_diff": 9108
     },
     {
-      "file": "demo/public/assets/js/menus-society.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 14792,
-      "previous_size": 0,
-      "size_diff": 14792
-    },
-    {
-      "file": "demo/public/assets/js/menus-tracking.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 38193,
-      "previous_size": 38155,
-      "size_diff": 38
+      "file": "demo/public/assets/js/people.js",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 14426,
+      "previous_size": 14410,
+      "size_diff": 16
     },
     {
       "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 24334,
-      "previous_size": 24246,
-      "size_diff": 88
-    },
-    {
-      "file": "demo/public/assets/js/site-data.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 52414,
-      "previous_size": 52305,
-      "size_diff": 109
-    },
-    {
-      "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 63940,
-      "previous_size": 62796,
-      "size_diff": 1144
-    },
-    {
-      "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 67113,
-      "previous_size": 58849,
-      "size_diff": 8264
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 24419,
+      "previous_size": 24334,
+      "size_diff": 85
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
       "current_size": 22874,
-      "previous_size": 22816,
-      "size_diff": 58
+      "previous_size": 22874,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "ff181983 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ff181983",
+      "commit_info": "8e671c13 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8e671c13",
       "current_size": 44167,
       "previous_size": 44167,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "ff181983 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ff181983",
+      "commit_info": "8e671c13 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8e671c13",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "ff181983 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ff181983",
+      "commit_info": "8e671c13 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8e671c13",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "ff181983 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ff181983",
+      "commit_info": "8e671c13 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8e671c13",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "ff181983 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ff181983",
+      "commit_info": "8e671c13 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8e671c13",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "ff181983 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ff181983",
+      "commit_info": "8e671c13 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8e671c13",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "ff181983 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ff181983",
+      "commit_info": "8e671c13 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8e671c13",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "ff181983 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ff181983",
+      "commit_info": "8e671c13 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8e671c13",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 33792,
-      "previous_size": 33669,
-      "size_diff": 123
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 33930,
+      "previous_size": 33792,
+      "size_diff": 138
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "ff181983 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ff181983",
+      "commit_info": "8e671c13 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8e671c13",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "ff181983 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/ff181983",
+      "commit_info": "8e671c13 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/8e671c13",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 422336,
-      "previous_size": 420143,
-      "size_diff": 2193
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 426054,
+      "previous_size": 422336,
+      "size_diff": 3718
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 440237,
-      "previous_size": 438117,
-      "size_diff": 2120
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 443806,
+      "previous_size": 440237,
+      "size_diff": 3569
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 423046,
-      "previous_size": 420868,
-      "size_diff": 2178
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 426771,
+      "previous_size": 423046,
+      "size_diff": 3725
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 479804,
-      "previous_size": 477559,
-      "size_diff": 2245
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 483630,
+      "previous_size": 479804,
+      "size_diff": 3826
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 419024,
-      "previous_size": 416859,
-      "size_diff": 2165
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 422660,
+      "previous_size": 419024,
+      "size_diff": 3636
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
       "current_size": 1723,
       "previous_size": 1723,
       "size_diff": 0
     },
     {
-      "file": "demo/tools/build_i18n.py",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 6999,
-      "previous_size": 6973,
-      "size_diff": 26
-    },
-    {
-      "file": "demo/tools/build_sql.py",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 18798,
-      "previous_size": 18568,
-      "size_diff": 230
+      "file": "demo/tools/build_catalogue.py",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 6934,
+      "previous_size": 6368,
+      "size_diff": 566
     },
     {
       "file": "demo/tools/site_lang.tsv",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 365889,
-      "previous_size": 362378,
-      "size_diff": 3511
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 367514,
+      "previous_size": 365889,
+      "size_diff": 1625
+    },
+    {
+      "file": "html/ui.css",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 21407,
+      "previous_size": 21384,
+      "size_diff": 23
     },
     {
       "file": "locales/de.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 429469,
-      "previous_size": 427229,
-      "size_diff": 2240
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 433247,
+      "previous_size": 429469,
+      "size_diff": 3778
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 447745,
-      "previous_size": 445578,
-      "size_diff": 2167
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 451374,
+      "previous_size": 447745,
+      "size_diff": 3629
     },
     {
       "file": "locales/es.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 430179,
-      "previous_size": 427954,
-      "size_diff": 2225
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 433964,
+      "previous_size": 430179,
+      "size_diff": 3785
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 487310,
-      "previous_size": 485018,
-      "size_diff": 2292
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 491196,
+      "previous_size": 487310,
+      "size_diff": 3886
     },
     {
       "file": "locales/pt.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 426157,
-      "previous_size": 423945,
-      "size_diff": 2212
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 429853,
+      "previous_size": 426157,
+      "size_diff": 3696
     },
     {
-      "file": "server/modules/menu_tables.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 31338,
-      "previous_size": 30507,
-      "size_diff": 831
+      "file": "server/modules/catalogue.lua",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 15804,
+      "previous_size": 15743,
+      "size_diff": 61
     },
     {
-      "file": "server/modules/society.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 7260,
-      "previous_size": 7497,
-      "size_diff": -237
-    },
-    {
-      "file": "server/modules/society_employees.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 16434,
-      "previous_size": 14858,
-      "size_diff": 1576
-    },
-    {
-      "file": "server/modules/society_record.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 16240,
+      "file": "server/modules/catalogue_record.lua",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 14494,
       "previous_size": 0,
-      "size_diff": 16240
+      "size_diff": 14494
+    },
+    {
+      "file": "server/modules/owned_vehicle_give.lua",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 5399,
+      "previous_size": 0,
+      "size_diff": 5399
+    },
+    {
+      "file": "server/modules/server_data.lua",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 17284,
+      "previous_size": 17008,
+      "size_diff": 276
     },
     {
       "file": "server/modules/storages.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 23245,
-      "previous_size": 22937,
-      "size_diff": 308
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 23778,
+      "previous_size": 23245,
+      "size_diff": 533
+    },
+    {
+      "file": "server/modules/vehicle_history.lua",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 10813,
+      "previous_size": 10651,
+      "size_diff": 162
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 51675,
-      "previous_size": 51263,
-      "size_diff": 412
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 52092,
+      "previous_size": 51675,
+      "size_diff": 417
     },
     {
-      "file": "server/web/players.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 32991,
-      "previous_size": 30815,
-      "size_diff": 2176
+      "file": "server/web/catalogue.lua",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 6088,
+      "previous_size": 3831,
+      "size_diff": 2257
     },
     {
       "file": "server/web/roles.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 8033,
-      "previous_size": 7966,
-      "size_diff": 67
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 8139,
+      "previous_size": 8033,
+      "size_diff": 106
     },
     {
-      "file": "sql/adminmenu.sql",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 37759,
-      "previous_size": 37135,
-      "size_diff": 624
+      "file": "tests/catalogue_menu.lua",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 19309,
+      "previous_size": 15264,
+      "size_diff": 4045
     },
     {
-      "file": "tests/lib/realsql.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 3245,
-      "previous_size": 2965,
-      "size_diff": 280
-    },
-    {
-      "file": "tests/sql/run.sh",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 599,
-      "previous_size": 380,
-      "size_diff": 219
+      "file": "tests/lib/webmock.lua",
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 22587,
+      "previous_size": 22481,
+      "size_diff": 106
     },
     {
       "file": "tests/sql/tracking.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 60371,
-      "previous_size": 54056,
-      "size_diff": 6315
-    },
-    {
-      "file": "tests/tracking_menu.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 22037,
-      "previous_size": 17670,
-      "size_diff": 4367
-    },
-    {
-      "file": "tests/web_connector.lua",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 29563,
-      "previous_size": 29497,
-      "size_diff": 66
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 66065,
+      "previous_size": 60371,
+      "size_diff": 5694
     },
     {
       "file": "web/app.css",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 51872,
-      "previous_size": 51106,
-      "size_diff": 766
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 52721,
+      "previous_size": 51872,
+      "size_diff": 849
     },
     {
       "file": "web/app.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 249257,
-      "previous_size": 238985,
-      "size_diff": 10272
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 256437,
+      "previous_size": 249257,
+      "size_diff": 7180
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 91073,
-      "previous_size": 87798,
-      "size_diff": 3275
-    },
-    {
-      "file": "web/index.html",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 22054,
-      "previous_size": 22089,
-      "size_diff": -35
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 95504,
+      "previous_size": 91073,
+      "size_diff": 4431
     },
     {
       "file": "web/lang-de.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 56123,
-      "previous_size": 54034,
-      "size_diff": 2089
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 58755,
+      "previous_size": 56123,
+      "size_diff": 2632
     },
     {
       "file": "web/lang-es.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 55970,
-      "previous_size": 53950,
-      "size_diff": 2020
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 58573,
+      "previous_size": 55970,
+      "size_diff": 2603
     },
     {
       "file": "web/lang-pt.js",
-      "commit_info": "9366cac3 - Societies: the whole record of each one, with its members, warnings and history (#114)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/9366cac3",
-      "current_size": 55112,
-      "previous_size": 53103,
-      "size_diff": 2009
+      "commit_info": "3534c61c - Catalogue: the page of each entry (#115)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/3534c61c",
+      "current_size": 57641,
+      "previous_size": 55112,
+      "size_diff": 2529
     }
   ]
 }
