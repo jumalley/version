@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.462-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.463-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -13050,6 +13050,153 @@ web/lang-de.js: Catalogue: the page of each entry (#115) by jumalley
 web/lang-es.js: Catalogue: the page of each entry (#115) by jumalley
 
 web/lang-pt.js: Catalogue: the page of each entry (#115) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.463</strong> – 2026-12-28 01:19</summary>
+
+## Changelog for v1.2.463
+
+changelog.json: Instances: who is where, bring them back (#116) by jumalley
+
+client/modules/showdata/general.lua: Instances: who is where, bring them back (#116) by jumalley
+
+client/modules/showdata/permissions.lua: Instances: who is where, bring them back (#116) by jumalley
+
+client/modules/tracking/buckets.lua: Instances: who is where, bring them back (#116) by jumalley
+
+client/modules/tracking/main.lua: Instances: who is where, bring them back (#116) by jumalley
+
+client/modules/tracking/signals.lua: Instances: who is where, bring them back (#116) by jumalley
+
+config/config.lua: Instances: who is where, bring them back (#116) by jumalley
+
+config/perms.lua: Instances: who is where, bring them back (#116) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/assets/data/changelog.json: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/assets/js/docs-pages.js: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/assets/js/docs.js: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/assets/js/lang/de.js: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/assets/js/lang/es.js: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/assets/js/lang/pt.js: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/assets/js/media.js: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/assets/js/menus-buckets.js: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/assets/js/menus-player.js: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/assets/js/perms-data.js: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/assets/js/site-data.js: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/index.html: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/source/config/config.lua: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/source/locales/en.lua: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/source/locales/es.lua: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/source/locales/fr.lua: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/source/locales/pt.lua: Instances: who is where, bring them back (#116) by jumalley
+
+demo/public/source/manifest.json: Instances: who is where, bring them back (#116) by jumalley
+
+demo/tools/build_i18n.py: Instances: who is where, bring them back (#116) by jumalley
+
+demo/tools/site_lang.tsv: Instances: who is where, bring them back (#116) by jumalley
+
+locales/de.lua: Instances: who is where, bring them back (#116) by jumalley
+
+locales/en.lua: Instances: who is where, bring them back (#116) by jumalley
+
+locales/es.lua: Instances: who is where, bring them back (#116) by jumalley
+
+locales/fr.lua: Instances: who is where, bring them back (#116) by jumalley
+
+locales/pt.lua: Instances: who is where, bring them back (#116) by jumalley
+
+server/functions.lua: Instances: who is where, bring them back (#116) by jumalley
+
+server/modules/buckets.lua: Instances: who is where, bring them back (#116) by jumalley
+
+server/modules/callbacks/10_cfg_health_modes.lua: Instances: who is where, bring them back (#116) by jumalley
+
+server/modules/connection.lua: Instances: who is where, bring them back (#116) by jumalley
+
+server/modules/signals.lua: Instances: who is where, bring them back (#116) by jumalley
+
+server/security/policy.lua: Instances: who is where, bring them back (#116) by jumalley
+
+server/web/players.lua: Instances: who is where, bring them back (#116) by jumalley
+
+server/web/roles.lua: Instances: who is where, bring them back (#116) by jumalley
+
+server/web/tracking.lua: Instances: who is where, bring them back (#116) by jumalley
+
+shared/settings_schema.lua: Instances: who is where, bring them back (#116) by jumalley
+
+tests/buckets.lua: Instances: who is where, bring them back (#116) by jumalley
+
+tests/lib/webmock.lua: Instances: who is where, bring them back (#116) by jumalley
+
+tests/sql/tracking.lua: Instances: who is where, bring them back (#116) by jumalley
+
+tests/tracking_menu.lua: Instances: who is where, bring them back (#116) by jumalley
+
+tests/web_connector.lua: Instances: who is where, bring them back (#116) by jumalley
+
+web/app.css: Instances: who is where, bring them back (#116) by jumalley
+
+web/app.js: Instances: who is where, bring them back (#116) by jumalley
+
+web/i18n.js: Instances: who is where, bring them back (#116) by jumalley
+
+web/index.html: Instances: who is where, bring them back (#116) by jumalley
+
+web/lang-de.js: Instances: who is where, bring them back (#116) by jumalley
+
+web/lang-es.js: Instances: who is where, bring them back (#116) by jumalley
+
+web/lang-pt.js: Instances: who is where, bring them back (#116) by jumalley
 
 
 
