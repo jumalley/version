@@ -1,5 +1,5 @@
 {
-  "version": "1.2.467",
+  "version": "1.2.468",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,771 +7,787 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
-      "current_size": 33656,
-      "previous_size": 32218,
-      "size_diff": 1438
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
+      "current_size": 35294,
+      "previous_size": 33656,
+      "size_diff": 1638
     },
     {
-      "file": "client/modules/settings/main.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 14770,
-      "previous_size": 14468,
-      "size_diff": 302
+      "file": "client/modules/offline_profile.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 10496,
+      "previous_size": 10454,
+      "size_diff": 42
     },
     {
-      "file": "client/modules/shared_bans.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 5065,
+      "file": "client/modules/refunds.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 8275,
       "previous_size": 0,
-      "size_diff": 5065
+      "size_diff": 8275
     },
     {
-      "file": "client/modules/showdata/sanctions.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 9893,
-      "previous_size": 9075,
-      "size_diff": 818
+      "file": "client/modules/reports.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 42975,
+      "previous_size": 42462,
+      "size_diff": 513
     },
     {
-      "file": "config/cfg/server.cfg.example",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 4428,
-      "previous_size": 4286,
-      "size_diff": 142
+      "file": "client/modules/showdata/main.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 13904,
+      "previous_size": 13836,
+      "size_diff": 68
+    },
+    {
+      "file": "client/modules/showdata/permissions.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 18931,
+      "previous_size": 18682,
+      "size_diff": 249
+    },
+    {
+      "file": "client/modules/tracking/main.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 6292,
+      "previous_size": 5988,
+      "size_diff": 304
+    },
+    {
+      "file": "client/ui/reports.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 16039,
+      "previous_size": 15532,
+      "size_diff": 507
     },
     {
       "file": "config/config.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
-      "current_size": 64202,
-      "previous_size": 62677,
-      "size_diff": 1525
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
+      "current_size": 64914,
+      "previous_size": 64202,
+      "size_diff": 712
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
-      "current_size": 34587,
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
+      "current_size": 34789,
       "previous_size": 34587,
-      "size_diff": 0
+      "size_diff": 202
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
-      "current_size": 64202,
-      "previous_size": 62677,
-      "size_diff": 1525
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
+      "current_size": 64914,
+      "previous_size": 64202,
+      "size_diff": 712
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
-      "current_size": 34587,
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
+      "current_size": 34789,
       "previous_size": 34587,
-      "size_diff": 0
+      "size_diff": 202
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "3ba28b5a - 🔖 Automatically increment version to v1.2.467",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/3ba28b5a",
+      "commit_info": "fec43ffb - 🔖 Automatically increment version to v1.2.468",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/fec43ffb",
       "current_size": 4657,
       "previous_size": 4657,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 163082,
-      "previous_size": 160883,
-      "size_diff": 2199
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 169383,
+      "previous_size": 163082,
+      "size_diff": 6301
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "7d07bd17 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/7d07bd17",
-      "current_size": 211860,
-      "previous_size": 208837,
-      "size_diff": 3023
+      "commit_info": "d7d128e1 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d7d128e1",
+      "current_size": 214719,
+      "previous_size": 211860,
+      "size_diff": 2859
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 170100,
-      "previous_size": 166293,
-      "size_diff": 3807
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 173253,
+      "previous_size": 170100,
+      "size_diff": 3153
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 106354,
-      "previous_size": 105735,
-      "size_diff": 619
-    },
-    {
-      "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 56747,
-      "previous_size": 56670,
-      "size_diff": 77
-    },
-    {
-      "file": "demo/public/assets/js/fr.manual.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 27224,
-      "previous_size": 27151,
-      "size_diff": 73
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 106980,
+      "previous_size": 106354,
+      "size_diff": 626
     },
     {
       "file": "demo/public/assets/js/lang/de.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 316885,
-      "previous_size": 313275,
-      "size_diff": 3610
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 320949,
+      "previous_size": 316885,
+      "size_diff": 4064
     },
     {
       "file": "demo/public/assets/js/lang/es.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 318154,
-      "previous_size": 314537,
-      "size_diff": 3617
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 322015,
+      "previous_size": 318154,
+      "size_diff": 3861
     },
     {
       "file": "demo/public/assets/js/lang/pt.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 314952,
-      "previous_size": 311447,
-      "size_diff": 3505
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 318789,
+      "previous_size": 314952,
+      "size_diff": 3837
     },
     {
       "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 61274,
-      "previous_size": 60929,
-      "size_diff": 345
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 61340,
+      "previous_size": 61274,
+      "size_diff": 66
     },
     {
-      "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 63427,
-      "previous_size": 63220,
-      "size_diff": 207
-    },
-    {
-      "file": "demo/public/assets/js/menus-shared.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 4610,
+      "file": "demo/public/assets/js/menus-refunds.js",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 10174,
       "previous_size": 0,
-      "size_diff": 4610
+      "size_diff": 10174
     },
     {
-      "file": "demo/public/assets/js/people.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 14522,
-      "previous_size": 14426,
-      "size_diff": 96
+      "file": "demo/public/assets/js/menus-reports.js",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 37771,
+      "previous_size": 36745,
+      "size_diff": 1026
+    },
+    {
+      "file": "demo/public/assets/js/menus-tracking.js",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 38472,
+      "previous_size": 38362,
+      "size_diff": 110
+    },
+    {
+      "file": "demo/public/assets/js/perms-data.js",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 25124,
+      "previous_size": 24942,
+      "size_diff": 182
+    },
+    {
+      "file": "demo/public/assets/js/reports-strings.js",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 10224,
+      "previous_size": 10151,
+      "size_diff": 73
+    },
+    {
+      "file": "demo/public/assets/js/site-data.js",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 53459,
+      "previous_size": 53192,
+      "size_diff": 267
     },
     {
       "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 66429,
-      "previous_size": 65037,
-      "size_diff": 1392
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 68067,
+      "previous_size": 66429,
+      "size_diff": 1638
     },
     {
       "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 88264,
-      "previous_size": 84046,
-      "size_diff": 4218
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 93329,
+      "previous_size": 88264,
+      "size_diff": 5065
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 23101,
-      "previous_size": 23044,
-      "size_diff": 57
-    },
-    {
-      "file": "demo/public/source/config/cfg/server.cfg.example",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 4367,
-      "previous_size": 4225,
-      "size_diff": 142
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 23159,
+      "previous_size": 23101,
+      "size_diff": 58
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 63264,
-      "previous_size": 61762,
-      "size_diff": 1502
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 63966,
+      "previous_size": 63264,
+      "size_diff": 702
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
+      "commit_info": "c3564b74 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c3564b74",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
+      "commit_info": "c3564b74 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c3564b74",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
+      "commit_info": "c3564b74 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c3564b74",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
+      "commit_info": "c3564b74 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c3564b74",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
+      "commit_info": "c3564b74 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c3564b74",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
+      "commit_info": "c3564b74 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c3564b74",
       "current_size": 20099,
       "previous_size": 20099,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
+      "commit_info": "c3564b74 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c3564b74",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
-      "current_size": 34587,
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 34789,
       "previous_size": 34587,
-      "size_diff": 0
+      "size_diff": 202
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
+      "commit_info": "c3564b74 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c3564b74",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "60bf8472 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/60bf8472",
+      "commit_info": "c3564b74 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/c3564b74",
       "current_size": 4621,
       "previous_size": 4621,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 441046,
-      "previous_size": 438077,
-      "size_diff": 2969
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 444757,
+      "previous_size": 441046,
+      "size_diff": 3711
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 458167,
-      "previous_size": 455332,
-      "size_diff": 2835
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 461565,
+      "previous_size": 458167,
+      "size_diff": 3398
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 441657,
-      "previous_size": 438634,
-      "size_diff": 3023
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 445201,
+      "previous_size": 441657,
+      "size_diff": 3544
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 498936,
-      "previous_size": 495893,
-      "size_diff": 3043
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 502553,
+      "previous_size": 498936,
+      "size_diff": 3617
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 437322,
-      "previous_size": 434401,
-      "size_diff": 2921
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 440843,
+      "previous_size": 437322,
+      "size_diff": 3521
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
       "current_size": 1722,
-      "previous_size": 1723,
-      "size_diff": -1
+      "previous_size": 1722,
+      "size_diff": 0
     },
     {
       "file": "demo/tools/build_i18n.py",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 7095,
-      "previous_size": 7043,
-      "size_diff": 52
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 7104,
+      "previous_size": 7095,
+      "size_diff": 9
     },
     {
       "file": "demo/tools/build_sql.py",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 19414,
-      "previous_size": 19078,
-      "size_diff": 336
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 19732,
+      "previous_size": 19414,
+      "size_diff": 318
     },
     {
       "file": "demo/tools/site_lang.tsv",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 374473,
-      "previous_size": 373310,
-      "size_diff": 1163
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 375926,
+      "previous_size": 374473,
+      "size_diff": 1453
     },
     {
       "file": "locales/de.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 448476,
-      "previous_size": 445465,
-      "size_diff": 3011
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 452246,
+      "previous_size": 448476,
+      "size_diff": 3770
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 465972,
-      "previous_size": 463095,
-      "size_diff": 2877
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 469429,
+      "previous_size": 465972,
+      "size_diff": 3457
     },
     {
       "file": "locales/es.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 449087,
-      "previous_size": 446022,
-      "size_diff": 3065
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 452690,
+      "previous_size": 449087,
+      "size_diff": 3603
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 506739,
-      "previous_size": 503654,
-      "size_diff": 3085
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 510415,
+      "previous_size": 506739,
+      "size_diff": 3676
     },
     {
       "file": "locales/pt.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 444752,
-      "previous_size": 441789,
-      "size_diff": 2963
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 448332,
+      "previous_size": 444752,
+      "size_diff": 3580
+    },
+    {
+      "file": "server/modules/catalogue_record.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 14599,
+      "previous_size": 14494,
+      "size_diff": 105
     },
     {
       "file": "server/modules/menu_tables.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 32988,
-      "previous_size": 32079,
-      "size_diff": 909
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 34112,
+      "previous_size": 32988,
+      "size_diff": 1124
     },
     {
-      "file": "server/modules/queue.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 13576,
-      "previous_size": 13211,
-      "size_diff": 365
-    },
-    {
-      "file": "server/modules/sanctions.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 26218,
-      "previous_size": 25628,
-      "size_diff": 590
-    },
-    {
-      "file": "server/modules/shared_bans.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 18441,
+      "file": "server/modules/refunds.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 16382,
       "previous_size": 0,
-      "size_diff": 18441
+      "size_diff": 16382
+    },
+    {
+      "file": "server/modules/report_links.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 22370,
+      "previous_size": 22199,
+      "size_diff": 171
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 53943,
-      "previous_size": 53585,
-      "size_diff": 358
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 54266,
+      "previous_size": 53943,
+      "size_diff": 323
     },
     {
-      "file": "server/share/seal.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 2592,
-      "previous_size": 0,
-      "size_diff": 2592
+      "file": "server/web/connector.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 8994,
+      "previous_size": 8979,
+      "size_diff": 15
     },
     {
-      "file": "server/web/shared_bans.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 1024,
-      "previous_size": 0,
-      "size_diff": 1024
+      "file": "server/web/players.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 37269,
+      "previous_size": 35670,
+      "size_diff": 1599
     },
     {
-      "file": "server/web/tracking.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 22203,
-      "previous_size": 20988,
-      "size_diff": 1215
+      "file": "server/web/roles.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 8426,
+      "previous_size": 8345,
+      "size_diff": 81
     },
     {
       "file": "shared/settings_schema.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 19085,
-      "previous_size": 18799,
-      "size_diff": 286
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 19265,
+      "previous_size": 19085,
+      "size_diff": 180
     },
     {
       "file": "sql/adminmenu.sql",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 39162,
-      "previous_size": 38384,
-      "size_diff": 778
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 40090,
+      "previous_size": 39162,
+      "size_diff": 928
     },
     {
       "file": "tests/lib/minisql.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 8784,
-      "previous_size": 8733,
-      "size_diff": 51
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 9039,
+      "previous_size": 8784,
+      "size_diff": 255
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 23940,
-      "previous_size": 23882,
-      "size_diff": 58
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 24904,
+      "previous_size": 23940,
+      "size_diff": 964
     },
     {
-      "file": "tests/sanction_scale.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 11233,
-      "previous_size": 11170,
-      "size_diff": 63
-    },
-    {
-      "file": "tests/sanctions.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 13924,
-      "previous_size": 13836,
-      "size_diff": 88
-    },
-    {
-      "file": "tests/server/demo_people.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 9673,
-      "previous_size": 9256,
-      "size_diff": 417
-    },
-    {
-      "file": "tests/server/e2e.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 25700,
-      "previous_size": 23900,
-      "size_diff": 1800
-    },
-    {
-      "file": "tests/server/shared_bans.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 2181,
+      "file": "tests/refunds.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 14243,
       "previous_size": 0,
-      "size_diff": 2181
+      "size_diff": 14243
     },
     {
-      "file": "tests/shared_bans.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 13606,
+      "file": "tests/reports_menu.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 16098,
+      "previous_size": 15450,
+      "size_diff": 648
+    },
+    {
+      "file": "tests/sql/refunds.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 4080,
       "previous_size": 0,
-      "size_diff": 13606
+      "size_diff": 4080
     },
     {
       "file": "tests/sql/run.sh",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 700,
-      "previous_size": 676,
-      "size_diff": 24
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 716,
+      "previous_size": 700,
+      "size_diff": 16
     },
     {
-      "file": "tests/sql/shared_bans.lua",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 5459,
-      "previous_size": 0,
-      "size_diff": 5459
+      "file": "tests/staff_tools.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 31845,
+      "previous_size": 31794,
+      "size_diff": 51
+    },
+    {
+      "file": "tests/tracking_menu.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 24480,
+      "previous_size": 23528,
+      "size_diff": 952
+    },
+    {
+      "file": "tests/web_connector.lua",
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 34900,
+      "previous_size": 33783,
+      "size_diff": 1117
     },
     {
       "file": "web/app.css",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 55283,
-      "previous_size": 54777,
-      "size_diff": 506
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 55421,
+      "previous_size": 55283,
+      "size_diff": 138
     },
     {
       "file": "web/app.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 281044,
-      "previous_size": 277334,
-      "size_diff": 3710
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 287166,
+      "previous_size": 281044,
+      "size_diff": 6122
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 108136,
-      "previous_size": 105110,
-      "size_diff": 3026
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 109599,
+      "previous_size": 108136,
+      "size_diff": 1463
     },
     {
       "file": "web/index.html",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 22909,
-      "previous_size": 22805,
-      "size_diff": 104
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 23338,
+      "previous_size": 22909,
+      "size_diff": 429
     },
     {
       "file": "web/lang-de.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 65986,
-      "previous_size": 64300,
-      "size_diff": 1686
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 66967,
+      "previous_size": 65986,
+      "size_diff": 981
     },
     {
       "file": "web/lang-es.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 65685,
-      "previous_size": 63941,
-      "size_diff": 1744
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 66619,
+      "previous_size": 65685,
+      "size_diff": 934
     },
     {
       "file": "web/lang-pt.js",
-      "commit_info": "585f9a79 - Bans shared between the servers of one owner (#120)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/585f9a79",
-      "current_size": 64674,
-      "previous_size": 62984,
-      "size_diff": 1690
+      "commit_info": "d4cca881 - Refunds: give back what was lost, and keep a trace (#121)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/d4cca881",
+      "current_size": 65597,
+      "previous_size": 64674,
+      "size_diff": 923
     }
   ]
 }
