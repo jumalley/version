@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.474-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.475-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -14816,6 +14816,171 @@ web/lang-de.js: Reports translated for the player and the staff (#129) by jumall
 web/lang-es.js: Reports translated for the player and the staff (#129) by jumalley
 
 web/lang-pt.js: Reports translated for the player and the staff (#129) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.475</strong> – 2026-12-28 13:21</summary>
+
+## Changelog for v1.2.475
+
+changelog.json: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+client/modules/applications.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+client/modules/tracking/applications.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+client/modules/tracking/main.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+config/config.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+config/perms.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/data/changelog.json: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/apply-data.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/commands-data.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/docs-pages.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/docs.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/lang/de.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/lang/es.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/lang/pt.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/media.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/menus-applications.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/menus-tracking.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/perms-data.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/site-data.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/sql-data.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/index.html: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/source/config/config.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/source/locales/en.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/source/locales/es.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/source/locales/fr.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/source/locales/pt.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/public/source/manifest.json: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/server.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/tools/build_i18n.py: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/tools/build_sql.py: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+demo/tools/site_lang.tsv: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+locales/de.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+locales/en.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+locales/es.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+locales/fr.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+locales/pt.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+server/modules/applications.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+server/modules/menu_tables.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+server/modules/overview.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+server/modules/whitelist.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+server/security/policy.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+server/web/applications.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+server/web/roles.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+shared/alert_kinds.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+sql/adminmenu.sql: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+tests/applications_page.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+tests/apply_menu.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+tests/lib/webmock.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+tests/server/docs.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+tests/server/e2e.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+tests/sql/applications.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+tests/sql/run.sh: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+tests/staff_tools.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+tests/tracking_menu.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+tests/web_connector.lua: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+testserver/checklist.html: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+web/app.css: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+web/app.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+web/apply.html: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+web/apply.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+web/i18n.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+web/index.html: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+web/lang-de.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+web/lang-es.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
+
+web/lang-pt.js: Applications: whitelist and staff forms, votes, answers (#130) by jumalley
 
 
 

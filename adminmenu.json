@@ -1,5 +1,5 @@
 {
-  "version": "1.2.474",
+  "version": "1.2.475",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,715 +7,787 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
-      "current_size": 43638,
-      "previous_size": 42164,
-      "size_diff": 1474
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "current_size": 45210,
+      "previous_size": 43638,
+      "size_diff": 1572
     },
     {
-      "file": "client/modules/reports.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 44317,
-      "previous_size": 43348,
-      "size_diff": 969
+      "file": "client/modules/applications.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 2754,
+      "previous_size": 0,
+      "size_diff": 2754
     },
     {
-      "file": "client/ui/reports.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 16203,
-      "previous_size": 16039,
-      "size_diff": 164
+      "file": "client/modules/tracking/applications.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 12497,
+      "previous_size": 0,
+      "size_diff": 12497
     },
     {
-      "file": "config/cfg/server.cfg.example",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 4814,
-      "previous_size": 4428,
-      "size_diff": 386
+      "file": "client/modules/tracking/main.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 6864,
+      "previous_size": 6548,
+      "size_diff": 316
     },
     {
       "file": "config/config.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
-      "current_size": 67887,
-      "previous_size": 67095,
-      "size_diff": 792
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "current_size": 75778,
+      "previous_size": 67887,
+      "size_diff": 7891
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 20881,
       "previous_size": 20881,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
-      "current_size": 35993,
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "current_size": 36304,
       "previous_size": 35993,
-      "size_diff": 0
+      "size_diff": 311
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 4772,
       "previous_size": 4772,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
-      "current_size": 67887,
-      "previous_size": 67095,
-      "size_diff": 792
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "current_size": 75778,
+      "previous_size": 67887,
+      "size_diff": 7891
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 20881,
       "previous_size": 20881,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
-      "current_size": 35993,
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
+      "current_size": 36304,
       "previous_size": 35993,
-      "size_diff": 0
+      "size_diff": 311
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "1a725475 - 🔖 Automatically increment version to v1.2.474",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/1a725475",
+      "commit_info": "834e6ff4 - 🔖 Automatically increment version to v1.2.475",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/834e6ff4",
       "current_size": 4772,
       "previous_size": 4772,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 183972,
-      "previous_size": 183340,
-      "size_diff": 632
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 192651,
+      "previous_size": 183972,
+      "size_diff": 8679
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "6b38f843 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/6b38f843",
-      "current_size": 231271,
-      "previous_size": 248449,
-      "size_diff": -17178
+      "commit_info": "a6eb68d0 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/a6eb68d0",
+      "current_size": 234161,
+      "previous_size": 231271,
+      "size_diff": 2890
+    },
+    {
+      "file": "demo/public/assets/js/apply-data.js",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 11003,
+      "previous_size": 0,
+      "size_diff": 11003
+    },
+    {
+      "file": "demo/public/assets/js/commands-data.js",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 15736,
+      "previous_size": 15394,
+      "size_diff": 342
     },
     {
       "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 186280,
-      "previous_size": 182834,
-      "size_diff": 3446
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 190749,
+      "previous_size": 186280,
+      "size_diff": 4469
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 112740,
-      "previous_size": 112492,
-      "size_diff": 248
-    },
-    {
-      "file": "demo/public/assets/js/guides.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 56435,
-      "previous_size": 56336,
-      "size_diff": 99
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 113603,
+      "previous_size": 112740,
+      "size_diff": 863
     },
     {
       "file": "demo/public/assets/js/lang/de.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 334050,
-      "previous_size": 333487,
-      "size_diff": 563
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 339579,
+      "previous_size": 334050,
+      "size_diff": 5529
     },
     {
       "file": "demo/public/assets/js/lang/es.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 335056,
-      "previous_size": 334531,
-      "size_diff": 525
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 340636,
+      "previous_size": 335056,
+      "size_diff": 5580
     },
     {
       "file": "demo/public/assets/js/lang/pt.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 331695,
-      "previous_size": 331165,
-      "size_diff": 530
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 337211,
+      "previous_size": 331695,
+      "size_diff": 5516
     },
     {
-      "file": "demo/public/assets/js/menus-reports.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 38515,
-      "previous_size": 37771,
-      "size_diff": 744
+      "file": "demo/public/assets/js/media.js",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 8313,
+      "previous_size": 8258,
+      "size_diff": 55
     },
     {
-      "file": "demo/public/assets/js/mock.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 13149,
-      "previous_size": 12711,
-      "size_diff": 438
+      "file": "demo/public/assets/js/menus-applications.js",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 10272,
+      "previous_size": 0,
+      "size_diff": 10272
     },
     {
-      "file": "demo/public/assets/js/reports-strings.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 10416,
-      "previous_size": 10291,
-      "size_diff": 125
+      "file": "demo/public/assets/js/menus-tracking.js",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 41764,
+      "previous_size": 41675,
+      "size_diff": 89
+    },
+    {
+      "file": "demo/public/assets/js/perms-data.js",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 26322,
+      "previous_size": 26033,
+      "size_diff": 289
+    },
+    {
+      "file": "demo/public/assets/js/site-data.js",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 54770,
+      "previous_size": 54452,
+      "size_diff": 318
     },
     {
       "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 72396,
-      "previous_size": 71606,
-      "size_diff": 790
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 74703,
+      "previous_size": 72396,
+      "size_diff": 2307
     },
     {
       "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 107324,
-      "previous_size": 106924,
-      "size_diff": 400
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 114363,
+      "previous_size": 107324,
+      "size_diff": 7039
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 23219,
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 23337,
       "previous_size": 23219,
-      "size_diff": 0
-    },
-    {
-      "file": "demo/public/source/config/cfg/server.cfg.example",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 4742,
-      "previous_size": 4367,
-      "size_diff": 375
+      "size_diff": 118
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 66898,
-      "previous_size": 66113,
-      "size_diff": 785
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 74724,
+      "previous_size": 66898,
+      "size_diff": 7826
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
+      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
+      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
+      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
+      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
+      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
+      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
       "current_size": 20881,
       "previous_size": 20881,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
+      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
-      "current_size": 35993,
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 36304,
       "previous_size": 35993,
-      "size_diff": 0
+      "size_diff": 311
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
+      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "b3434a3f - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b3434a3f",
+      "commit_info": "47f6f5f0 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/47f6f5f0",
       "current_size": 4727,
       "previous_size": 4727,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 454252,
-      "previous_size": 453760,
-      "size_diff": 492
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 458979,
+      "previous_size": 454252,
+      "size_diff": 4727
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 470554,
-      "previous_size": 470114,
-      "size_diff": 440
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 475039,
+      "previous_size": 470554,
+      "size_diff": 4485
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 454639,
-      "previous_size": 454193,
-      "size_diff": 446
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 459426,
+      "previous_size": 454639,
+      "size_diff": 4787
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 513878,
-      "previous_size": 513424,
-      "size_diff": 454
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 518825,
+      "previous_size": 513878,
+      "size_diff": 4947
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 450214,
-      "previous_size": 449762,
-      "size_diff": 452
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 454941,
+      "previous_size": 450214,
+      "size_diff": 4727
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 1722,
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 1723,
       "previous_size": 1722,
-      "size_diff": 0
+      "size_diff": 1
+    },
+    {
+      "file": "demo/server.js",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 18607,
+      "previous_size": 18505,
+      "size_diff": 102
     },
     {
       "file": "demo/tools/build_i18n.py",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 7252,
-      "previous_size": 7242,
-      "size_diff": 10
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 7265,
+      "previous_size": 7252,
+      "size_diff": 13
     },
     {
       "file": "demo/tools/build_sql.py",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 20759,
-      "previous_size": 20516,
-      "size_diff": 243
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 21104,
+      "previous_size": 20759,
+      "size_diff": 345
     },
     {
       "file": "demo/tools/site_lang.tsv",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 386076,
-      "previous_size": 385596,
-      "size_diff": 480
-    },
-    {
-      "file": "html/reports.css",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 17973,
-      "previous_size": 17857,
-      "size_diff": 116
-    },
-    {
-      "file": "html/reports.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 36219,
-      "previous_size": 35577,
-      "size_diff": 642
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 388491,
+      "previous_size": 386076,
+      "size_diff": 2415
     },
     {
       "file": "locales/de.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 461907,
-      "previous_size": 461409,
-      "size_diff": 498
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 466724,
+      "previous_size": 461907,
+      "size_diff": 4817
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 478584,
-      "previous_size": 478138,
-      "size_diff": 446
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 483159,
+      "previous_size": 478584,
+      "size_diff": 4575
     },
     {
       "file": "locales/es.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 462294,
-      "previous_size": 461842,
-      "size_diff": 452
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 467171,
+      "previous_size": 462294,
+      "size_diff": 4877
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 521906,
-      "previous_size": 521446,
-      "size_diff": 460
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 526943,
+      "previous_size": 521906,
+      "size_diff": 5037
     },
     {
       "file": "locales/pt.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 457869,
-      "previous_size": 457411,
-      "size_diff": 458
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 462686,
+      "previous_size": 457869,
+      "size_diff": 4817
     },
     {
-      "file": "server/modules/diagnostics.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 5481,
-      "previous_size": 5325,
-      "size_diff": 156
+      "file": "server/modules/applications.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 25612,
+      "previous_size": 0,
+      "size_diff": 25612
     },
     {
       "file": "server/modules/menu_tables.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 37380,
-      "previous_size": 36817,
-      "size_diff": 563
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 39094,
+      "previous_size": 37380,
+      "size_diff": 1714
     },
     {
-      "file": "server/modules/report_translate.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 12079,
-      "previous_size": 0,
-      "size_diff": 12079
+      "file": "server/modules/overview.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 3576,
+      "previous_size": 3388,
+      "size_diff": 188
     },
     {
-      "file": "server/modules/reports.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 58991,
-      "previous_size": 56199,
-      "size_diff": 2792
+      "file": "server/modules/whitelist.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 8755,
+      "previous_size": 8453,
+      "size_diff": 302
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 56296,
-      "previous_size": 56181,
-      "size_diff": 115
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 57136,
+      "previous_size": 56296,
+      "size_diff": 840
     },
     {
-      "file": "server/web/players.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 40129,
-      "previous_size": 39803,
-      "size_diff": 326
+      "file": "server/web/applications.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 3408,
+      "previous_size": 0,
+      "size_diff": 3408
     },
     {
-      "file": "shared/settings_schema.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 19855,
-      "previous_size": 19782,
-      "size_diff": 73
+      "file": "server/web/roles.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 8830,
+      "previous_size": 8714,
+      "size_diff": 116
+    },
+    {
+      "file": "shared/alert_kinds.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 4765,
+      "previous_size": 4583,
+      "size_diff": 182
     },
     {
       "file": "sql/adminmenu.sql",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 42690,
-      "previous_size": 42207,
-      "size_diff": 483
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 43993,
+      "previous_size": 42690,
+      "size_diff": 1303
     },
     {
-      "file": "tests/diag.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 2263,
-      "previous_size": 2176,
-      "size_diff": 87
+      "file": "tests/applications_page.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 2031,
+      "previous_size": 0,
+      "size_diff": 2031
+    },
+    {
+      "file": "tests/apply_menu.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 2586,
+      "previous_size": 0,
+      "size_diff": 2586
     },
     {
       "file": "tests/lib/webmock.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 27975,
-      "previous_size": 27923,
-      "size_diff": 52
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 28900,
+      "previous_size": 27975,
+      "size_diff": 925
     },
     {
-      "file": "tests/reports_menu.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 16925,
-      "previous_size": 16098,
-      "size_diff": 827
+      "file": "tests/server/docs.js",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 3002,
+      "previous_size": 2723,
+      "size_diff": 279
     },
     {
-      "file": "tests/sql/report_translate.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 9903,
+      "file": "tests/server/e2e.js",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 26440,
+      "previous_size": 25700,
+      "size_diff": 740
+    },
+    {
+      "file": "tests/sql/applications.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 11912,
       "previous_size": 0,
-      "size_diff": 9903
+      "size_diff": 11912
     },
     {
       "file": "tests/sql/run.sh",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 826,
-      "previous_size": 792,
-      "size_diff": 34
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 852,
+      "previous_size": 826,
+      "size_diff": 26
     },
     {
       "file": "tests/staff_tools.lua",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 32378,
-      "previous_size": 32208,
-      "size_diff": 170
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 32401,
+      "previous_size": 32378,
+      "size_diff": 23
+    },
+    {
+      "file": "tests/tracking_menu.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 28514,
+      "previous_size": 25850,
+      "size_diff": 2664
+    },
+    {
+      "file": "tests/web_connector.lua",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 38748,
+      "previous_size": 37710,
+      "size_diff": 1038
     },
     {
       "file": "testserver/checklist.html",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 18910,
-      "previous_size": 18307,
-      "size_diff": 603
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 19574,
+      "previous_size": 18910,
+      "size_diff": 664
     },
     {
       "file": "web/app.css",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 58319,
-      "previous_size": 58246,
-      "size_diff": 73
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 60852,
+      "previous_size": 58319,
+      "size_diff": 2533
     },
     {
       "file": "web/app.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 308135,
-      "previous_size": 307547,
-      "size_diff": 588
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 320788,
+      "previous_size": 308135,
+      "size_diff": 12653
+    },
+    {
+      "file": "web/apply.html",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 548,
+      "previous_size": 0,
+      "size_diff": 548
+    },
+    {
+      "file": "web/apply.js",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 9110,
+      "previous_size": 0,
+      "size_diff": 9110
     },
     {
       "file": "web/i18n.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 117036,
-      "previous_size": 116865,
-      "size_diff": 171
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 124323,
+      "previous_size": 117036,
+      "size_diff": 7287
+    },
+    {
+      "file": "web/index.html",
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 25543,
+      "previous_size": 24855,
+      "size_diff": 688
     },
     {
       "file": "web/lang-de.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 70952,
-      "previous_size": 70835,
-      "size_diff": 117
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 75309,
+      "previous_size": 70952,
+      "size_diff": 4357
     },
     {
       "file": "web/lang-es.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 70614,
-      "previous_size": 70507,
-      "size_diff": 107
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 75051,
+      "previous_size": 70614,
+      "size_diff": 4437
     },
     {
       "file": "web/lang-pt.js",
-      "commit_info": "e0450e65 - Reports translated for the player and the staff (#129)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/e0450e65",
-      "current_size": 69575,
-      "previous_size": 69465,
-      "size_diff": 110
+      "commit_info": "f80a5edc - Applications: whitelist and staff forms, votes, answers (#130)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/f80a5edc",
+      "current_size": 73977,
+      "previous_size": 69575,
+      "size_diff": 4402
     }
   ]
 }
