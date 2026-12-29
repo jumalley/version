@@ -1,5 +1,5 @@
 {
-  "version": "1.2.476",
+  "version": "1.2.477",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,803 +7,1091 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
-      "current_size": 46590,
-      "previous_size": 45210,
-      "size_diff": 1380
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "current_size": 49459,
+      "previous_size": 46590,
+      "size_diff": 2869
     },
     {
-      "file": "client/modules/character_saves.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 8737,
-      "previous_size": 8696,
-      "size_diff": 41
+      "file": "client/custom/appearance/esx_skin.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 1868,
+      "previous_size": 2503,
+      "size_diff": -635
     },
     {
-      "file": "client/modules/events.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 7496,
-      "previous_size": 0,
-      "size_diff": 7496
+      "file": "client/custom/appearance/illenium-appearance.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 2996,
+      "previous_size": 3133,
+      "size_diff": -137
     },
     {
-      "file": "client/modules/events_staff.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 11487,
-      "previous_size": 0,
-      "size_diff": 11487
+      "file": "client/custom/appearance/native_fallback.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 11077,
+      "previous_size": 10985,
+      "size_diff": 92
     },
     {
-      "file": "client/modules/option_names.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 8970,
-      "previous_size": 8843,
-      "size_diff": 127
+      "file": "client/custom/appearance/qb-clothing.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 694,
+      "previous_size": 1196,
+      "size_diff": -502
+    },
+    {
+      "file": "client/custom/appearance/qs-appearance.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 4020,
+      "previous_size": 4167,
+      "size_diff": -147
+    },
+    {
+      "file": "client/custom/crew/hrs_crew.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 0,
+      "previous_size": 20598,
+      "size_diff": -20598
+    },
+    {
+      "file": "client/custom/framework/esx.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 1664,
+      "previous_size": 2161,
+      "size_diff": -497
+    },
+    {
+      "file": "client/custom/framework/qb.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 1749,
+      "previous_size": 2246,
+      "size_diff": -497
+    },
+    {
+      "file": "client/custom/inventory/core.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 1190,
+      "previous_size": 1357,
+      "size_diff": -167
+    },
+    {
+      "file": "client/custom/inventory/ox_inventory_integration.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 10721,
+      "previous_size": 10715,
+      "size_diff": 6
+    },
+    {
+      "file": "client/custom/target/ox_target.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 2760,
+      "previous_size": 3113,
+      "size_diff": -353
+    },
+    {
+      "file": "client/custom/voice/pma-voice.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 10692,
+      "previous_size": 11097,
+      "size_diff": -405
+    },
+    {
+      "file": "client/custom/wardrobe/esx_skin.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 0,
+      "previous_size": 3112,
+      "size_diff": -3112
+    },
+    {
+      "file": "client/custom/zombies/hrs_zombiesV2.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 3430,
+      "previous_size": 6606,
+      "size_diff": -3176
+    },
+    {
+      "file": "client/events.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 6691,
+      "previous_size": 6853,
+      "size_diff": -162
+    },
+    {
+      "file": "client/functions_04_groups_animations.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 11566,
+      "previous_size": 11580,
+      "size_diff": -14
+    },
+    {
+      "file": "client/functions_10_entities.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 1931,
+      "previous_size": 1949,
+      "size_diff": -18
+    },
+    {
+      "file": "client/modules/adminduty/entity_debug.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 13165,
+      "previous_size": 31784,
+      "size_diff": -18619
+    },
+    {
+      "file": "client/modules/adminduty/hrs_integration.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 20754,
+      "previous_size": 28503,
+      "size_diff": -7749
+    },
+    {
+      "file": "client/modules/adminduty/pistol.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 13837,
+      "previous_size": 38642,
+      "size_diff": -24805
+    },
+    {
+      "file": "client/modules/callbacks.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 6852,
+      "previous_size": 10391,
+      "size_diff": -3539
+    },
+    {
+      "file": "client/modules/car.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 5973,
+      "previous_size": 6570,
+      "size_diff": -597
+    },
+    {
+      "file": "client/modules/integrations/airdrop.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 20709,
+      "previous_size": 23509,
+      "size_diff": -2800
+    },
+    {
+      "file": "client/modules/integrations/doorlock_handlers.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 23682,
+      "previous_size": 23611,
+      "size_diff": 71
+    },
+    {
+      "file": "client/modules/jail.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 16511,
+      "previous_size": 16515,
+      "size_diff": -4
+    },
+    {
+      "file": "client/modules/logs/death.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 8942,
+      "previous_size": 9092,
+      "size_diff": -150
+    },
+    {
+      "file": "client/modules/modes/modes.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 27328,
+      "previous_size": 27645,
+      "size_diff": -317
+    },
+    {
+      "file": "client/modules/modes/spectate.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 38155,
+      "previous_size": 38262,
+      "size_diff": -107
+    },
+    {
+      "file": "client/modules/modes/utils.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 22032,
+      "previous_size": 22172,
+      "size_diff": -140
+    },
+    {
+      "file": "client/modules/object_gizmo.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 28417,
+      "previous_size": 30041,
+      "size_diff": -1624
+    },
+    {
+      "file": "client/modules/onlineplayers.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 51149,
+      "previous_size": 51662,
+      "size_diff": -513
+    },
+    {
+      "file": "client/modules/show.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 8215,
+      "previous_size": 8987,
+      "size_diff": -772
+    },
+    {
+      "file": "client/modules/showdata/appearance.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 21019,
+      "previous_size": 20499,
+      "size_diff": 520
+    },
+    {
+      "file": "client/modules/showdata/general.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 15774,
+      "previous_size": 15885,
+      "size_diff": -111
+    },
+    {
+      "file": "client/modules/showdata/inventory.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 50900,
+      "previous_size": 50894,
+      "size_diff": 6
+    },
+    {
+      "file": "client/modules/showdata/main.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 13903,
+      "previous_size": 13904,
+      "size_diff": -1
+    },
+    {
+      "file": "client/modules/showdata/vehicles.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 23188,
+      "previous_size": 24049,
+      "size_diff": -861
+    },
+    {
+      "file": "client/modules/showdata/zombie.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 6431,
+      "previous_size": 6437,
+      "size_diff": -6
+    },
+    {
+      "file": "client/modules/staff_inventory.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 11166,
+      "previous_size": 11779,
+      "size_diff": -613
+    },
+    {
+      "file": "client/modules/studio.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 20216,
+      "previous_size": 20220,
+      "size_diff": -4
+    },
+    {
+      "file": "client/modules/vehiclepresets.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 12118,
+      "previous_size": 12547,
+      "size_diff": -429
+    },
+    {
+      "file": "client/utils.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 7618,
+      "previous_size": 9758,
+      "size_diff": -2140
     },
     {
       "file": "config/config.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 78737,
-      "previous_size": 75778,
-      "size_diff": 2959
+      "previous_size": 78737,
+      "size_diff": 0
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 21271,
-      "previous_size": 20881,
-      "size_diff": 390
+      "previous_size": 21271,
+      "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 36514,
-      "previous_size": 36304,
-      "size_diff": 210
+      "previous_size": 36514,
+      "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 4772,
       "previous_size": 4772,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 78737,
-      "previous_size": 75778,
-      "size_diff": 2959
+      "previous_size": 78737,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 21271,
-      "previous_size": 20881,
-      "size_diff": 390
+      "previous_size": 21271,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 36514,
-      "previous_size": 36304,
-      "size_diff": 210
+      "previous_size": 36514,
+      "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "066031b7 - 🔖 Automatically increment version to v1.2.476",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/066031b7",
+      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
       "current_size": 4772,
       "previous_size": 4772,
       "size_diff": 0
     },
     {
       "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 197135,
-      "previous_size": 192651,
-      "size_diff": 4484
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 197008,
+      "previous_size": 197135,
+      "size_diff": -127
     },
     {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "bf027dce - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/bf027dce",
-      "current_size": 237281,
-      "previous_size": 234161,
-      "size_diff": 3120
-    },
-    {
-      "file": "demo/public/assets/js/commands-data.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 16031,
-      "previous_size": 15736,
-      "size_diff": 295
-    },
-    {
-      "file": "demo/public/assets/js/docs-pages.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 195391,
-      "previous_size": 190749,
-      "size_diff": 4642
+      "commit_info": "2b569ead - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/2b569ead",
+      "current_size": 239984,
+      "previous_size": 237281,
+      "size_diff": 2703
     },
     {
       "file": "demo/public/assets/js/docs.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 114466,
-      "previous_size": 113603,
-      "size_diff": 863
-    },
-    {
-      "file": "demo/public/assets/js/events-data.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 2078,
-      "previous_size": 0,
-      "size_diff": 2078
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 114536,
+      "previous_size": 114466,
+      "size_diff": 70
     },
     {
       "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 57403,
-      "previous_size": 57206,
-      "size_diff": 197
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 57545,
+      "previous_size": 57403,
+      "size_diff": 142
     },
     {
       "file": "demo/public/assets/js/lang/de.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 347863,
-      "previous_size": 339579,
-      "size_diff": 8284
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 348076,
+      "previous_size": 347863,
+      "size_diff": 213
     },
     {
       "file": "demo/public/assets/js/lang/es.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 348778,
-      "previous_size": 340636,
-      "size_diff": 8142
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 348973,
+      "previous_size": 348778,
+      "size_diff": 195
     },
     {
       "file": "demo/public/assets/js/lang/pt.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 345399,
-      "previous_size": 337211,
-      "size_diff": 8188
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 345618,
+      "previous_size": 345399,
+      "size_diff": 219
     },
     {
-      "file": "demo/public/assets/js/media.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 8353,
-      "previous_size": 8313,
-      "size_diff": 40
+      "file": "demo/public/assets/js/menus-player.js",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 61530,
+      "previous_size": 61375,
+      "size_diff": 155
     },
     {
-      "file": "demo/public/assets/js/menus-core.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 42200,
-      "previous_size": 42022,
-      "size_diff": 178
-    },
-    {
-      "file": "demo/public/assets/js/menus-events.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 12727,
-      "previous_size": 0,
-      "size_diff": 12727
-    },
-    {
-      "file": "demo/public/assets/js/perms-data.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 26497,
-      "previous_size": 26322,
-      "size_diff": 175
-    },
-    {
-      "file": "demo/public/assets/js/site-data.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 55034,
-      "previous_size": 54770,
-      "size_diff": 264
+      "file": "demo/public/assets/js/menus-settings.js",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 64225,
+      "previous_size": 64068,
+      "size_diff": 157
     },
     {
       "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 76056,
-      "previous_size": 74703,
-      "size_diff": 1353
-    },
-    {
-      "file": "demo/public/assets/js/tracking-strings.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 124903,
-      "previous_size": 114363,
-      "size_diff": 10540
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 74732,
+      "previous_size": 76056,
+      "size_diff": -1324
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
       "current_size": 23450,
-      "previous_size": 23337,
-      "size_diff": 113
+      "previous_size": 23450,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
       "current_size": 77655,
-      "previous_size": 74724,
-      "size_diff": 2931
+      "previous_size": 77655,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
+      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
+      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
+      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
+      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
+      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
       "current_size": 21271,
-      "previous_size": 20881,
-      "size_diff": 390
+      "previous_size": 21271,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
+      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
       "current_size": 36514,
-      "previous_size": 36304,
-      "size_diff": 210
+      "previous_size": 36514,
+      "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
+      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "d6051aa4 - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/d6051aa4",
+      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
       "current_size": 4727,
       "previous_size": 4727,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 465766,
-      "previous_size": 458979,
-      "size_diff": 6787
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 465861,
+      "previous_size": 465766,
+      "size_diff": 95
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 481444,
-      "previous_size": 475039,
-      "size_diff": 6405
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 481209,
+      "previous_size": 481444,
+      "size_diff": -235
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 466121,
-      "previous_size": 459426,
-      "size_diff": 6695
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 466211,
+      "previous_size": 466121,
+      "size_diff": 90
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 525841,
-      "previous_size": 518825,
-      "size_diff": 7016
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 525588,
+      "previous_size": 525841,
+      "size_diff": -253
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 461674,
-      "previous_size": 454941,
-      "size_diff": 6733
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 461748,
+      "previous_size": 461674,
+      "size_diff": 74
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
       "current_size": 1723,
       "previous_size": 1723,
       "size_diff": 0
     },
     {
-      "file": "demo/server.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 18713,
-      "previous_size": 18607,
-      "size_diff": 106
-    },
-    {
-      "file": "demo/tools/build_i18n.py",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 7283,
-      "previous_size": 7265,
-      "size_diff": 18
-    },
-    {
       "file": "demo/tools/build_sql.py",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 21381,
-      "previous_size": 21104,
-      "size_diff": 277
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 21053,
+      "previous_size": 21381,
+      "size_diff": -328
     },
     {
       "file": "demo/tools/site_lang.tsv",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 390772,
-      "previous_size": 388491,
-      "size_diff": 2281
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 390922,
+      "previous_size": 390772,
+      "size_diff": 150
+    },
+    {
+      "file": "launcher/testserver.go",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 26513,
+      "previous_size": 24239,
+      "size_diff": 2274
     },
     {
       "file": "locales/de.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 473623,
-      "previous_size": 466724,
-      "size_diff": 6899
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 473715,
+      "previous_size": 473623,
+      "size_diff": 92
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 489676,
-      "previous_size": 483159,
-      "size_diff": 6517
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 489438,
+      "previous_size": 489676,
+      "size_diff": -238
     },
     {
       "file": "locales/es.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 473978,
-      "previous_size": 467171,
-      "size_diff": 6807
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 474065,
+      "previous_size": 473978,
+      "size_diff": 87
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 534071,
-      "previous_size": 526943,
-      "size_diff": 7128
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 533815,
+      "previous_size": 534071,
+      "size_diff": -256
     },
     {
       "file": "locales/pt.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 469531,
-      "previous_size": 462686,
-      "size_diff": 6845
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 469602,
+      "previous_size": 469531,
+      "size_diff": 71
     },
     {
-      "file": "server/command_registry.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 8352,
-      "previous_size": 8284,
-      "size_diff": 68
+      "file": "server/custom/crew/hrs_base_building.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 17121,
+      "previous_size": 20139,
+      "size_diff": -3018
     },
     {
-      "file": "server/modules/applications.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 24471,
-      "previous_size": 25612,
-      "size_diff": -1141
+      "file": "server/custom/crew/hrs_crew.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 23009,
+      "previous_size": 23157,
+      "size_diff": -148
     },
     {
-      "file": "server/modules/character_saves.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 26646,
-      "previous_size": 26521,
-      "size_diff": 125
+      "file": "server/custom/framework/esx.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 8131,
+      "previous_size": 8376,
+      "size_diff": -245
     },
     {
-      "file": "server/modules/events.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 34831,
-      "previous_size": 0,
-      "size_diff": 34831
+      "file": "server/custom/framework/qb.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 8167,
+      "previous_size": 8272,
+      "size_diff": -105
+    },
+    {
+      "file": "server/custom/inventory/ox.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 15648,
+      "previous_size": 15828,
+      "size_diff": -180
+    },
+    {
+      "file": "server/custom/target/ox_target.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 989,
+      "previous_size": 1637,
+      "size_diff": -648
+    },
+    {
+      "file": "server/events.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 10868,
+      "previous_size": 10804,
+      "size_diff": 64
+    },
+    {
+      "file": "server/modules/callbacks/05_clothing.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 8676,
+      "previous_size": 9661,
+      "size_diff": -985
+    },
+    {
+      "file": "server/modules/callbacks/07_world_tools.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 7636,
+      "previous_size": 7860,
+      "size_diff": -224
+    },
+    {
+      "file": "server/modules/callbacks/10_cfg_health_modes.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 7525,
+      "previous_size": 7687,
+      "size_diff": -162
+    },
+    {
+      "file": "server/modules/catalogue.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 15549,
+      "previous_size": 15804,
+      "size_diff": -255
+    },
+    {
+      "file": "server/modules/inventory.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 20140,
+      "previous_size": 20995,
+      "size_diff": -855
     },
     {
       "file": "server/modules/menu_tables.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 40017,
-      "previous_size": 39094,
-      "size_diff": 923
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 38365,
+      "previous_size": 40017,
+      "size_diff": -1652
     },
     {
-      "file": "server/modules/refunds.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 16724,
-      "previous_size": 16382,
-      "size_diff": 342
+      "file": "server/modules/object_gizmo.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 12540,
+      "previous_size": 16080,
+      "size_diff": -3540
     },
     {
-      "file": "server/modules/save_players.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 2214,
-      "previous_size": 1818,
-      "size_diff": 396
+      "file": "server/modules/player_records.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 34427,
+      "previous_size": 34319,
+      "size_diff": 108
+    },
+    {
+      "file": "server/modules/queue.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 13578,
+      "previous_size": 13576,
+      "size_diff": 2
     },
     {
       "file": "server/modules/staff_inventory.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 48262,
-      "previous_size": 47883,
-      "size_diff": 379
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 47487,
+      "previous_size": 48262,
+      "size_diff": -775
+    },
+    {
+      "file": "server/modules/weekly.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 16191,
+      "previous_size": 16192,
+      "size_diff": -1
     },
     {
       "file": "server/security/policy.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 57802,
-      "previous_size": 57136,
-      "size_diff": 666
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 56932,
+      "previous_size": 57802,
+      "size_diff": -870
     },
     {
-      "file": "server/web/events.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 2439,
-      "previous_size": 0,
-      "size_diff": 2439
+      "file": "server/security/targets.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 6853,
+      "previous_size": 7051,
+      "size_diff": -198
     },
     {
-      "file": "server/web/roles.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 8883,
-      "previous_size": 8830,
-      "size_diff": 53
+      "file": "server/utils.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 1607,
+      "previous_size": 1208,
+      "size_diff": 399
     },
     {
-      "file": "shared/texts.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 1892,
-      "previous_size": 0,
-      "size_diff": 1892
+      "file": "server/web/connector.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 9243,
+      "previous_size": 8994,
+      "size_diff": 249
+    },
+    {
+      "file": "server/web/tracking.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 23912,
+      "previous_size": 24177,
+      "size_diff": -265
     },
     {
       "file": "sql/adminmenu.sql",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 44723,
-      "previous_size": 43993,
-      "size_diff": 730
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 43894,
+      "previous_size": 44723,
+      "size_diff": -829
     },
     {
-      "file": "tests/events_menu.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 8781,
+      "file": "tests/bridges.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 4408,
       "previous_size": 0,
-      "size_diff": 8781
+      "size_diff": 4408
     },
     {
-      "file": "tests/lib/webmock.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 29284,
-      "previous_size": 28900,
-      "size_diff": 384
+      "file": "tests/lib/natives_client.txt",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 166608,
+      "previous_size": 0,
+      "size_diff": 166608
     },
     {
-      "file": "tests/server/demo_people.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 9745,
-      "previous_size": 9705,
-      "size_diff": 40
+      "file": "tests/lib/natives_server.txt",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 8015,
+      "previous_size": 0,
+      "size_diff": 8015
+    },
+    {
+      "file": "tests/links.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 19298,
+      "previous_size": 0,
+      "size_diff": 19298
     },
     {
       "file": "tests/server/e2e.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 26928,
-      "previous_size": 26440,
-      "size_diff": 488
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 27769,
+      "previous_size": 26928,
+      "size_diff": 841
     },
     {
-      "file": "tests/sql/applications.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 11948,
-      "previous_size": 11912,
-      "size_diff": 36
-    },
-    {
-      "file": "tests/sql/events.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 17623,
+      "file": "tests/server/panel_walk.js",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 7091,
       "previous_size": 0,
-      "size_diff": 17623
+      "size_diff": 7091
     },
     {
-      "file": "tests/sql/run.sh",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 866,
-      "previous_size": 852,
-      "size_diff": 14
+      "file": "tests/server/seed/esx.sql",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 807,
+      "previous_size": 0,
+      "size_diff": 807
+    },
+    {
+      "file": "tests/server/seed/qbcore.sql",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 1189,
+      "previous_size": 0,
+      "size_diff": 1189
+    },
+    {
+      "file": "tests/server/seed/qbox.sql",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 1189,
+      "previous_size": 0,
+      "size_diff": 1189
+    },
+    {
+      "file": "tests/staff_pistol.lua",
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 16880,
+      "previous_size": 0,
+      "size_diff": 16880
     },
     {
       "file": "tests/web_connector.lua",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 39939,
-      "previous_size": 38748,
-      "size_diff": 1191
-    },
-    {
-      "file": "testserver/checklist.html",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 20501,
-      "previous_size": 19574,
-      "size_diff": 927
-    },
-    {
-      "file": "web/app.css",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 61486,
-      "previous_size": 60852,
-      "size_diff": 634
-    },
-    {
-      "file": "web/app.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 330839,
-      "previous_size": 320788,
-      "size_diff": 10051
-    },
-    {
-      "file": "web/i18n.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 129889,
-      "previous_size": 124323,
-      "size_diff": 5566
-    },
-    {
-      "file": "web/index.html",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 26035,
-      "previous_size": 25543,
-      "size_diff": 492
-    },
-    {
-      "file": "web/lang-de.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 78603,
-      "previous_size": 75309,
-      "size_diff": 3294
-    },
-    {
-      "file": "web/lang-es.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 78287,
-      "previous_size": 75051,
-      "size_diff": 3236
-    },
-    {
-      "file": "web/lang-pt.js",
-      "commit_info": "fa778e95 - Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/fa778e95",
-      "current_size": 77259,
-      "previous_size": 73977,
-      "size_diff": 3282
+      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "current_size": 41140,
+      "previous_size": 39939,
+      "size_diff": 1201
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.476-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.477-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -15152,6 +15152,243 @@ web/lang-de.js: Events: sign-up, lent vehicle and items, everybody sent back wit
 web/lang-es.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
 
 web/lang-pt.js: Events: sign-up, lent vehicle and items, everybody sent back with their belongings (#131) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.477</strong> – 2026-12-29 07:17</summary>
+
+## Changelog for v1.2.477
+
+changelog.json: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/appearance/esx_skin.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/appearance/illenium-appearance.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/appearance/native_fallback.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/appearance/qb-clothing.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/appearance/qs-appearance.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/crew/hrs_crew.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/framework/esx.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/framework/qb.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/inventory/core.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/inventory/ox_inventory_integration.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/target/ox_target.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/voice/pma-voice.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/wardrobe/esx_skin.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/custom/zombies/hrs_zombiesV2.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/events.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/functions_04_groups_animations.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/functions_10_entities.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/adminduty/entity_debug.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/adminduty/hrs_integration.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/adminduty/pistol.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/callbacks.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/car.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/integrations/airdrop.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/integrations/doorlock_handlers.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/jail.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/logs/death.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/modes/modes.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/modes/spectate.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/modes/utils.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/object_gizmo.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/onlineplayers.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/show.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/showdata/appearance.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/showdata/general.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/showdata/inventory.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/showdata/main.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/showdata/vehicles.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/showdata/zombie.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/staff_inventory.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/studio.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/modules/vehiclepresets.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+client/utils.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/admin/paneldemo/demo-api.js: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/assets/data/changelog.json: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/assets/js/docs.js: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/assets/js/fr.generated.js: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/assets/js/lang/de.js: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/assets/js/lang/es.js: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/assets/js/lang/pt.js: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/assets/js/menus-player.js: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/assets/js/menus-settings.js: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/assets/js/sql-data.js: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/index.html: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/source/locales/en.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/source/locales/es.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/source/locales/fr.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/source/locales/pt.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/public/source/manifest.json: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/tools/build_sql.py: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+demo/tools/site_lang.tsv: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+launcher/testserver.go: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+locales/de.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+locales/en.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+locales/es.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+locales/fr.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+locales/pt.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/custom/crew/hrs_base_building.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/custom/crew/hrs_crew.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/custom/framework/esx.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/custom/framework/qb.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/custom/inventory/ox.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/custom/target/ox_target.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/events.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/modules/callbacks/05_clothing.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/modules/callbacks/07_world_tools.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/modules/callbacks/10_cfg_health_modes.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/modules/catalogue.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/modules/inventory.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/modules/menu_tables.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/modules/object_gizmo.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/modules/player_records.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/modules/queue.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/modules/staff_inventory.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/modules/weekly.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/security/policy.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/security/targets.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/utils.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/web/connector.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+server/web/tracking.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+sql/adminmenu.sql: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+tests/bridges.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+tests/lib/natives_client.txt: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+tests/lib/natives_server.txt: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+tests/links.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+tests/server/e2e.js: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+tests/server/panel_walk.js: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+tests/server/seed/esx.sql: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+tests/server/seed/qbcore.sql: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+tests/server/seed/qbox.sql: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+tests/staff_pistol.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+tests/web_connector.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
 
 
 
