@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.477-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.478-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -15389,6 +15389,147 @@ tests/server/seed/qbox.sql: Links audit: everything the menu calls has an end, w
 tests/staff_pistol.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
 
 tests/web_connector.lua: Links audit: everything the menu calls has an end, with a permanent test (#132) by jumalley
+
+
+
+</details>
+
+<details>
+<summary><strong>v1.2.478</strong> – 2026-12-29 09:06</summary>
+
+## Changelog for v1.2.478
+
+changelog.json: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+client/functions_01_selection.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+client/modules/adminduty/core.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+client/modules/callbacks.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+client/modules/offline_profile.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+client/modules/showdata/general.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+client/modules/showdata/miscs.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+client/modules/showdata/vehicles.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+client/modules/staff_inventory.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+client/ui/bridge.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/assets/data/changelog.json: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/assets/js/fr.generated.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/assets/js/integrations.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/assets/js/lang/de.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/assets/js/lang/es.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/assets/js/lang/pt.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/assets/js/tracking-strings.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/index.html: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/source/config/config.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/detect.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/garages.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/hrs_airdrop.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/indexes.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/options.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/peds.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/perms.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/weapons.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/config/webhooks.lua: Demo: update changelog, version and site data by github-actions[bot]
+
+demo/public/source/locales/de.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/source/locales/en.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/source/locales/es.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/source/locales/fr.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/source/locales/pt.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+demo/public/source/manifest.json: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+locales/de.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+locales/en.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+locales/es.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+locales/fr.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+locales/pt.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+server/custom/framework/esx.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+server/functions.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+server/modules/callbacks/02_players_groups.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+server/modules/callbacks/04_player_lists.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+server/modules/callbacks/10_cfg_health_modes.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+server/modules/commands_extra.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+server/modules/queue.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/appeals.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/commands.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/dialect.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/game.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/people.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/play.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/prepare.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/report.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/run.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/runtime.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/scenarios/10-players.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/scenarios/20-sanctions.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/scenarios/30-reports.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/scenarios/40-world.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/scenarios/50-server.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/screen.js: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/stage.html: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/values.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
+
+tests/game/world.lua: Automatic feature tests with videos, and the fixes they found (#133) by jumalley
 
 
 

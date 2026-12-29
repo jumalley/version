@@ -1,5 +1,5 @@
 {
-  "version": "1.2.477",
+  "version": "1.2.478",
   "descriptions": [
     "pistol staff adjustements",
     "changelog"
@@ -7,1091 +7,707 @@
   "file_changes": [
     {
       "file": "changelog.json",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
-      "current_size": 49459,
-      "previous_size": 46590,
-      "size_diff": 2869
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
+      "current_size": 51739,
+      "previous_size": 49459,
+      "size_diff": 2280
     },
     {
-      "file": "client/custom/appearance/esx_skin.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 1868,
-      "previous_size": 2503,
-      "size_diff": -635
+      "file": "client/functions_01_selection.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 9212,
+      "previous_size": 9338,
+      "size_diff": -126
     },
     {
-      "file": "client/custom/appearance/illenium-appearance.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 2996,
-      "previous_size": 3133,
-      "size_diff": -137
-    },
-    {
-      "file": "client/custom/appearance/native_fallback.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 11077,
-      "previous_size": 10985,
-      "size_diff": 92
-    },
-    {
-      "file": "client/custom/appearance/qb-clothing.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 694,
-      "previous_size": 1196,
-      "size_diff": -502
-    },
-    {
-      "file": "client/custom/appearance/qs-appearance.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 4020,
-      "previous_size": 4167,
-      "size_diff": -147
-    },
-    {
-      "file": "client/custom/crew/hrs_crew.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 0,
-      "previous_size": 20598,
-      "size_diff": -20598
-    },
-    {
-      "file": "client/custom/framework/esx.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 1664,
-      "previous_size": 2161,
-      "size_diff": -497
-    },
-    {
-      "file": "client/custom/framework/qb.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 1749,
-      "previous_size": 2246,
-      "size_diff": -497
-    },
-    {
-      "file": "client/custom/inventory/core.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 1190,
-      "previous_size": 1357,
-      "size_diff": -167
-    },
-    {
-      "file": "client/custom/inventory/ox_inventory_integration.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 10721,
-      "previous_size": 10715,
-      "size_diff": 6
-    },
-    {
-      "file": "client/custom/target/ox_target.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 2760,
-      "previous_size": 3113,
-      "size_diff": -353
-    },
-    {
-      "file": "client/custom/voice/pma-voice.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 10692,
-      "previous_size": 11097,
-      "size_diff": -405
-    },
-    {
-      "file": "client/custom/wardrobe/esx_skin.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 0,
-      "previous_size": 3112,
-      "size_diff": -3112
-    },
-    {
-      "file": "client/custom/zombies/hrs_zombiesV2.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 3430,
-      "previous_size": 6606,
-      "size_diff": -3176
-    },
-    {
-      "file": "client/events.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 6691,
-      "previous_size": 6853,
-      "size_diff": -162
-    },
-    {
-      "file": "client/functions_04_groups_animations.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 11566,
-      "previous_size": 11580,
-      "size_diff": -14
-    },
-    {
-      "file": "client/functions_10_entities.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 1931,
-      "previous_size": 1949,
-      "size_diff": -18
-    },
-    {
-      "file": "client/modules/adminduty/entity_debug.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 13165,
-      "previous_size": 31784,
-      "size_diff": -18619
-    },
-    {
-      "file": "client/modules/adminduty/hrs_integration.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 20754,
-      "previous_size": 28503,
-      "size_diff": -7749
-    },
-    {
-      "file": "client/modules/adminduty/pistol.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 13837,
-      "previous_size": 38642,
-      "size_diff": -24805
+      "file": "client/modules/adminduty/core.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 6261,
+      "previous_size": 6266,
+      "size_diff": -5
     },
     {
       "file": "client/modules/callbacks.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 6852,
-      "previous_size": 10391,
-      "size_diff": -3539
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 7591,
+      "previous_size": 6852,
+      "size_diff": 739
     },
     {
-      "file": "client/modules/car.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 5973,
-      "previous_size": 6570,
-      "size_diff": -597
-    },
-    {
-      "file": "client/modules/integrations/airdrop.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 20709,
-      "previous_size": 23509,
-      "size_diff": -2800
-    },
-    {
-      "file": "client/modules/integrations/doorlock_handlers.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 23682,
-      "previous_size": 23611,
-      "size_diff": 71
-    },
-    {
-      "file": "client/modules/jail.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 16511,
-      "previous_size": 16515,
-      "size_diff": -4
-    },
-    {
-      "file": "client/modules/logs/death.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 8942,
-      "previous_size": 9092,
-      "size_diff": -150
-    },
-    {
-      "file": "client/modules/modes/modes.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 27328,
-      "previous_size": 27645,
-      "size_diff": -317
-    },
-    {
-      "file": "client/modules/modes/spectate.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 38155,
-      "previous_size": 38262,
-      "size_diff": -107
-    },
-    {
-      "file": "client/modules/modes/utils.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 22032,
-      "previous_size": 22172,
-      "size_diff": -140
-    },
-    {
-      "file": "client/modules/object_gizmo.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 28417,
-      "previous_size": 30041,
-      "size_diff": -1624
-    },
-    {
-      "file": "client/modules/onlineplayers.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 51149,
-      "previous_size": 51662,
-      "size_diff": -513
-    },
-    {
-      "file": "client/modules/show.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 8215,
-      "previous_size": 8987,
-      "size_diff": -772
-    },
-    {
-      "file": "client/modules/showdata/appearance.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 21019,
-      "previous_size": 20499,
-      "size_diff": 520
+      "file": "client/modules/offline_profile.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 10786,
+      "previous_size": 10597,
+      "size_diff": 189
     },
     {
       "file": "client/modules/showdata/general.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 15774,
-      "previous_size": 15885,
-      "size_diff": -111
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 13734,
+      "previous_size": 15774,
+      "size_diff": -2040
     },
     {
-      "file": "client/modules/showdata/inventory.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 50900,
-      "previous_size": 50894,
-      "size_diff": 6
-    },
-    {
-      "file": "client/modules/showdata/main.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 13903,
-      "previous_size": 13904,
-      "size_diff": -1
+      "file": "client/modules/showdata/miscs.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 4153,
+      "previous_size": 4146,
+      "size_diff": 7
     },
     {
       "file": "client/modules/showdata/vehicles.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 23188,
-      "previous_size": 24049,
-      "size_diff": -861
-    },
-    {
-      "file": "client/modules/showdata/zombie.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 6431,
-      "previous_size": 6437,
-      "size_diff": -6
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 23218,
+      "previous_size": 23188,
+      "size_diff": 30
     },
     {
       "file": "client/modules/staff_inventory.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 11166,
-      "previous_size": 11779,
-      "size_diff": -613
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 11377,
+      "previous_size": 11166,
+      "size_diff": 211
     },
     {
-      "file": "client/modules/studio.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 20216,
-      "previous_size": 20220,
-      "size_diff": -4
-    },
-    {
-      "file": "client/modules/vehiclepresets.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 12118,
-      "previous_size": 12547,
-      "size_diff": -429
-    },
-    {
-      "file": "client/utils.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 7618,
-      "previous_size": 9758,
-      "size_diff": -2140
+      "file": "client/ui/bridge.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 25570,
+      "previous_size": 25085,
+      "size_diff": 485
     },
     {
       "file": "config/config.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 78737,
       "previous_size": 78737,
       "size_diff": 0
     },
     {
       "file": "config/detect.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "config/garages.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "config/hooks.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "config/hrs_airdrop.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "config/indexes.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "config/options.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 21271,
       "previous_size": 21271,
       "size_diff": 0
     },
     {
       "file": "config/peds.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "config/perms.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 36514,
       "previous_size": 36514,
       "size_diff": 0
     },
     {
       "file": "config/weapons.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "config/webhooks.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 4772,
       "previous_size": 4772,
       "size_diff": 0
     },
     {
       "file": "defaults/config/config.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 78737,
       "previous_size": 78737,
       "size_diff": 0
     },
     {
       "file": "defaults/config/detect.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 52154,
       "previous_size": 52154,
       "size_diff": 0
     },
     {
       "file": "defaults/config/garages.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hooks.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "defaults/config/hrs_airdrop.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "defaults/config/indexes.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "defaults/config/options.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 21271,
       "previous_size": 21271,
       "size_diff": 0
     },
     {
       "file": "defaults/config/peds.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 63791,
       "previous_size": 63791,
       "size_diff": 0
     },
     {
       "file": "defaults/config/perms.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 36514,
       "previous_size": 36514,
       "size_diff": 0
     },
     {
       "file": "defaults/config/weapons.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 26026,
       "previous_size": 26026,
       "size_diff": 0
     },
     {
       "file": "defaults/config/webhooks.lua",
-      "commit_info": "b1ad0c5b - 🔖 Automatically increment version to v1.2.477",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/b1ad0c5b",
+      "commit_info": "9f1caa46 - 🔖 Automatically increment version to v1.2.478",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/9f1caa46",
       "current_size": 4772,
       "previous_size": 4772,
       "size_diff": 0
     },
     {
-      "file": "demo/admin/paneldemo/demo-api.js",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 197008,
-      "previous_size": 197135,
-      "size_diff": -127
-    },
-    {
       "file": "demo/public/assets/data/changelog.json",
-      "commit_info": "2b569ead - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/2b569ead",
-      "current_size": 239984,
-      "previous_size": 237281,
-      "size_diff": 2703
-    },
-    {
-      "file": "demo/public/assets/js/docs.js",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 114536,
-      "previous_size": 114466,
-      "size_diff": 70
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 265394,
+      "previous_size": 239984,
+      "size_diff": 25410
     },
     {
       "file": "demo/public/assets/js/fr.generated.js",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 57545,
-      "previous_size": 57403,
-      "size_diff": 142
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 57567,
+      "previous_size": 57545,
+      "size_diff": 22
+    },
+    {
+      "file": "demo/public/assets/js/integrations.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 278033,
+      "previous_size": 277945,
+      "size_diff": 88
     },
     {
       "file": "demo/public/assets/js/lang/de.js",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 348076,
-      "previous_size": 347863,
-      "size_diff": 213
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 348093,
+      "previous_size": 348076,
+      "size_diff": 17
     },
     {
       "file": "demo/public/assets/js/lang/es.js",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 348973,
-      "previous_size": 348778,
-      "size_diff": 195
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 348986,
+      "previous_size": 348973,
+      "size_diff": 13
     },
     {
       "file": "demo/public/assets/js/lang/pt.js",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 345618,
-      "previous_size": 345399,
-      "size_diff": 219
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 345622,
+      "previous_size": 345618,
+      "size_diff": 4
     },
     {
-      "file": "demo/public/assets/js/menus-player.js",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 61530,
-      "previous_size": 61375,
-      "size_diff": 155
-    },
-    {
-      "file": "demo/public/assets/js/menus-settings.js",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 64225,
-      "previous_size": 64068,
-      "size_diff": 157
-    },
-    {
-      "file": "demo/public/assets/js/sql-data.js",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 74732,
-      "previous_size": 76056,
-      "size_diff": -1324
+      "file": "demo/public/assets/js/tracking-strings.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 124898,
+      "previous_size": 124903,
+      "size_diff": -5
     },
     {
       "file": "demo/public/index.html",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
       "current_size": 23450,
       "previous_size": 23450,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/config.lua",
-      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
+      "commit_info": "6bcb7a58 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6bcb7a58",
       "current_size": 77655,
       "previous_size": 77655,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/detect.lua",
-      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
+      "commit_info": "6bcb7a58 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6bcb7a58",
       "current_size": 50949,
       "previous_size": 50949,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/garages.lua",
-      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
+      "commit_info": "6bcb7a58 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6bcb7a58",
       "current_size": 3953,
       "previous_size": 3953,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hooks.lua",
-      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
+      "commit_info": "6bcb7a58 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6bcb7a58",
       "current_size": 4532,
       "previous_size": 4532,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/hrs_airdrop.lua",
-      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
+      "commit_info": "6bcb7a58 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6bcb7a58",
       "current_size": 3587,
       "previous_size": 3587,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/indexes.lua",
-      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
+      "commit_info": "6bcb7a58 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6bcb7a58",
       "current_size": 2793,
       "previous_size": 2793,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/options.lua",
-      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
+      "commit_info": "6bcb7a58 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6bcb7a58",
       "current_size": 21271,
       "previous_size": 21271,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/peds.lua",
-      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
+      "commit_info": "6bcb7a58 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6bcb7a58",
       "current_size": 62762,
       "previous_size": 62762,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/perms.lua",
-      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
+      "commit_info": "6bcb7a58 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6bcb7a58",
       "current_size": 36514,
       "previous_size": 36514,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/weapons.lua",
-      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
+      "commit_info": "6bcb7a58 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6bcb7a58",
       "current_size": 25237,
       "previous_size": 25237,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/config/webhooks.lua",
-      "commit_info": "75ed1fed - Demo: update changelog, version and site data",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/75ed1fed",
+      "commit_info": "6bcb7a58 - Demo: update changelog, version and site data",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/6bcb7a58",
       "current_size": 4727,
       "previous_size": 4727,
       "size_diff": 0
     },
     {
       "file": "demo/public/source/locales/de.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 465861,
-      "previous_size": 465766,
-      "size_diff": 95
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 465525,
+      "previous_size": 465861,
+      "size_diff": -336
     },
     {
       "file": "demo/public/source/locales/en.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 481209,
-      "previous_size": 481444,
-      "size_diff": -235
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 480799,
+      "previous_size": 481209,
+      "size_diff": -410
     },
     {
       "file": "demo/public/source/locales/es.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 466211,
-      "previous_size": 466121,
-      "size_diff": 90
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 465843,
+      "previous_size": 466211,
+      "size_diff": -368
     },
     {
       "file": "demo/public/source/locales/fr.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 525588,
-      "previous_size": 525841,
-      "size_diff": -253
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 525235,
+      "previous_size": 525588,
+      "size_diff": -353
     },
     {
       "file": "demo/public/source/locales/pt.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 461748,
-      "previous_size": 461674,
-      "size_diff": 74
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 461383,
+      "previous_size": 461748,
+      "size_diff": -365
     },
     {
       "file": "demo/public/source/manifest.json",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
       "current_size": 1723,
       "previous_size": 1723,
       "size_diff": 0
     },
     {
-      "file": "demo/tools/build_sql.py",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 21053,
-      "previous_size": 21381,
-      "size_diff": -328
-    },
-    {
-      "file": "demo/tools/site_lang.tsv",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 390922,
-      "previous_size": 390772,
-      "size_diff": 150
-    },
-    {
-      "file": "launcher/testserver.go",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 26513,
-      "previous_size": 24239,
-      "size_diff": 2274
-    },
-    {
       "file": "locales/de.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 473715,
-      "previous_size": 473623,
-      "size_diff": 92
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 473372,
+      "previous_size": 473715,
+      "size_diff": -343
     },
     {
       "file": "locales/en.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 489438,
-      "previous_size": 489676,
-      "size_diff": -238
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 489021,
+      "previous_size": 489438,
+      "size_diff": -417
     },
     {
       "file": "locales/es.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 474065,
-      "previous_size": 473978,
-      "size_diff": 87
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 473690,
+      "previous_size": 474065,
+      "size_diff": -375
     },
     {
       "file": "locales/fr.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 533815,
-      "previous_size": 534071,
-      "size_diff": -256
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 533455,
+      "previous_size": 533815,
+      "size_diff": -360
     },
     {
       "file": "locales/pt.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 469602,
-      "previous_size": 469531,
-      "size_diff": 71
-    },
-    {
-      "file": "server/custom/crew/hrs_base_building.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 17121,
-      "previous_size": 20139,
-      "size_diff": -3018
-    },
-    {
-      "file": "server/custom/crew/hrs_crew.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 23009,
-      "previous_size": 23157,
-      "size_diff": -148
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 469230,
+      "previous_size": 469602,
+      "size_diff": -372
     },
     {
       "file": "server/custom/framework/esx.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 8131,
-      "previous_size": 8376,
-      "size_diff": -245
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 7911,
+      "previous_size": 8131,
+      "size_diff": -220
     },
     {
-      "file": "server/custom/framework/qb.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 8167,
-      "previous_size": 8272,
-      "size_diff": -105
+      "file": "server/functions.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 26074,
+      "previous_size": 26027,
+      "size_diff": 47
     },
     {
-      "file": "server/custom/inventory/ox.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 15648,
-      "previous_size": 15828,
-      "size_diff": -180
+      "file": "server/modules/callbacks/02_players_groups.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 2141,
+      "previous_size": 2949,
+      "size_diff": -808
     },
     {
-      "file": "server/custom/target/ox_target.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 989,
-      "previous_size": 1637,
-      "size_diff": -648
-    },
-    {
-      "file": "server/events.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 10868,
-      "previous_size": 10804,
-      "size_diff": 64
-    },
-    {
-      "file": "server/modules/callbacks/05_clothing.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 8676,
-      "previous_size": 9661,
-      "size_diff": -985
-    },
-    {
-      "file": "server/modules/callbacks/07_world_tools.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 7636,
-      "previous_size": 7860,
-      "size_diff": -224
+      "file": "server/modules/callbacks/04_player_lists.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 13573,
+      "previous_size": 13829,
+      "size_diff": -256
     },
     {
       "file": "server/modules/callbacks/10_cfg_health_modes.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 7525,
-      "previous_size": 7687,
-      "size_diff": -162
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 7993,
+      "previous_size": 7525,
+      "size_diff": 468
     },
     {
-      "file": "server/modules/catalogue.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 15549,
-      "previous_size": 15804,
-      "size_diff": -255
-    },
-    {
-      "file": "server/modules/inventory.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 20140,
-      "previous_size": 20995,
-      "size_diff": -855
-    },
-    {
-      "file": "server/modules/menu_tables.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 38365,
-      "previous_size": 40017,
-      "size_diff": -1652
-    },
-    {
-      "file": "server/modules/object_gizmo.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 12540,
-      "previous_size": 16080,
-      "size_diff": -3540
-    },
-    {
-      "file": "server/modules/player_records.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 34427,
-      "previous_size": 34319,
-      "size_diff": 108
+      "file": "server/modules/commands_extra.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 6224,
+      "previous_size": 6341,
+      "size_diff": -117
     },
     {
       "file": "server/modules/queue.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 13578,
-      "previous_size": 13576,
-      "size_diff": 2
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 14546,
+      "previous_size": 13578,
+      "size_diff": 968
     },
     {
-      "file": "server/modules/staff_inventory.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 47487,
-      "previous_size": 48262,
-      "size_diff": -775
+      "file": "tests/appeals.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 8084,
+      "previous_size": 7613,
+      "size_diff": 471
     },
     {
-      "file": "server/modules/weekly.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 16191,
-      "previous_size": 16192,
-      "size_diff": -1
+      "file": "tests/commands.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 5392,
+      "previous_size": 5333,
+      "size_diff": 59
     },
     {
-      "file": "server/security/policy.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 56932,
-      "previous_size": 57802,
-      "size_diff": -870
-    },
-    {
-      "file": "server/security/targets.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 6853,
-      "previous_size": 7051,
-      "size_diff": -198
-    },
-    {
-      "file": "server/utils.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 1607,
-      "previous_size": 1208,
-      "size_diff": 399
-    },
-    {
-      "file": "server/web/connector.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 9243,
-      "previous_size": 8994,
-      "size_diff": 249
-    },
-    {
-      "file": "server/web/tracking.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 23912,
-      "previous_size": 24177,
-      "size_diff": -265
-    },
-    {
-      "file": "sql/adminmenu.sql",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 43894,
-      "previous_size": 44723,
-      "size_diff": -829
-    },
-    {
-      "file": "tests/bridges.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 4408,
+      "file": "tests/game/dialect.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 5071,
       "previous_size": 0,
-      "size_diff": 4408
+      "size_diff": 5071
     },
     {
-      "file": "tests/lib/natives_client.txt",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 166608,
+      "file": "tests/game/game.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 8468,
       "previous_size": 0,
-      "size_diff": 166608
+      "size_diff": 8468
     },
     {
-      "file": "tests/lib/natives_server.txt",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 8015,
+      "file": "tests/game/people.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 1063,
       "previous_size": 0,
-      "size_diff": 8015
+      "size_diff": 1063
     },
     {
-      "file": "tests/links.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 19298,
+      "file": "tests/game/play.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 13269,
       "previous_size": 0,
-      "size_diff": 19298
+      "size_diff": 13269
     },
     {
-      "file": "tests/server/e2e.js",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 27769,
-      "previous_size": 26928,
-      "size_diff": 841
-    },
-    {
-      "file": "tests/server/panel_walk.js",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 7091,
+      "file": "tests/game/prepare.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 4009,
       "previous_size": 0,
-      "size_diff": 7091
+      "size_diff": 4009
     },
     {
-      "file": "tests/server/seed/esx.sql",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 807,
+      "file": "tests/game/report.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 3383,
       "previous_size": 0,
-      "size_diff": 807
+      "size_diff": 3383
     },
     {
-      "file": "tests/server/seed/qbcore.sql",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 1189,
+      "file": "tests/game/run.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 9720,
       "previous_size": 0,
-      "size_diff": 1189
+      "size_diff": 9720
     },
     {
-      "file": "tests/server/seed/qbox.sql",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 1189,
+      "file": "tests/game/runtime.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 29772,
       "previous_size": 0,
-      "size_diff": 1189
+      "size_diff": 29772
     },
     {
-      "file": "tests/staff_pistol.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 16880,
+      "file": "tests/game/scenarios/10-players.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 8789,
       "previous_size": 0,
-      "size_diff": 16880
+      "size_diff": 8789
     },
     {
-      "file": "tests/web_connector.lua",
-      "commit_info": "967d3366 - Links audit: everything the menu calls has an end, with a permanent test (#132)",
-      "commit_url": "https://github.com/jumalley/adminmenu/commit/967d3366",
-      "current_size": 41140,
-      "previous_size": 39939,
-      "size_diff": 1201
+      "file": "tests/game/scenarios/20-sanctions.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 4836,
+      "previous_size": 0,
+      "size_diff": 4836
+    },
+    {
+      "file": "tests/game/scenarios/30-reports.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 4266,
+      "previous_size": 0,
+      "size_diff": 4266
+    },
+    {
+      "file": "tests/game/scenarios/40-world.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 4165,
+      "previous_size": 0,
+      "size_diff": 4165
+    },
+    {
+      "file": "tests/game/scenarios/50-server.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 4744,
+      "previous_size": 0,
+      "size_diff": 4744
+    },
+    {
+      "file": "tests/game/screen.js",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 5365,
+      "previous_size": 0,
+      "size_diff": 5365
+    },
+    {
+      "file": "tests/game/stage.html",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 6291,
+      "previous_size": 0,
+      "size_diff": 6291
+    },
+    {
+      "file": "tests/game/values.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 8090,
+      "previous_size": 0,
+      "size_diff": 8090
+    },
+    {
+      "file": "tests/game/world.lua",
+      "commit_info": "71c15ace - Automatic feature tests with videos, and the fixes they found (#133)",
+      "commit_url": "https://github.com/jumalley/adminmenu/commit/71c15ace",
+      "current_size": 38911,
+      "previous_size": 0,
+      "size_diff": 38911
     }
   ]
 }
