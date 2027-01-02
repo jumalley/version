@@ -2,7 +2,7 @@
 
 This repository is auto-updated from [adminmenu](https://github.com/jumalley/adminmenu) using GitHub Actions.
 
-![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.478-brightgreen)
+![Latest Version](https://img.shields.io/badge/Latest%20Version-v1.2.479-brightgreen)
 ![Auto Updated](https://img.shields.io/badge/Status-Auto%20Updated-blue)
 
 Each push to the `main` branch:
@@ -11,6 +11,148 @@ Each push to the `main` branch:
 - Stores changes in `adminmenu.json` and below
 
 ## 📌 Changelog History
+
+<details>
+<summary><strong>v1.2.479</strong> – 2027-01-02</summary>
+
+## Investigations, bans to approve, screen of the players, control tower, and many fixes
+
+**New**
+
+- Seconds before a report: the game of a watched player keeps its last 30 seconds in memory; they are joined to a report against that player, or sent when the staff asks
+- Investigations: several players, their reports, videos, sanctions and exchanges on one page, with a conclusion
+- Bans to approve: a moderator proposes a ban, an admin accepts or refuses it with the record and the videos in view
+- Wall of screens in the web panel: several watched players at once
+- Automatic photo of the screen when the suspicious signals of a player alert the staff; never a sanction by itself
+- Good points: thank a player from their profile; they are seen beside applications and when a sanction is decided
+- Reports on Discord, both ways: each report opens a thread, the staff answers there and the player reads it in game (with your own bot)
+- Screen of a player: watch their game live, take a photo or record a video, in game and from the web panel; usable as evidence of a sanction
+- Control tower: one live journal of what happens between the players, money sent, items and vehicles handed over, hirings, calls, deaths, with filters, in the menu and the web panel
+- Find a player from an item, a phone number, a serial number, a plate, an IBAN or a name
+- Behaviour: who a player deals with the most, when they play, and the regulars who stopped coming, with what happened just before
+- Polls: ask the players a question, they answer in game with /poll, one vote per person; live results in the menu and the web panel
+- Import the bans, warnings and notes of txAdmin, EasyAdmin or your framework: read what will be added before you confirm, and take an import back if needed
+- File for the support in one click: versions, scripts, last errors and settings changed, without any password or key
+- File of a player: everything the server knows about a person, every character included, on one page to print, save as a PDF or download. One copy for the staff, one for the player who asks for their data (GDPR)
+- Erase everything about a person who asks for it, in every table of the server; the sanctions stay unless you say otherwise
+- Scripts to update: the menu tells which version of a recognised script is published, whether it was tested with the menu, and alerts the staff once for each new version
+- esx_inventory, the inventory of ESX itself, is recognised: items, weapons, inventory of a player opened by the staff, kits, refunds, backups
+- qb-garages: the real list of garages, impound with its price, and no more duplicate of a vehicle that is out in the streets
+- esx_weather: the official one of ESX works too (weather, time, freeze), as well as the one of Randolio
+- Several reports about one scene can be handled as one: one answer reaches everybody
+- Staff planning: the hours when reports arrive, and the hours where somebody is missing
+- New players: a welcome window at the first connection, and for the staff the list of who just arrived
+- /myspace: each player reads their own reports, sanctions, good points, events and polls on one page
+- New for you: after an update, the menu shows each staff member the new functions they may use
+
+**Better**
+
+- The staff no longer sees what they may not use, and the simple view keeps the everyday lines only (Show everything brings the rest back)
+- Giving an item or a kit: the menu says when the inventory refused it (unknown item, no room left) instead of announcing a success
+- Kits and locked inventories: the messages are in the language of the menu
+- Jobs with the same label (QBCore has three “LS Customs”): their technical name is added, and the list no longer changes order
+- Big servers: list of reports, connections, history, vehicles, storages and live map open much quicker with tens of thousands of characters
+- When the server or the database does not answer, the screens say so instead of staying empty
+- Bring and Go to work at any distance, and with the vehicle
+- An older config/detect.lua recognises the scripts added since
+- Reports: the card of a vehicle or a player opens under the conversation instead of over it, and the button shows that the action worked
+
+**Fixed**
+
+- List of offline players: empty on some databases, mostly QBCore, when their tables sort the letters in another way
+- esx_addonaccount: money of a company could not be added, removed or set
+- ESX: a name, a date of birth or a sex changed by the staff was only seen after the player came back
+- rcore_casino: its actions always answered with a failure
+- Qbox: Heal treated the wounds but not the health
+- ESX: Revive did nothing when esx_death did not know the player was dead
+- mumble-voip, saltychat, qs-inventory and qs-vehiclekeys: a script error when they had nothing to answer
+- Erasing a character also removed the sanctions and notes that a former staff member had given to other players
+- Erasing or moving the data of a connected player: the framework wrote them back; the player is now disconnected first
+- Refunds could be given twice when the database was cut at the wrong time
+- The inventory put aside for the staff duty could be lost when the player left or the server stopped at the wrong time
+- An inventory is never emptied when its backup could not be written
+- Moderators could change the health of a higher grade, or move them
+- Forged amounts sent by a cheater (not a number, endless) are refused everywhere
+- Copying the look of another player applied it to the wrong character
+- Searches with a “-” or a “[” found nothing
+- Web panel: an emptied text field kept its old value
+- Heal, Revive, Kill and Extinguish now say what really happened
+- First start and updates: no more error about the tables of the menu
+- Web panel: the duration 1mo (one month) shown as an example for a ban was refused
+- A first connection is counted once the player is really in the game, and its alert shows the right ID
+
+<details>
+<summary>Français</summary>
+
+## Enquêtes, bannissements à valider, écran des joueurs, tour de contrôle et de nombreuses corrections
+
+**Nouveau**
+
+- Les secondes d’avant : le jeu d’un joueur surveillé garde ses 30 dernières secondes en mémoire ; elles sont jointes à un signalement contre lui, ou envoyées quand le staff le demande
+- Enquêtes : plusieurs joueurs, leurs signalements, vidéos, sanctions et échanges sur une page, avec une conclusion
+- Bannissements à valider : un modérateur propose un bannissement, un admin l’accepte ou le refuse avec le dossier et les vidéos sous les yeux
+- Mur d’écrans dans le panneau web : plusieurs joueurs surveillés à la fois
+- Photo automatique de l’écran quand les signaux suspects d’un joueur alertent le staff ; jamais de sanction automatique
+- Points positifs : remerciez un joueur depuis son profil ; ils s’affichent à côté de ses candidatures et au moment de décider d’une sanction
+- Signalements sur Discord, dans les deux sens : chaque signalement ouvre un fil, le staff y répond et le joueur le lit en jeu (avec votre propre bot)
+- Écran d’un joueur : regardez son jeu en direct, prenez une photo ou enregistrez une vidéo, en jeu et depuis le panneau web ; utilisable comme preuve d’une sanction
+- Tour de contrôle : un seul journal en direct de ce qui se passe entre les joueurs, argent envoyé, objets et véhicules donnés, recrutements, appels, morts, avec des filtres, dans le menu et le panneau web
+- Retrouver un joueur à partir d’un objet, d’un numéro de téléphone, d’un numéro de série, d’une plaque, d’un IBAN ou d’un nom
+- Comportement : avec qui un joueur échange le plus, à quelles heures il joue, et les habitués qui ne viennent plus, avec ce qui s’est passé juste avant
+- Sondages : posez une question aux joueurs, ils répondent en jeu avec /poll, un vote par personne ; résultats en direct dans le menu et le panneau web
+- Importer les bannissements, avertissements et notes de txAdmin, d’EasyAdmin ou de votre framework : lisez ce qui sera ajouté avant de valider, et annulez un import si besoin
+- Fichier pour le support en un clic : versions, scripts, dernières erreurs et réglages changés, sans aucun mot de passe ni clé
+- Dossier du joueur : tout ce que le serveur sait d’une personne, tous personnages compris, sur une page à imprimer, à enregistrer en PDF ou à télécharger. Une copie pour le staff, une pour le joueur qui demande ses données (RGPD)
+- Effacer tout sur une personne qui le demande, dans toutes les tables du serveur ; les sanctions restent, sauf si vous demandez le contraire
+- Scripts à mettre à jour : le menu indique la version publiée d’un script reconnu, si elle a été testée avec le menu, et prévient le staff une fois par nouvelle version
+- esx_inventory, l’inventaire officiel d’ESX, est reconnu : objets, armes, inventaire d’un joueur ouvert par le staff, kits, remboursements, sauvegardes
+- qb-garages : la vraie liste des garages, la fourrière avec son prix, et plus de doublon d’un véhicule déjà sorti
+- esx_weather : la version officielle d’ESX fonctionne aussi (météo, heure, gel), en plus de celle de Randolio
+- Plusieurs signalements d’une même scène peuvent être regroupés : une seule réponse arrive à tous
+- Planning du staff : les heures où les signalements arrivent, et celles où il manque quelqu’un
+- Nouveaux joueurs : une fenêtre d’accueil à la première connexion, et pour le staff la liste de ceux qui viennent d’arriver
+- /myspace : chaque joueur retrouve ses signalements, sanctions, points positifs, événements et sondages sur une seule page
+- Nouveautés pour vous : après une mise à jour, le menu montre à chaque membre du staff les nouvelles fonctions qu’il peut utiliser
+
+**Amélioré**
+
+- Le staff ne voit plus ce qu’il n’a pas le droit d’utiliser, et la vue simple ne garde que le quotidien (Tout afficher ramène le reste)
+- Donner un objet ou un kit : le menu dit quand l’inventaire l’a refusé (objet inconnu, plus de place) au lieu d’annoncer une réussite
+- Kits et inventaires verrouillés : les messages sont dans la langue du menu
+- Métiers qui portent le même nom (QBCore a trois « LS Customs ») : leur nom technique est ajouté, et la liste ne change plus d’ordre
+- Gros serveurs : signalements, connexions, historique, véhicules, coffres et carte en direct s’ouvrent bien plus vite avec des dizaines de milliers de personnages
+- Quand le serveur ou la base de données ne répond pas, les écrans le disent au lieu de rester vides
+- Amener et Aller à fonctionnent à toute distance, et avec le véhicule
+- Un ancien config/detect.lua reconnaît les scripts ajoutés depuis
+- Signalements : la fiche d’un véhicule ou d’un joueur s’ouvre sous la discussion au lieu de la cacher, et le bouton montre que l’action a réussi
+
+**Corrigé**
+
+- Liste des joueurs hors ligne : vide sur certaines bases de données, surtout QBCore, quand leurs tables classent les lettres autrement
+- esx_addonaccount : l’argent d’une entreprise ne pouvait être ni ajouté, ni retiré, ni fixé
+- ESX : un nom, une date de naissance ou un sexe changé par le staff n’était visible qu’après la reconnexion du joueur
+- rcore_casino : ses actions répondaient toujours par un échec
+- Qbox : Soigner guérissait les blessures mais pas la vie
+- ESX : Réanimer ne faisait rien quand esx_death ne savait pas que le joueur était mort
+- mumble-voip, saltychat, qs-inventory et qs-vehiclekeys : une erreur de script quand ils n’avaient rien à répondre
+- Effacer un personnage supprimait aussi les sanctions et les notes qu’un ancien membre du staff avait données à d’autres joueurs
+- Effacer ou déplacer les données d’un joueur connecté : le framework les réécrivait ; le joueur est maintenant déconnecté d’abord
+- Un remboursement pouvait être donné deux fois si la base de données était coupée au mauvais moment
+- L’inventaire mis de côté pendant le service staff pouvait être perdu si le joueur partait ou si le serveur s’arrêtait au mauvais moment
+- Un inventaire n’est plus jamais vidé si sa sauvegarde n’a pas pu être écrite
+- Un modérateur pouvait changer la vie d’un grade supérieur, ou le déplacer
+- Les montants trafiqués envoyés par un tricheur (pas un nombre, infini) sont refusés partout
+- Copier l’apparence d’un autre joueur l’appliquait au mauvais personnage
+- Les recherches avec un « - » ou un « [ » ne trouvaient rien
+- Panneau web : un champ de texte vidé gardait son ancienne valeur
+- Soigner, Réanimer, Tuer et Éteindre disent maintenant ce qui s’est vraiment passé
+- Premier démarrage et mises à jour : plus d’erreur au sujet des tables du menu
+- Panneau web : la durée 1mo (un mois), donnée en exemple pour un bannissement, était refuséenew
+- Une première connexion est comptée une fois le joueur vraiment en jeu, et son alerte affiche le bon ID
+
+</details>
+
+</details>
 
 
 <details>
